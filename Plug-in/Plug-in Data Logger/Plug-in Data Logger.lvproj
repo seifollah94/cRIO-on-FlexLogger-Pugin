@@ -16,6 +16,7 @@
 		<Item Name="FlexLogger Plug-in Development Kit Manual.pdf" Type="Document" URL="/&lt;resource&gt;/FlexLogger/SDK/FlexLogger Plug-in Development Kit Manual.pdf"/>
 		<Item Name="Plug-in Data Logger.lvlib" Type="Library" URL="../Plug-in Data Logger.lvlib"/>
 		<Item Name="Plug-in Data Logger.xml" Type="Document" URL="../Plug-in Data Logger.xml"/>
+		<Item Name="Statut of state machine.ctl" Type="VI" URL="../Statut of state machine.ctl"/>
 		<Item Name="Dependencies" Type="Dependencies"/>
 		<Item Name="Build Specifications" Type="Build">
 			<Item Name="Plug-in Data Logger Packed Library" Type="Packed Library">
@@ -30,7 +31,7 @@
 				<Property Name="Bld_excludePolymorphicVIs" Type="Bool">true</Property>
 				<Property Name="Bld_localDestDir" Type="Path">/C/Users/Public/Documents/National Instruments/FlexLogger/Plugins/IOPlugins/NI_AB_PROJECTNAME</Property>
 				<Property Name="Bld_previewCacheID" Type="Str">{BCE42D50-6374-48AC-927C-846E69C0BF79}</Property>
-				<Property Name="Bld_version.build" Type="Int">52</Property>
+				<Property Name="Bld_version.build" Type="Int">57</Property>
 				<Property Name="Bld_version.major" Type="Int">1</Property>
 				<Property Name="Destination[0].destName" Type="Str">Plug-in Data Logger.lvlibp</Property>
 				<Property Name="Destination[0].path" Type="Path">/C/Users/Public/Documents/National Instruments/FlexLogger/Plugins/IOPlugins/NI_AB_PROJECTNAME/Plug-in Data Logger.lvlibp</Property>
