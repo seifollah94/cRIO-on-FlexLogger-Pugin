@@ -140,6 +140,7 @@ AddOutputFilter chunkFilter
 				</Item>
 			</Item>
 		</Item>
+		<Item Name="Data Reception formating.ctl" Type="VI" URL="../Libraries/Conductor/Data Reception formating.ctl"/>
 		<Item Name="Launcher.vi" Type="VI" URL="../Libraries/Launcher.vi"/>
 		<Item Name="Dependencies" Type="Dependencies"/>
 		<Item Name="Build Specifications" Type="Build"/>
