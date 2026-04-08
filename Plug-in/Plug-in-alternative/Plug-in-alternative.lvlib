@@ -4,5 +4,6 @@
 	<Property Name="NI.Lib.SourceVersion" Type="Int">620789760</Property>
 	<Property Name="NI.Lib.Version" Type="Str">1.0.0.0</Property>
 	<Property Name="NI.LV.All.SourceOnly" Type="Bool">true</Property>
+	<Item Name="Data formating.ctl" Type="VI" URL="../Data formating.ctl"/>
 	<Item Name="Plug-in-alternative.lvclass" Type="LVClass" URL="../Plug-in-alternative.lvclass"/>
 </Library>
