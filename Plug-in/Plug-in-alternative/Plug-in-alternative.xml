@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ProcessingElement>
+  <Type>0890906D-DBAB-4BB5-9F5E-450DEBA2283B</Type>
+  <Name>Plug-in-alternative</Name>
+  <TemplateType>Plugin</TemplateType>
+  <DevelopmentKitVersion>26.0</DevelopmentKitVersion>
+  <Version>0.1</Version>
+  <OldestCompatibleVersion>0.1</OldestCompatibleVersion>
+  <AliasBase>Plug-in-alternative</AliasBase>
+  <Icon>input</Icon>
+  <Description>This plug-in is a way of sendig data to flexlogger</Description>
+  <VIExec>niPluginWrapper</VIExec>  
+</ProcessingElement>
