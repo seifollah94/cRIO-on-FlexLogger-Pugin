@@ -97,7 +97,7 @@
 	<Item Name="DAQmx" Type="Folder">
 		<Item Name="Signal creation.vi" Type="VI" URL="../Signal creation.vi"/>
 		<Item Name="Task processing.vi" Type="VI" URL="../Task processing.vi"/>
-		<Item Name="Process DAQ" Type="Variable">
+		<Item Name="Process DAQ-DI" Type="Variable">
 			<Property Name="featurePacks" Type="Str">Global</Property>
 			<Property Name="Global:EnableTimestamp" Type="Str">False</Property>
 			<Property Name="Industrial:AliasVariable" Type="Str"></Property>
