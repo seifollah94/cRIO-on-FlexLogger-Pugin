@@ -2,7 +2,8 @@
 <Project Type="Project" LVVersion="25008000">
 	<Property Name="NI.LV.All.SaveVersion" Type="Str">25.0</Property>
 	<Property Name="NI.LV.All.SourceOnly" Type="Bool">true</Property>
-	<Property Name="varPersistentID:{C9CD7D50-1E5C-495E-B69F-57C5E745BA7A}" Type="Ref">/NI-cRIO-9054-01EF7D46/Modules/Producer/DAQ-mx.lvlib/DAQmx/Process DAQ</Property>
+	<Property Name="varPersistentID:{5A924970-738D-4B99-B874-1F0089A1B307}" Type="Ref">/NI-cRIO-9054-01EF7D46/Modules/Producer/DAQ-DI.lvlib/DAQmx/Process DAQ</Property>
+	<Property Name="varPersistentID:{C9CD7D50-1E5C-495E-B69F-57C5E745BA7A}" Type="Ref">/NI-cRIO-9054-01EF7D46/Modules/Producer/DAQ-AI.lvlib/DAQmx/Process DAQ</Property>
 	<Property Name="varPersistentID:{CD510C0C-3044-40E0-B1D5-EC2399B40663}" Type="Ref">/NI-cRIO-9054-01EF7D46/Modules/Consummer/TCP.lvlib/TCP/Process data</Property>
 	<Item Name="My Computer" Type="My Computer">
 		<Property Name="server.app.propertiesEnabled" Type="Bool">true</Property>
@@ -15,9 +16,10 @@
 		<Property Name="server.vi.propertiesEnabled" Type="Bool">true</Property>
 		<Property Name="specify.custom.address" Type="Bool">false</Property>
 		<Item Name="Testers" Type="Folder">
-			<Item Name="Test CAN API.vi" Type="VI" URL="../Libraries/CAN/Test CAN API.vi"/>
-			<Item Name="Test DAQ-mx API.vi" Type="VI" URL="../Libraries/DAQ-mx/Test DAQ-mx API.vi"/>
+			<Item Name="Test DAQ-AI API.vi" Type="VI" URL="../Libraries/DAQ-AI/Test DAQ-AI API.vi"/>
+			<Item Name="Test DAQ-DI API.vi" Type="VI" URL="../Libraries/DAQ-DI/Test DAQ-DI API.vi"/>
 			<Item Name="Test Master API.vi" Type="VI" URL="../Libraries/Master/Test Master API.vi"/>
+			<Item Name="Test SERIE API.vi" Type="VI" URL="../Libraries/SERIE/Test SERIE API.vi"/>
 			<Item Name="Test TCP API.vi" Type="VI" URL="../Libraries/TCP/Test TCP API.vi"/>
 		</Item>
 		<Item Name="Dependencies" Type="Dependencies"/>
@@ -114,15 +116,16 @@ AddOutputFilter chunkFilter
 				<Item Name="Master.lvlib" Type="Library" URL="../Libraries/Master/Master.lvlib"/>
 			</Item>
 			<Item Name="Producer" Type="Folder">
-				<Item Name="CAN.lvlib" Type="Library" URL="../Libraries/CAN/CAN.lvlib"/>
-				<Item Name="DAQ-mx.lvlib" Type="Library" URL="../Libraries/DAQ-mx/DAQ-mx.lvlib"/>
+				<Item Name="SERIE.lvlib" Type="Library" URL="../Libraries/SERIE/SERIE.lvlib"/>
+				<Item Name="DAQ-AI.lvlib" Type="Library" URL="../Libraries/DAQ-AI/DAQ-AI.lvlib"/>
+				<Item Name="DAQ-DI.lvlib" Type="Library" URL="../Libraries/DAQ-DI/DAQ-DI.lvlib"/>
 			</Item>
 			<Item Name="Consummer" Type="Folder">
 				<Item Name="TCP.lvlib" Type="Library" URL="../Libraries/TCP/TCP.lvlib"/>
 			</Item>
 		</Item>
 		<Item Name="Testers" Type="Folder">
-			<Item Name="Test DAQ-mx API-RT.vi" Type="VI" URL="../Libraries/DAQ-mx/Test DAQ-mx API-RT.vi"/>
+			<Item Name="Test DAQ-AI API-RT.vi" Type="VI" URL="../Libraries/DAQ-AI/Test DAQ-AI API-RT.vi"/>
 			<Item Name="Test TCP API-RT.vi" Type="VI" URL="../Libraries/TCP/Test TCP API-RT.vi"/>
 		</Item>
 		<Item Name="Chassis" Type="cRIO Chassis">
