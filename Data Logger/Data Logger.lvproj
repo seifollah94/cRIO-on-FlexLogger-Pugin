@@ -123,6 +123,7 @@ AddOutputFilter chunkFilter
 			<Item Name="Consumer" Type="Folder">
 				<Item Name="TCP.lvlib" Type="Library" URL="../Libraries/TCP/TCP.lvlib"/>
 			</Item>
+			<Item Name="Should the module stop.vi" Type="VI" URL="../Libraries/Should the module stop.vi"/>
 		</Item>
 		<Item Name="Testers" Type="Folder">
 			<Item Name="Test DAQ-AI API-RT.vi" Type="VI" URL="../Libraries/DAQ-AI/Test DAQ-AI API-RT.vi"/>
