@@ -2,9 +2,12 @@
 <Project Type="Project" LVVersion="25008000">
 	<Property Name="NI.LV.All.SaveVersion" Type="Str">25.0</Property>
 	<Property Name="NI.LV.All.SourceOnly" Type="Bool">true</Property>
+	<Property Name="varPersistentID:{377BEF7F-EE86-4D0C-A3EF-F760C262B137}" Type="Ref">/My Computer/Dependencies/TCP.lvlib/TCP/Process data</Property>
 	<Property Name="varPersistentID:{5A924970-738D-4B99-B874-1F0089A1B307}" Type="Ref">/NI-cRIO-9054-01EF7D46/Modules/Producer/DAQ-DI.lvlib/DAQmx/Process DAQ-DI</Property>
+	<Property Name="varPersistentID:{67EFDEBF-688F-488B-A6CB-EF4FDFD0129B}" Type="Ref">/My Computer/Dependencies/DAQ-AI.lvlib/DAQmx/Process DAQ-AI</Property>
 	<Property Name="varPersistentID:{C9CD7D50-1E5C-495E-B69F-57C5E745BA7A}" Type="Ref">/NI-cRIO-9054-01EF7D46/Modules/Producer/DAQ-AI.lvlib/DAQmx/Process DAQ-AI</Property>
 	<Property Name="varPersistentID:{CD510C0C-3044-40E0-B1D5-EC2399B40663}" Type="Ref">/NI-cRIO-9054-01EF7D46/Modules/Consumer/TCP.lvlib/TCP/Process data</Property>
+	<Property Name="varPersistentID:{E58C0F66-9F5C-4B99-858B-A60A984CA135}" Type="Ref">/My Computer/Dependencies/DAQ-DI.lvlib/DAQmx/Process DAQ-DI</Property>
 	<Item Name="My Computer" Type="My Computer">
 		<Property Name="server.app.propertiesEnabled" Type="Bool">true</Property>
 		<Property Name="server.control.propertiesEnabled" Type="Bool">true</Property>
@@ -110,6 +113,7 @@ AddOutputFilter chunkFilter
 				<Item Name="Broadcast Data Formating.ctl" Type="VI" URL="../Libraries/TCP/Broadcast Data Formating.ctl"/>
 				<Item Name="Configuration cRIO.ctl" Type="VI" URL="../Libraries/TCP/Configuration cRIO.ctl"/>
 				<Item Name="Trame.ctl" Type="VI" URL="../Trame.ctl"/>
+				<Item Name="Array of channels.ctl" Type="VI" URL="../Libraries/Type_def_data_formating/Array of channels.ctl"/>
 				<Item Name="Launch typedef.ctl" Type="VI" URL="../Libraries/Master/Launch typedef.ctl"/>
 			</Item>
 			<Item Name="Leader" Type="Folder">
@@ -127,6 +131,9 @@ AddOutputFilter chunkFilter
 		</Item>
 		<Item Name="Testers" Type="Folder">
 			<Item Name="Test DAQ-AI API-RT.vi" Type="VI" URL="../Libraries/DAQ-AI/Test DAQ-AI API-RT.vi"/>
+			<Item Name="Test DAQ-DI API-RT.vi" Type="VI" URL="../Libraries/DAQ-DI/Test DAQ-DI API-RT.vi"/>
+			<Item Name="Test Master API-RT.vi" Type="VI" URL="../Libraries/Master/Test Master API-RT.vi"/>
+			<Item Name="Test SERIE API-RT.vi" Type="VI" URL="../Libraries/SERIE/Test SERIE API-RT.vi"/>
 			<Item Name="Test TCP API-RT.vi" Type="VI" URL="../Libraries/TCP/Test TCP API-RT.vi"/>
 		</Item>
 		<Item Name="Chassis" Type="cRIO Chassis">
