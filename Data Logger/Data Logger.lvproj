@@ -2,15 +2,15 @@
 <Project Type="Project" LVVersion="25008000">
 	<Property Name="NI.LV.All.SaveVersion" Type="Str">25.0</Property>
 	<Property Name="NI.LV.All.SourceOnly" Type="Bool">true</Property>
-	<Property Name="varPersistentID:{15695BA2-C52D-4C3F-87B1-8773317D4021}" Type="Ref">/My Computer/Dependencies/TCP.lvlib/TCP/Process data</Property>
+	<Property Name="varPersistentID:{04722315-5D64-4400-9C63-E75CC46A5A43}" Type="Ref">/NI-cRIO-9054-01EF7D46/Modules/Producer/NI-XNET.lvlib/XNET/Process XNET</Property>
+	<Property Name="varPersistentID:{15695BA2-C52D-4C3F-87B1-8773317D4021}" Type="Ref"></Property>
 	<Property Name="varPersistentID:{5A924970-738D-4B99-B874-1F0089A1B307}" Type="Ref">/NI-cRIO-9054-01EF7D46/Modules/Producer/DAQ-DI.lvlib/DAQmx/Process DAQ-DI</Property>
-	<Property Name="varPersistentID:{67EFDEBF-688F-488B-A6CB-EF4FDFD0129B}" Type="Ref"></Property>
-	<Property Name="varPersistentID:{9A2C1C0F-BBB3-446A-8CFF-29CDFA193AB3}" Type="Ref">/My Computer/Dependencies/DAQ-AI.lvlib/DAQmx/Process DAQ-AI</Property>
-	<Property Name="varPersistentID:{C76185C6-1768-4060-8FDB-C708754E0003}" Type="Ref"></Property>
+	<Property Name="varPersistentID:{9A2C1C0F-BBB3-446A-8CFF-29CDFA193AB3}" Type="Ref"></Property>
+	<Property Name="varPersistentID:{C76185C6-1768-4060-8FDB-C708754E0003}" Type="Ref">/</Property>
 	<Property Name="varPersistentID:{C9CD7D50-1E5C-495E-B69F-57C5E745BA7A}" Type="Ref">/NI-cRIO-9054-01EF7D46/Modules/Producer/DAQ-AI.lvlib/DAQmx/Process DAQ-AI</Property>
 	<Property Name="varPersistentID:{CD510C0C-3044-40E0-B1D5-EC2399B40663}" Type="Ref">/NI-cRIO-9054-01EF7D46/Modules/Consumer/TCP.lvlib/TCP/Process data</Property>
-	<Property Name="varPersistentID:{E58C0F66-9F5C-4B99-858B-A60A984CA135}" Type="Ref"></Property>
-	<Property Name="varPersistentID:{EE8D008D-FE0B-4696-8C1E-F1471868787A}" Type="Ref">/My Computer/Dependencies/DAQ-DI.lvlib/DAQmx/Process DAQ-DI</Property>
+	<Property Name="varPersistentID:{E58C0F66-9F5C-4B99-858B-A60A984CA135}" Type="Ref">/</Property>
+	<Property Name="varPersistentID:{EE8D008D-FE0B-4696-8C1E-F1471868787A}" Type="Ref"></Property>
 	<Item Name="My Computer" Type="My Computer">
 		<Property Name="server.app.propertiesEnabled" Type="Bool">true</Property>
 		<Property Name="server.control.propertiesEnabled" Type="Bool">true</Property>
@@ -126,11 +126,13 @@ AddOutputFilter chunkFilter
 				<Item Name="SERIE.lvlib" Type="Library" URL="../Libraries/SERIE/SERIE.lvlib"/>
 				<Item Name="DAQ-AI.lvlib" Type="Library" URL="../Libraries/DAQ-AI/DAQ-AI.lvlib"/>
 				<Item Name="DAQ-DI.lvlib" Type="Library" URL="../Libraries/DAQ-DI/DAQ-DI.lvlib"/>
+				<Item Name="NI-XNET.lvlib" Type="Library" URL="../Libraries/NI-XNET/NI-XNET.lvlib"/>
 			</Item>
 			<Item Name="Consumer" Type="Folder">
 				<Item Name="TCP.lvlib" Type="Library" URL="../Libraries/TCP/TCP.lvlib"/>
 			</Item>
 			<Item Name="Should the module stop.vi" Type="VI" URL="../Libraries/Should the module stop.vi"/>
+			<Item Name="Array string builder.vi" Type="VI" URL="../Libraries/Array string builder.vi"/>
 		</Item>
 		<Item Name="Testers" Type="Folder">
 			<Item Name="Test DAQ-AI API-RT.vi" Type="VI" URL="../Libraries/DAQ-AI/Test DAQ-AI API-RT.vi"/>
