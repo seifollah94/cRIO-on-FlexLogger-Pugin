@@ -1,5 +1,22 @@
 <Configuration>
   <Target name="My Computer">
     <EnableDebuggingForAllVIs>0</EnableDebuggingForAllVIs>
+    <VI name="Receiver UDP for debuging.vi">
+      <Breakpoints>
+        <NodeIndexes>
+        </NodeIndexes>
+        <SignalIndexes>
+        </SignalIndexes>
+      </Breakpoints>
+      <Probes>
+        <Generic>
+          <SignalUID value="5302"/>
+          <SignalUID value="287"/>
+        </Generic>
+      </Probes>
+    </VI>
+  </Target>
+  <Target name="RT CompactRIO Target">
+    <EnableDebuggingForAllVIs>0</EnableDebuggingForAllVIs>
   </Target>
 </Configuration>

@@ -1,17 +1,13 @@
 ﻿<?xml version='1.0' encoding='UTF-8'?>
-<Project Type="Project" LVVersion="25008000">
-	<Property Name="NI.LV.All.SaveVersion" Type="Str">25.0</Property>
+<Project Type="Project" LVVersion="26008000">
+	<Property Name="NI.LV.All.SaveVersion" Type="Str">26.0</Property>
 	<Property Name="NI.LV.All.SourceOnly" Type="Bool">true</Property>
-	<Property Name="varPersistentID:{04722315-5D64-4400-9C63-E75CC46A5A43}" Type="Ref">/NI-cRIO-9054-01EF7D46/Modules/Producer/NI-XNET.lvlib/XNET/Process XNET</Property>
-	<Property Name="varPersistentID:{15695BA2-C52D-4C3F-87B1-8773317D4021}" Type="Ref"></Property>
-	<Property Name="varPersistentID:{5A924970-738D-4B99-B874-1F0089A1B307}" Type="Ref">/NI-cRIO-9054-01EF7D46/Modules/Producer/DAQ-DI.lvlib/DAQmx/Process DAQ-DI</Property>
-	<Property Name="varPersistentID:{9A2C1C0F-BBB3-446A-8CFF-29CDFA193AB3}" Type="Ref"></Property>
-	<Property Name="varPersistentID:{C76185C6-1768-4060-8FDB-C708754E0003}" Type="Ref">/</Property>
-	<Property Name="varPersistentID:{C9CD7D50-1E5C-495E-B69F-57C5E745BA7A}" Type="Ref">/NI-cRIO-9054-01EF7D46/Modules/Producer/DAQ-AI.lvlib/DAQmx/Process DAQ-AI</Property>
-	<Property Name="varPersistentID:{CD510C0C-3044-40E0-B1D5-EC2399B40663}" Type="Ref">/NI-cRIO-9054-01EF7D46/Modules/Consumer/TCP.lvlib/TCP/Process data</Property>
-	<Property Name="varPersistentID:{E58C0F66-9F5C-4B99-858B-A60A984CA135}" Type="Ref">/</Property>
-	<Property Name="varPersistentID:{EE8D008D-FE0B-4696-8C1E-F1471868787A}" Type="Ref"></Property>
+	<Property Name="varPersistentID:{24E850CC-8A64-4666-818E-73602E09EFD1}" Type="Ref">/RT CompactRIO Target/MODULES/PRODUCEURS/DAQ-DI/DAQ-DI.lvlib/DAQmx/Process DAQ-DI</Property>
+	<Property Name="varPersistentID:{4C79B816-FA06-40C3-BA60-2AD871EED0FC}" Type="Ref">/RT CompactRIO Target/MODULES/PRODUCEURS/DAQ-AI/DAQ-AI.lvlib/DAQmx/Process DAQ-AI</Property>
+	<Property Name="varPersistentID:{A013EBC8-AB03-4A0E-A72E-23FDE2A5F18E}" Type="Ref">/RT CompactRIO Target/MODULES/PRODUCEURS/NI-XNET/NI-XNET.lvlib/XNET/Process XNET</Property>
+	<Property Name="varPersistentID:{D7AD752C-A7B2-4F61-BF0A-A0276844889B}" Type="Ref">/RT CompactRIO Target/MODULES/CONSUMMERS/TCP/TCP.lvlib/TCP/Process data</Property>
 	<Item Name="My Computer" Type="My Computer">
+		<Property Name="NI.SortType" Type="Int">3</Property>
 		<Property Name="server.app.propertiesEnabled" Type="Bool">true</Property>
 		<Property Name="server.control.propertiesEnabled" Type="Bool">true</Property>
 		<Property Name="server.tcp.enabled" Type="Bool">false</Property>
@@ -21,18 +17,16 @@
 		<Property Name="server.vi.callsEnabled" Type="Bool">true</Property>
 		<Property Name="server.vi.propertiesEnabled" Type="Bool">true</Property>
 		<Property Name="specify.custom.address" Type="Bool">false</Property>
-		<Item Name="Testers" Type="Folder">
-			<Item Name="Test DAQ-AI API.vi" Type="VI" URL="../Libraries/DAQ-AI/Test DAQ-AI API.vi"/>
-			<Item Name="Test DAQ-DI API.vi" Type="VI" URL="../Libraries/DAQ-DI/Test DAQ-DI API.vi"/>
-			<Item Name="Test Master API.vi" Type="VI" URL="../Libraries/Master/Test Master API.vi"/>
-			<Item Name="Test SERIE API.vi" Type="VI" URL="../Libraries/SERIE/Test SERIE API.vi"/>
-			<Item Name="Test TCP API.vi" Type="VI" URL="../Libraries/TCP/Test TCP API.vi"/>
+		<Item Name="DEBUG" Type="Folder">
+			<Item Name="Receiver UDP for debuging.vi" Type="VI" URL="../Libraries/DEBUG/Receiver UDP for debuging.vi"/>
+			<Item Name="Sender UDP for debuging.vi" Type="VI" URL="../Libraries/DEBUG/Sender UDP for debuging.vi"/>
+			<Item Name="Tram UDP debug.ctl" Type="VI" URL="../Libraries/DEBUG/Tram UDP debug.ctl"/>
 		</Item>
 		<Item Name="Dependencies" Type="Dependencies"/>
 		<Item Name="Build Specifications" Type="Build"/>
 	</Item>
-	<Item Name="NI-cRIO-9054-01EF7D46" Type="RT CompactRIO">
-		<Property Name="alias.name" Type="Str">NI-cRIO-9054-01EF7D46</Property>
+	<Item Name="RT CompactRIO Target" Type="RT CompactRIO">
+		<Property Name="alias.name" Type="Str">RT CompactRIO Target</Property>
 		<Property Name="alias.value" Type="Str">10.94.38.7</Property>
 		<Property Name="CCSymbols" Type="Str">TARGET_TYPE,RT;OS,Linux;CPU,x64;DeviceCode,79DE;</Property>
 		<Property Name="crio.ControllerPID" Type="Str">79DE</Property>
@@ -110,44 +104,120 @@ AddOutputFilter chunkFilter
 		<Property Name="target.WebServer.ViAccess" Type="Str">+*</Property>
 		<Property Name="target.webservices.SecurityAPIKey" Type="Str">PqVr/ifkAQh+lVrdPIykXlFvg12GhhQFR8H9cUhphgg=:pTe9HRlQuMfJxAG6QCGq7UvoUpJzAzWGKy5SbZ+roSU=</Property>
 		<Property Name="target.webservices.ValidTimestampWindow" Type="Int">15</Property>
-		<Item Name="Modules" Type="Folder">
+		<Item Name="DATA FORMATING" Type="Folder">
+			<Item Name="Array of channels.ctl" Type="VI" URL="../Libraries/Type_def_data_formating/Array of channels.ctl"/>
+			<Item Name="Broadcast Data Formating.ctl" Type="VI" URL="../Libraries/Type_def_data_formating/Broadcast Data Formating.ctl"/>
+			<Item Name="Configuration cRIO.ctl" Type="VI" URL="../Libraries/Type_def_data_formating/Configuration cRIO.ctl"/>
+			<Item Name="Data.ctl" Type="VI" URL="../Libraries/DEBUG/Data.ctl"/>
+			<Item Name="Launch typedef.ctl" Type="VI" URL="../Libraries/Type_def_data_formating/Launch typedef.ctl"/>
+			<Item Name="Trame.ctl" Type="VI" URL="../Libraries/Type_def_data_formating/Trame.ctl"/>
+		</Item>
+		<Item Name="MODULES" Type="Folder">
 			<Property Name="NI.SortType" Type="Int">3</Property>
-			<Item Name="Data formating" Type="Folder">
-				<Item Name="Broadcast Data Formating.ctl" Type="VI" URL="../Libraries/TCP/Broadcast Data Formating.ctl"/>
-				<Item Name="Configuration cRIO.ctl" Type="VI" URL="../Libraries/TCP/Configuration cRIO.ctl"/>
-				<Item Name="Trame.ctl" Type="VI" URL="../Trame.ctl"/>
-				<Item Name="Array of channels.ctl" Type="VI" URL="../Libraries/Type_def_data_formating/Array of channels.ctl"/>
-				<Item Name="Launch typedef.ctl" Type="VI" URL="../Libraries/Master/Launch typedef.ctl"/>
-			</Item>
-			<Item Name="Leader" Type="Folder">
+			<Item Name="CHEF" Type="Folder">
 				<Item Name="Master.lvlib" Type="Library" URL="../Libraries/Master/Master.lvlib"/>
 			</Item>
-			<Item Name="Producer" Type="Folder">
-				<Item Name="SERIE.lvlib" Type="Library" URL="../Libraries/SERIE/SERIE.lvlib"/>
-				<Item Name="DAQ-AI.lvlib" Type="Library" URL="../Libraries/DAQ-AI/DAQ-AI.lvlib"/>
-				<Item Name="DAQ-DI.lvlib" Type="Library" URL="../Libraries/DAQ-DI/DAQ-DI.lvlib"/>
-				<Item Name="NI-XNET.lvlib" Type="Library" URL="../Libraries/NI-XNET/NI-XNET.lvlib"/>
+			<Item Name="PRODUCEURS" Type="Folder">
+				<Item Name="SERIE" Type="Folder"/>
+				<Item Name="DAQ-AI" Type="Folder">
+					<Item Name="DAQ-AI.lvlib" Type="Library" URL="../Libraries/DAQ-AI/DAQ-AI.lvlib"/>
+				</Item>
+				<Item Name="DAQ-DI" Type="Folder">
+					<Item Name="DAQ-DI.lvlib" Type="Library" URL="../Libraries/DAQ-DI/DAQ-DI.lvlib"/>
+				</Item>
+				<Item Name="NI-XNET" Type="Folder">
+					<Item Name="NI-XNET.lvlib" Type="Library" URL="../Libraries/NI-XNET/NI-XNET.lvlib"/>
+				</Item>
 			</Item>
-			<Item Name="Consumer" Type="Folder">
-				<Item Name="TCP.lvlib" Type="Library" URL="../Libraries/TCP/TCP.lvlib"/>
+			<Item Name="CONSUMMERS" Type="Folder">
+				<Item Name="TCP" Type="Folder">
+					<Item Name="TCP.lvlib" Type="Library" URL="../Libraries/TCP/TCP.lvlib"/>
+				</Item>
 			</Item>
-			<Item Name="Should the module stop.vi" Type="VI" URL="../Libraries/Should the module stop.vi"/>
-			<Item Name="Array string builder.vi" Type="VI" URL="../Libraries/Array string builder.vi"/>
+			<Item Name="TESTS" Type="Folder">
+				<Item Name="SERIE" Type="Folder"/>
+				<Item Name="DAQ-AI" Type="Folder">
+					<Item Name="Test DAQ-AI API-RT.vi" Type="VI" URL="../Libraries/DAQ-AI/Test DAQ-AI API-RT.vi"/>
+					<Item Name="Test DAQ-AI API.vi" Type="VI" URL="../Libraries/DAQ-AI/Test DAQ-AI API.vi"/>
+				</Item>
+				<Item Name="NI-XNET" Type="Folder">
+					<Item Name="Test NI-XNET API.vi" Type="VI" URL="../Libraries/NI-XNET/Test NI-XNET API.vi"/>
+				</Item>
+				<Item Name="DAQ-DI" Type="Folder">
+					<Item Name="Test DAQ-DI API-RT.vi" Type="VI" URL="../Libraries/DAQ-DI/Test DAQ-DI API-RT.vi"/>
+					<Item Name="Test DAQ-DI API.vi" Type="VI" URL="../Libraries/DAQ-DI/Test DAQ-DI API.vi"/>
+				</Item>
+				<Item Name="TCP" Type="Folder">
+					<Item Name="Test TCP API-RT.vi" Type="VI" URL="../Libraries/TCP/Test TCP API-RT.vi"/>
+					<Item Name="Test TCP API.vi" Type="VI" URL="../Libraries/TCP/Test TCP API.vi"/>
+				</Item>
+				<Item Name="CHEF" Type="Folder">
+					<Item Name="Test Master API.vi" Type="VI" URL="../Libraries/Master/Test Master API.vi"/>
+					<Item Name="Test Master API-RT.vi" Type="VI" URL="../Libraries/Master/Test Master API-RT.vi"/>
+				</Item>
+			</Item>
 		</Item>
-		<Item Name="Testers" Type="Folder">
-			<Item Name="Test DAQ-AI API-RT.vi" Type="VI" URL="../Libraries/DAQ-AI/Test DAQ-AI API-RT.vi"/>
-			<Item Name="Test DAQ-DI API-RT.vi" Type="VI" URL="../Libraries/DAQ-DI/Test DAQ-DI API-RT.vi"/>
-			<Item Name="Test Master API-RT.vi" Type="VI" URL="../Libraries/Master/Test Master API-RT.vi"/>
-			<Item Name="Test SERIE API-RT.vi" Type="VI" URL="../Libraries/SERIE/Test SERIE API-RT.vi"/>
-			<Item Name="Test TCP API-RT.vi" Type="VI" URL="../Libraries/TCP/Test TCP API-RT.vi"/>
+		<Item Name="TOOLS" Type="Folder">
+			<Item Name="Array string builder.vi" Type="VI" URL="../Libraries/Array string builder.vi"/>
+			<Item Name="Launcher.vi" Type="VI" URL="../Libraries/Launcher.vi"/>
+			<Item Name="Should the module stop.vi" Type="VI" URL="../Libraries/Should the module stop.vi"/>
+			<Item Name="UDP sender for debuging.vi" Type="VI" URL="../Libraries/UDP sender for debuging.vi"/>
 		</Item>
 		<Item Name="Chassis" Type="cRIO Chassis">
-			<Property Name="crio.ProgrammingMode" Type="Str">fpga</Property>
+			<Property Name="crio.ProgrammingMode" Type="Str">express</Property>
 			<Property Name="crio.ResourceID" Type="Str">RIO0</Property>
 			<Property Name="crio.Type" Type="Str">cRIO-9054</Property>
 			<Property Name="NI.SortType" Type="Int">3</Property>
 			<Item Name="Real-Time Scan Resources" Type="Module Container">
 				<Property Name="crio.ModuleContainerType" Type="Str">crio.RSIModuleContainer</Property>
+				<Item Name="Mod4" Type="RIO C Series Module">
+					<Property Name="crio.Calibration" Type="Str">1</Property>
+					<Property Name="crio.Location" Type="Str">Slot 4</Property>
+					<Property Name="crio.RequiresValidation" Type="Bool">false</Property>
+					<Property Name="crio.SDcounterSlaveChannelMask" Type="Str">0</Property>
+					<Property Name="crio.SDCounterSlaveMasterSlot" Type="Str">0</Property>
+					<Property Name="crio.SDInputFilter" Type="Str">128</Property>
+					<Property Name="crio.SupportsDynamicRes" Type="Bool">false</Property>
+					<Property Name="crio.Type" Type="Str">NI 9871</Property>
+					<Property Name="cRIOModule.DigitalIOMode" Type="Str">0</Property>
+					<Property Name="cRIOModule.EnableSpecialtyDigital" Type="Str">false</Property>
+					<Property Name="cRIOModule.kBaudRateDivider1" Type="Str">384</Property>
+					<Property Name="cRIOModule.kBaudRateDivider2" Type="Str">384</Property>
+					<Property Name="cRIOModule.kBaudRateDivider3" Type="Str">384</Property>
+					<Property Name="cRIOModule.kBaudRateDivider4" Type="Str">384</Property>
+					<Property Name="cRIOModule.kBaudRatePrescaler1" Type="Str">1</Property>
+					<Property Name="cRIOModule.kBaudRatePrescaler2" Type="Str">1</Property>
+					<Property Name="cRIOModule.kBaudRatePrescaler3" Type="Str">1</Property>
+					<Property Name="cRIOModule.kBaudRatePrescaler4" Type="Str">1</Property>
+					<Property Name="cRIOModule.kDataBits1" Type="Str">4</Property>
+					<Property Name="cRIOModule.kDataBits2" Type="Str">4</Property>
+					<Property Name="cRIOModule.kDataBits3" Type="Str">4</Property>
+					<Property Name="cRIOModule.kDataBits4" Type="Str">4</Property>
+					<Property Name="cRIOModule.kDesiredBaudRate1" Type="Str">9,600000E+3</Property>
+					<Property Name="cRIOModule.kDesiredBaudRate2" Type="Str">9,600000E+3</Property>
+					<Property Name="cRIOModule.kDesiredBaudRate3" Type="Str">9,600000E+3</Property>
+					<Property Name="cRIOModule.kDesiredBaudRate4" Type="Str">9,600000E+3</Property>
+					<Property Name="cRIOModule.kFlowControl1" Type="Str">1</Property>
+					<Property Name="cRIOModule.kFlowControl2" Type="Str">1</Property>
+					<Property Name="cRIOModule.kFlowControl3" Type="Str">1</Property>
+					<Property Name="cRIOModule.kFlowControl4" Type="Str">1</Property>
+					<Property Name="cRIOModule.kParity1" Type="Str">1</Property>
+					<Property Name="cRIOModule.kParity2" Type="Str">1</Property>
+					<Property Name="cRIOModule.kParity3" Type="Str">1</Property>
+					<Property Name="cRIOModule.kParity4" Type="Str">1</Property>
+					<Property Name="cRIOModule.kStopBits1" Type="Str">1</Property>
+					<Property Name="cRIOModule.kStopBits2" Type="Str">1</Property>
+					<Property Name="cRIOModule.kStopBits3" Type="Str">1</Property>
+					<Property Name="cRIOModule.kStopBits4" Type="Str">1</Property>
+					<Property Name="cRIOModule.kXcvrMode1" Type="Str">"00"</Property>
+					<Property Name="cRIOModule.kXcvrMode2" Type="Str">"00"</Property>
+					<Property Name="cRIOModule.kXcvrMode3" Type="Str">"00"</Property>
+					<Property Name="cRIOModule.kXcvrMode4" Type="Str">"00"</Property>
+					<Item Name="Port1" Type="RIO Subresource"/>
+					<Item Name="Port2" Type="RIO Subresource"/>
+					<Item Name="Port3" Type="RIO Subresource"/>
+					<Item Name="Port4" Type="RIO Subresource"/>
+				</Item>
 			</Item>
 			<Item Name="Real-Time Resources" Type="Module Container">
 				<Property Name="crio.ModuleContainerType" Type="Str">crio.DAQModuleContainer</Property>
@@ -163,9 +233,131 @@ AddOutputFilter chunkFilter
 					<Property Name="cRIOModule.DigitalIOMode" Type="Str">0</Property>
 					<Property Name="cRIOModule.EnableSpecialtyDigital" Type="Str">false</Property>
 				</Item>
+				<Item Name="Mod2" Type="RIO C Series Module">
+					<Property Name="crio.Calibration" Type="Str">1</Property>
+					<Property Name="crio.Location" Type="Str">Slot 2</Property>
+					<Property Name="crio.RequiresValidation" Type="Bool">false</Property>
+					<Property Name="crio.SDCounterCountDir0" Type="Str">0</Property>
+					<Property Name="crio.SDCounterCountDir1" Type="Str">0</Property>
+					<Property Name="crio.SDCounterCountDir2" Type="Str">0</Property>
+					<Property Name="crio.SDCounterCountDir3" Type="Str">0</Property>
+					<Property Name="crio.SDCounterCountEvent0" Type="Str">0</Property>
+					<Property Name="crio.SDCounterCountEvent0INTMode0" Type="Str">0</Property>
+					<Property Name="crio.SDCounterCountEvent0INTMode1" Type="Str">0</Property>
+					<Property Name="crio.SDCounterCountEvent0INTMode2" Type="Str">3</Property>
+					<Property Name="crio.SDCounterCountEvent0INTMode3" Type="Str">0</Property>
+					<Property Name="crio.SDCounterCountEvent1" Type="Str">0</Property>
+					<Property Name="crio.SDCounterCountEvent1INTMode0" Type="Str">0</Property>
+					<Property Name="crio.SDCounterCountEvent1INTMode1" Type="Str">0</Property>
+					<Property Name="crio.SDCounterCountEvent1INTMode2" Type="Str">3</Property>
+					<Property Name="crio.SDCounterCountEvent1INTMode3" Type="Str">0</Property>
+					<Property Name="crio.SDCounterCountEvent2" Type="Str">0</Property>
+					<Property Name="crio.SDCounterCountEvent2INTMode0" Type="Str">0</Property>
+					<Property Name="crio.SDCounterCountEvent2INTMode1" Type="Str">0</Property>
+					<Property Name="crio.SDCounterCountEvent2INTMode2" Type="Str">3</Property>
+					<Property Name="crio.SDCounterCountEvent2INTMode3" Type="Str">0</Property>
+					<Property Name="crio.SDCounterCountEvent3" Type="Str">0</Property>
+					<Property Name="crio.SDCounterCountEvent3INTMode0" Type="Str">0</Property>
+					<Property Name="crio.SDCounterCountEvent3INTMode1" Type="Str">0</Property>
+					<Property Name="crio.SDCounterCountEvent3INTMode2" Type="Str">3</Property>
+					<Property Name="crio.SDCounterCountEvent3INTMode3" Type="Str">0</Property>
+					<Property Name="crio.SDCounterCountSource0" Type="Str">0</Property>
+					<Property Name="crio.SDCounterCountSource0INTMode0" Type="Str">0</Property>
+					<Property Name="crio.SDCounterCountSource0INTMode1" Type="Str">2</Property>
+					<Property Name="crio.SDCounterCountSource0INTMode2" Type="Str">2</Property>
+					<Property Name="crio.SDCounterCountSource0INTMode3" Type="Str">0</Property>
+					<Property Name="crio.SDCounterCountSource1" Type="Str">0</Property>
+					<Property Name="crio.SDCounterCountSource1INTMode0" Type="Str">0</Property>
+					<Property Name="crio.SDCounterCountSource1INTMode1" Type="Str">2</Property>
+					<Property Name="crio.SDCounterCountSource1INTMode2" Type="Str">2</Property>
+					<Property Name="crio.SDCounterCountSource1INTMode3" Type="Str">0</Property>
+					<Property Name="crio.SDCounterCountSource2" Type="Str">0</Property>
+					<Property Name="crio.SDCounterCountSource2INTMode0" Type="Str">0</Property>
+					<Property Name="crio.SDCounterCountSource2INTMode1" Type="Str">2</Property>
+					<Property Name="crio.SDCounterCountSource2INTMode2" Type="Str">2</Property>
+					<Property Name="crio.SDCounterCountSource2INTMode3" Type="Str">0</Property>
+					<Property Name="crio.SDCounterCountSource3" Type="Str">0</Property>
+					<Property Name="crio.SDCounterCountSource3INTMode0" Type="Str">0</Property>
+					<Property Name="crio.SDCounterCountSource3INTMode1" Type="Str">2</Property>
+					<Property Name="crio.SDCounterCountSource3INTMode2" Type="Str">2</Property>
+					<Property Name="crio.SDCounterCountSource3INTMode3" Type="Str">0</Property>
+					<Property Name="crio.SDCounterGateSource0" Type="Str">3</Property>
+					<Property Name="crio.SDCounterGateSource0INTMode0" Type="Str">3</Property>
+					<Property Name="crio.SDCounterGateSource0INTMode1" Type="Str">0</Property>
+					<Property Name="crio.SDCounterGateSource0INTMode2" Type="Str">0</Property>
+					<Property Name="crio.SDCounterGateSource0INTMode3" Type="Str">4</Property>
+					<Property Name="crio.SDCounterGateSource1" Type="Str">3</Property>
+					<Property Name="crio.SDCounterGateSource1INTMode0" Type="Str">3</Property>
+					<Property Name="crio.SDCounterGateSource1INTMode1" Type="Str">0</Property>
+					<Property Name="crio.SDCounterGateSource1INTMode2" Type="Str">0</Property>
+					<Property Name="crio.SDCounterGateSource1INTMode3" Type="Str">4</Property>
+					<Property Name="crio.SDCounterGateSource2" Type="Str">3</Property>
+					<Property Name="crio.SDCounterGateSource2INTMode0" Type="Str">3</Property>
+					<Property Name="crio.SDCounterGateSource2INTMode1" Type="Str">0</Property>
+					<Property Name="crio.SDCounterGateSource2INTMode2" Type="Str">0</Property>
+					<Property Name="crio.SDCounterGateSource2INTMode3" Type="Str">4</Property>
+					<Property Name="crio.SDCounterGateSource3" Type="Str">3</Property>
+					<Property Name="crio.SDCounterGateSource3INTMode0" Type="Str">3</Property>
+					<Property Name="crio.SDCounterGateSource3INTMode1" Type="Str">0</Property>
+					<Property Name="crio.SDCounterGateSource3INTMode2" Type="Str">0</Property>
+					<Property Name="crio.SDCounterGateSource3INTMode3" Type="Str">4</Property>
+					<Property Name="crio.SDCounterMeasurement0" Type="Str">0</Property>
+					<Property Name="crio.SDCounterMeasurement1" Type="Str">0</Property>
+					<Property Name="crio.SDCounterMeasurement2" Type="Str">0</Property>
+					<Property Name="crio.SDCounterMeasurement3" Type="Str">0</Property>
+					<Property Name="crio.SDCounterOutputMode0" Type="Str">0</Property>
+					<Property Name="crio.SDCounterOutputMode1" Type="Str">0</Property>
+					<Property Name="crio.SDCounterOutputMode2" Type="Str">0</Property>
+					<Property Name="crio.SDCounterOutputMode3" Type="Str">0</Property>
+					<Property Name="crio.SDcounterSlaveChannelMask" Type="Str">0</Property>
+					<Property Name="crio.SDCounterSlaveMasterSlot" Type="Str">0</Property>
+					<Property Name="crio.SDCounterTerminalCount0" Type="Str">0</Property>
+					<Property Name="crio.SDCounterTerminalCount1" Type="Str">0</Property>
+					<Property Name="crio.SDCounterTerminalCount2" Type="Str">0</Property>
+					<Property Name="crio.SDCounterTerminalCount3" Type="Str">0</Property>
+					<Property Name="crio.SDCounterTimebase0INTMod0" Type="Str">0</Property>
+					<Property Name="crio.SDCounterTimebase0INTMod1" Type="Str">0</Property>
+					<Property Name="crio.SDCounterTimebase0INTMod2" Type="Str">0</Property>
+					<Property Name="crio.SDCounterTimebase0INTMod3" Type="Str">0</Property>
+					<Property Name="crio.SDCounterTimebase1INTMod0" Type="Str">0</Property>
+					<Property Name="crio.SDCounterTimebase1INTMod1" Type="Str">0</Property>
+					<Property Name="crio.SDCounterTimebase1INTMod2" Type="Str">0</Property>
+					<Property Name="crio.SDCounterTimebase1INTMod3" Type="Str">0</Property>
+					<Property Name="crio.SDCounterTimebase2INTMod0" Type="Str">0</Property>
+					<Property Name="crio.SDCounterTimebase2INTMod1" Type="Str">0</Property>
+					<Property Name="crio.SDCounterTimebase2INTMod2" Type="Str">0</Property>
+					<Property Name="crio.SDCounterTimebase2INTMod3" Type="Str">0</Property>
+					<Property Name="crio.SDCounterTimebase3INTMod0" Type="Str">0</Property>
+					<Property Name="crio.SDCounterTimebase3INTMod1" Type="Str">0</Property>
+					<Property Name="crio.SDCounterTimebase3INTMod2" Type="Str">0</Property>
+					<Property Name="crio.SDCounterTimebase3INTMod3" Type="Str">0</Property>
+					<Property Name="crio.SDInputFilter" Type="Str">128</Property>
+					<Property Name="crio.SDPWMPeriod0" Type="Str">0</Property>
+					<Property Name="crio.SDPWMPeriod1" Type="Str">0</Property>
+					<Property Name="crio.SDPWMPeriod2" Type="Str">0</Property>
+					<Property Name="crio.SDPWMPeriod3" Type="Str">0</Property>
+					<Property Name="crio.SDQuadIndexMode0" Type="Str">0</Property>
+					<Property Name="crio.SDQuadTimebase0" Type="Str">0</Property>
+					<Property Name="crio.SupportsDynamicRes" Type="Bool">true</Property>
+					<Property Name="crio.Type" Type="Str">NI 9402</Property>
+					<Property Name="cRIOModule.DigitalIOMode" Type="Str">0</Property>
+					<Property Name="cRIOModule.EnableSpecialtyDigital" Type="Str">false</Property>
+					<Property Name="cRIOModule.kInitialLineDirection" Type="Str">"0000"</Property>
+				</Item>
+				<Item Name="Mod3" Type="RIO C Series Module">
+					<Property Name="crio.Calibration" Type="Str">1</Property>
+					<Property Name="crio.Location" Type="Str">Slot 3</Property>
+					<Property Name="crio.RequiresValidation" Type="Bool">false</Property>
+					<Property Name="crio.SDcounterSlaveChannelMask" Type="Str">0</Property>
+					<Property Name="crio.SDCounterSlaveMasterSlot" Type="Str">0</Property>
+					<Property Name="crio.SDInputFilter" Type="Str">128</Property>
+					<Property Name="crio.SupportsDynamicRes" Type="Bool">false</Property>
+					<Property Name="crio.Type" Type="Str">NI 9862</Property>
+					<Property Name="cRIOModule.DigitalIOMode" Type="Str">0</Property>
+					<Property Name="cRIOModule.EnableSpecialtyDigital" Type="Str">false</Property>
+				</Item>
 			</Item>
 		</Item>
-		<Item Name="Launcher.vi" Type="VI" URL="../Libraries/Launcher.vi"/>
 		<Item Name="Dependencies" Type="Dependencies"/>
 		<Item Name="Build Specifications" Type="Build"/>
 	</Item>
