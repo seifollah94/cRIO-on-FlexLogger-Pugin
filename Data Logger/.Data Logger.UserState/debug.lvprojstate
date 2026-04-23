@@ -18,5 +18,19 @@
   </Target>
   <Target name="RT CompactRIO Target">
     <EnableDebuggingForAllVIs>0</EnableDebuggingForAllVIs>
+    <VI name="TCP.lvlib:Main.vi">
+      <Breakpoints>
+        <NodeIndexes>
+        </NodeIndexes>
+        <SignalIndexes>
+        </SignalIndexes>
+      </Breakpoints>
+      <Probes>
+        <Generic>
+          <SignalUID value="6890"/>
+          <SignalUID value="7474"/>
+        </Generic>
+      </Probes>
+    </VI>
   </Target>
 </Configuration>

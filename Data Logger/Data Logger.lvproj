@@ -18,9 +18,10 @@
 		<Property Name="server.vi.propertiesEnabled" Type="Bool">true</Property>
 		<Property Name="specify.custom.address" Type="Bool">false</Property>
 		<Item Name="DEBUG" Type="Folder">
+			<Item Name="Tram UDP debug.ctl" Type="VI" URL="../Libraries/DEBUG/Tram UDP debug.ctl"/>
 			<Item Name="Receiver UDP for debuging.vi" Type="VI" URL="../Libraries/DEBUG/Receiver UDP for debuging.vi"/>
 			<Item Name="Sender UDP for debuging.vi" Type="VI" URL="../Libraries/DEBUG/Sender UDP for debuging.vi"/>
-			<Item Name="Tram UDP debug.ctl" Type="VI" URL="../Libraries/DEBUG/Tram UDP debug.ctl"/>
+			<Item Name="VIRTUAL TCP.vi" Type="VI" URL="../Libraries/DEBUG/VIRTUAL TCP.vi"/>
 		</Item>
 		<Item Name="Dependencies" Type="Dependencies"/>
 		<Item Name="Build Specifications" Type="Build"/>
