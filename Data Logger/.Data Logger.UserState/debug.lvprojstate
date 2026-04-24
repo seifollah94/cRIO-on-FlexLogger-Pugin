@@ -27,8 +27,7 @@
       </Breakpoints>
       <Probes>
         <Generic>
-          <SignalUID value="6890"/>
-          <SignalUID value="7474"/>
+          <SignalUID value="3337"/>
         </Generic>
       </Probes>
     </VI>
