@@ -1,6 +1,33 @@
 <Configuration>
   <Target name="My Computer">
     <EnableDebuggingForAllVIs>0</EnableDebuggingForAllVIs>
+    <VI name="VIRTUAL NETWORK STREAM.vi">
+      <Breakpoints>
+        <NodeIndexes>
+        </NodeIndexes>
+        <SignalIndexes>
+        </SignalIndexes>
+      </Breakpoints>
+      <Probes>
+        <Generic>
+          <SignalUID value="3135"/>
+        </Generic>
+      </Probes>
+    </VI>
+    <VI name="VIRTUAL TCP.vi">
+      <Breakpoints>
+        <NodeIndexes>
+        </NodeIndexes>
+        <SignalIndexes>
+        </SignalIndexes>
+      </Breakpoints>
+      <Probes>
+        <Generic>
+          <SignalUID value="1690"/>
+          <SignalUID value="227"/>
+        </Generic>
+      </Probes>
+    </VI>
   </Target>
   <Target name="RT CompactRIO Target">
     <EnableDebuggingForAllVIs>0</EnableDebuggingForAllVIs>
