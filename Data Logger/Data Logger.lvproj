@@ -2,10 +2,6 @@
 <Project Type="Project" LVVersion="26008000">
 	<Property Name="NI.LV.All.SaveVersion" Type="Str">26.0</Property>
 	<Property Name="NI.LV.All.SourceOnly" Type="Bool">true</Property>
-	<Property Name="varPersistentID:{24E850CC-8A64-4666-818E-73602E09EFD1}" Type="Ref">/RT CompactRIO Target/MODULES/PRODUCEURS/DAQ-DI/DAQ-DI.lvlib/DAQmx/Process DAQ-DI</Property>
-	<Property Name="varPersistentID:{4C79B816-FA06-40C3-BA60-2AD871EED0FC}" Type="Ref">/RT CompactRIO Target/MODULES/PRODUCEURS/DAQ-AI/DAQ-AI.lvlib/DAQmx/Process DAQ-AI</Property>
-	<Property Name="varPersistentID:{A013EBC8-AB03-4A0E-A72E-23FDE2A5F18E}" Type="Ref">/RT CompactRIO Target/MODULES/PRODUCEURS/NI-XNET/NI-XNET.lvlib/XNET/Process XNET</Property>
-	<Property Name="varPersistentID:{D7AD752C-A7B2-4F61-BF0A-A0276844889B}" Type="Ref">/RT CompactRIO Target/MODULES/CONSUMMERS/TCP/TCP.lvlib/TCP/Process data</Property>
 	<Item Name="My Computer" Type="My Computer">
 		<Property Name="NI.SortType" Type="Int">3</Property>
 		<Property Name="server.app.propertiesEnabled" Type="Bool">true</Property>
@@ -111,6 +107,8 @@ AddOutputFilter chunkFilter
 			<Item Name="Configuration cRIO.ctl" Type="VI" URL="../Libraries/Type_def_data_formating/Configuration cRIO.ctl"/>
 			<Item Name="Data.ctl" Type="VI" URL="../Libraries/DEBUG/Data.ctl"/>
 			<Item Name="Launch typedef.ctl" Type="VI" URL="../Libraries/Type_def_data_formating/Launch typedef.ctl"/>
+			<Item Name="Serial characters.ctl" Type="VI" URL="../Libraries/Type_def_data_formating/Serial characters.ctl"/>
+			<Item Name="Serial setting.ctl" Type="VI" URL="../Libraries/Type_def_data_formating/Serial setting.ctl"/>
 			<Item Name="Trame.ctl" Type="VI" URL="../Libraries/Type_def_data_formating/Trame.ctl"/>
 		</Item>
 		<Item Name="MODULES" Type="Folder">
@@ -119,7 +117,9 @@ AddOutputFilter chunkFilter
 				<Item Name="Master.lvlib" Type="Library" URL="../Libraries/Master/Master.lvlib"/>
 			</Item>
 			<Item Name="PRODUCEURS" Type="Folder">
-				<Item Name="SERIE" Type="Folder"/>
+				<Item Name="NI-VISA" Type="Folder">
+					<Item Name="NI-VISA.lvlib" Type="Library" URL="../Libraries/NI-VISA/NI-VISA.lvlib"/>
+				</Item>
 				<Item Name="DAQ-AI" Type="Folder">
 					<Item Name="DAQ-AI.lvlib" Type="Library" URL="../Libraries/DAQ-AI/DAQ-AI.lvlib"/>
 				</Item>
@@ -136,7 +136,9 @@ AddOutputFilter chunkFilter
 				</Item>
 			</Item>
 			<Item Name="TESTS" Type="Folder">
-				<Item Name="SERIE" Type="Folder"/>
+				<Item Name="SERIE" Type="Folder">
+					<Item Name="Test NI-VISA API.vi" Type="VI" URL="../Libraries/NI-VISA/Test NI-VISA API.vi"/>
+				</Item>
 				<Item Name="DAQ-AI" Type="Folder">
 					<Item Name="Test DAQ-AI API-RT.vi" Type="VI" URL="../Libraries/DAQ-AI/Test DAQ-AI API-RT.vi"/>
 					<Item Name="Test DAQ-AI API.vi" Type="VI" URL="../Libraries/DAQ-AI/Test DAQ-AI API.vi"/>
