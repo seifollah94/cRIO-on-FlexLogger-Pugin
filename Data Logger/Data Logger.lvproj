@@ -18,6 +18,7 @@
 			<Item Name="Receiver UDP for debuging.vi" Type="VI" URL="../Libraries/DEBUG/Receiver UDP for debuging.vi"/>
 			<Item Name="Sender UDP for debuging.vi" Type="VI" URL="../Libraries/DEBUG/Sender UDP for debuging.vi"/>
 			<Item Name="VIRTUAL TCP.vi" Type="VI" URL="../Libraries/DEBUG/VIRTUAL TCP.vi"/>
+			<Item Name="VIRTUAL N-S.vi" Type="VI" URL="../Libraries/DEBUG/VIRTUAL N-S.vi"/>
 		</Item>
 		<Item Name="TESTS" Type="Folder">
 			<Item Name="SERIE" Type="Folder">
@@ -35,8 +36,8 @@
 				<Item Name="Test DAQ-DI API.vi" Type="VI" URL="../Libraries/DAQ-DI/Test DAQ-DI API.vi"/>
 			</Item>
 			<Item Name="TCP" Type="Folder">
-				<Item Name="Test TCP API-RT.vi" Type="VI" URL="../Libraries/TCP/Test TCP API-RT.vi"/>
-				<Item Name="Test TCP API.vi" Type="VI" URL="../Libraries/TCP/Test TCP API.vi"/>
+				<Item Name="Test N-S API-RT.vi" Type="VI" URL="../Libraries/N-S/Test N-S API-RT.vi"/>
+				<Item Name="Test N-S API.vi" Type="VI" URL="../Libraries/N-S/Test N-S API.vi"/>
 			</Item>
 			<Item Name="CHEF" Type="Folder">
 				<Item Name="Test Master API.vi" Type="VI" URL="../Libraries/Master/Test Master API.vi"/>
@@ -155,8 +156,8 @@ AddOutputFilter chunkFilter
 				</Item>
 			</Item>
 			<Item Name="CONSUMMERS" Type="Folder">
-				<Item Name="TCP" Type="Folder">
-					<Item Name="TCP.lvlib" Type="Library" URL="../Libraries/TCP/TCP.lvlib"/>
+				<Item Name="N-S" Type="Folder">
+					<Item Name="N-S.lvlib" Type="Library" URL="../Libraries/N-S/N-S.lvlib"/>
 				</Item>
 			</Item>
 		</Item>
