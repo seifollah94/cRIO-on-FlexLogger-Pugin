@@ -17,6 +17,7 @@
 			<Item Name="Tram UDP debug.ctl" Type="VI" URL="../Libraries/DEBUG/Tram UDP debug.ctl"/>
 			<Item Name="Receiver UDP for debuging.vi" Type="VI" URL="../Libraries/DEBUG/Receiver UDP for debuging.vi"/>
 			<Item Name="Sender UDP for debuging.vi" Type="VI" URL="../Libraries/DEBUG/Sender UDP for debuging.vi"/>
+			<Item Name="digital_debug.vi" Type="VI" URL="../Libraries/DEBUG/digital_debug.vi"/>
 			<Item Name="VIRTUAL TCP.vi" Type="VI" URL="../Libraries/DEBUG/VIRTUAL TCP.vi"/>
 		</Item>
 		<Item Name="TESTS" Type="Folder">
@@ -361,7 +362,6 @@ AddOutputFilter chunkFilter
 				</Item>
 			</Item>
 		</Item>
-		<Item Name="digital_debug.vi" Type="VI" URL="../Libraries/DEBUG/digital_debug.vi"/>
 		<Item Name="Dependencies" Type="Dependencies"/>
 		<Item Name="Build Specifications" Type="Build">
 			<Item Name="My Real-Time Application" Type="{69A947D5-514E-4E75-818E-69657C0547D8}">
