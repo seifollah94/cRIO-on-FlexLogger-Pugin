@@ -100,6 +100,7 @@
 		<Item Name="Plug-in channels.vi" Type="VI" URL="../Plug-in channels.vi"/>
 		<Item Name="Send formated data.vi" Type="VI" URL="../Send formated data.vi"/>
 		<Item Name="Stopped comm ask.vi" Type="VI" URL="../Stopped comm ask.vi"/>
+		<Item Name="cRIO configuration from file.vi" Type="VI" URL="../cRIO configuration from file.vi"/>
 	</Item>
 	<Item Name="Main.vi" Type="VI" URL="../Main.vi">
 		<Property Name="NI.LibItem.Scope" Type="Int">2</Property>
