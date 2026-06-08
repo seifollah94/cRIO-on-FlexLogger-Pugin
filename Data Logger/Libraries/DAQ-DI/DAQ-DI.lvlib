@@ -98,6 +98,8 @@
 	<Item Name="DAQmx" Type="Folder">
 		<Item Name="Signal creation.vi" Type="VI" URL="../Signal creation.vi"/>
 		<Item Name="Task processing.vi" Type="VI" URL="../Task processing.vi"/>
+		<Item Name="Modules configuration.vi" Type="VI" URL="../Modules configuration.vi"/>
+		<Item Name="Get data for broadcast.vi" Type="VI" URL="../Get data for broadcast.vi"/>
 	</Item>
 	<Item Name="Main.vi" Type="VI" URL="../Main.vi">
 		<Property Name="NI.LibItem.Scope" Type="Int">2</Property>

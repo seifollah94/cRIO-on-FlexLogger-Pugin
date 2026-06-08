@@ -148,14 +148,14 @@ DirectoryIndex index.htm
 				<Item Name="Master.lvlib" Type="Library" URL="../Libraries/Master/Master.lvlib"/>
 			</Item>
 			<Item Name="PRODUCEURS" Type="Folder">
-				<Item Name="NI-VISA" Type="Folder">
-					<Item Name="NI-VISA.lvlib" Type="Library" URL="../Libraries/NI-VISA/NI-VISA.lvlib"/>
-				</Item>
 				<Item Name="DAQ-AI" Type="Folder">
 					<Item Name="DAQ-AI.lvlib" Type="Library" URL="../Libraries/DAQ-AI/DAQ-AI.lvlib"/>
 				</Item>
 				<Item Name="DAQ-DI" Type="Folder">
 					<Item Name="DAQ-DI.lvlib" Type="Library" URL="../Libraries/DAQ-DI/DAQ-DI.lvlib"/>
+				</Item>
+				<Item Name="NI-VISA" Type="Folder">
+					<Item Name="NI-VISA.lvlib" Type="Library" URL="../Libraries/NI-VISA/NI-VISA.lvlib"/>
 				</Item>
 				<Item Name="NI-XNET" Type="Folder">
 					<Item Name="NI-XNET.lvlib" Type="Library" URL="../Libraries/NI-XNET/NI-XNET.lvlib"/>
@@ -168,6 +168,8 @@ DirectoryIndex index.htm
 			</Item>
 		</Item>
 		<Item Name="TOOLS" Type="Folder">
+			<Item Name="Array builder for channels configuration.vi" Type="VI" URL="../Libraries/Array builder for channels configuration.vi"/>
+			<Item Name="Array builder for modules configuration.vi" Type="VI" URL="../Libraries/Array builder for modules configuration.vi"/>
 			<Item Name="Array string builder.vi" Type="VI" URL="../Libraries/Array string builder.vi"/>
 			<Item Name="Launcher.vi" Type="VI" URL="../Libraries/Launcher.vi"/>
 			<Item Name="Should the module stop.vi" Type="VI" URL="../Libraries/Should the module stop.vi"/>

@@ -32,5 +32,42 @@
   </Target>
   <Target name="RT CompactRIO Target">
     <EnableDebuggingForAllVIs>0</EnableDebuggingForAllVIs>
+    <VI name="DAQ-AI.lvlib:Get data for broadcast.vi">
+      <Breakpoints>
+        <NodeIndexes>
+        </NodeIndexes>
+        <SignalIndexes>
+        </SignalIndexes>
+      </Breakpoints>
+      <Probes>
+        <Generic>
+        </Generic>
+      </Probes>
+    </VI>
+    <VI name="DAQ-AI.lvlib:Main.vi">
+      <Breakpoints>
+        <NodeIndexes>
+        </NodeIndexes>
+        <SignalIndexes>
+        </SignalIndexes>
+      </Breakpoints>
+      <Probes>
+        <Generic>
+        </Generic>
+      </Probes>
+    </VI>
+    <VI name="DAQ-DI.lvlib:Get data for broadcast.vi">
+      <Breakpoints>
+        <NodeIndexes>
+        </NodeIndexes>
+        <SignalIndexes>
+        </SignalIndexes>
+      </Breakpoints>
+      <Probes>
+        <Generic>
+          <SignalUID value="428"/>
+        </Generic>
+      </Probes>
+    </VI>
   </Target>
 </Configuration>
