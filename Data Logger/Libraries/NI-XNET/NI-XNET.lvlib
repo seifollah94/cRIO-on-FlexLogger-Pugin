@@ -98,6 +98,9 @@
 	<Item Name="XNET" Type="Folder">
 		<Item Name="Signal creation.vi" Type="VI" URL="../Signal creation.vi"/>
 		<Item Name="Task processing.vi" Type="VI" URL="../Task processing.vi"/>
+		<Item Name="Clear tasks.vi" Type="VI" URL="../Clear tasks.vi"/>
+		<Item Name="Get data for broadcast.vi" Type="VI" URL="../Get data for broadcast.vi"/>
+		<Item Name="Module configuration.vi" Type="VI" URL="../Module configuration.vi"/>
 	</Item>
 	<Item Name="Main.vi" Type="VI" URL="../Main.vi">
 		<Property Name="NI.LibItem.Scope" Type="Int">2</Property>

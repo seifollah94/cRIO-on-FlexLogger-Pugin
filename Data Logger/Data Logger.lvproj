@@ -137,7 +137,9 @@ DirectoryIndex index.htm
 			<Item Name="Configuration cRIO.ctl" Type="VI" URL="../Libraries/Type_def_data_formating/Configuration cRIO.ctl"/>
 			<Item Name="Data.ctl" Type="VI" URL="../Libraries/DEBUG/Data.ctl"/>
 			<Item Name="Launch typedef.ctl" Type="VI" URL="../Libraries/Type_def_data_formating/Launch typedef.ctl"/>
-			<Item Name="Module configuration.ctl" Type="VI" URL="../Libraries/Type_def_data_formating/Module configuration.ctl"/>
+			<Item Name="Module configuration for DI-AI.ctl" Type="VI" URL="../Libraries/Type_def_data_formating/Module configuration for DI-AI.ctl"/>
+			<Item Name="Module configuration for VISA.ctl" Type="VI" URL="../Libraries/Type_def_data_formating/Module configuration for VISA.ctl"/>
+			<Item Name="Module configuration for XNET.ctl" Type="VI" URL="../Libraries/Type_def_data_formating/Module configuration for XNET.ctl"/>
 			<Item Name="Serial characters.ctl" Type="VI" URL="../Libraries/Type_def_data_formating/Serial characters.ctl"/>
 			<Item Name="Serial setting.ctl" Type="VI" URL="../Libraries/Type_def_data_formating/Serial setting.ctl"/>
 			<Item Name="Trame.ctl" Type="VI" URL="../Libraries/Type_def_data_formating/Trame.ctl"/>
@@ -169,7 +171,6 @@ DirectoryIndex index.htm
 		</Item>
 		<Item Name="TOOLS" Type="Folder">
 			<Item Name="Array builder for channels configuration.vi" Type="VI" URL="../Libraries/Array builder for channels configuration.vi"/>
-			<Item Name="Array builder for modules configuration.vi" Type="VI" URL="../Libraries/Array builder for modules configuration.vi"/>
 			<Item Name="Array string builder.vi" Type="VI" URL="../Libraries/Array string builder.vi"/>
 			<Item Name="Launcher.vi" Type="VI" URL="../Libraries/Launcher.vi"/>
 			<Item Name="Should the module stop.vi" Type="VI" URL="../Libraries/Should the module stop.vi"/>
