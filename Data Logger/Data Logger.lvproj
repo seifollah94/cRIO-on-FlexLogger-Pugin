@@ -138,6 +138,7 @@ DirectoryIndex index.htm
 			<Item Name="Data.ctl" Type="VI" URL="../Libraries/DEBUG/Data.ctl"/>
 			<Item Name="Launch typedef.ctl" Type="VI" URL="../Libraries/Type_def_data_formating/Launch typedef.ctl"/>
 			<Item Name="Module configuration for DI-AI.ctl" Type="VI" URL="../Libraries/Type_def_data_formating/Module configuration for DI-AI.ctl"/>
+			<Item Name="module configuration for SSD.ctl" Type="VI" URL="../Libraries/Type_def_data_formating/module configuration for SSD.ctl"/>
 			<Item Name="Module configuration for VISA.ctl" Type="VI" URL="../Libraries/Type_def_data_formating/Module configuration for VISA.ctl"/>
 			<Item Name="Module configuration for XNET.ctl" Type="VI" URL="../Libraries/Type_def_data_formating/Module configuration for XNET.ctl"/>
 			<Item Name="Serial characters.ctl" Type="VI" URL="../Libraries/Type_def_data_formating/Serial characters.ctl"/>
