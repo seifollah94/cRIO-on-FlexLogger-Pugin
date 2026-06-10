@@ -21,15 +21,15 @@
 			<Item Name="VIRTUAL TCP.vi" Type="VI" URL="../Libraries/DEBUG/VIRTUAL TCP.vi"/>
 		</Item>
 		<Item Name="TESTS" Type="Folder">
-			<Item Name="SERIE" Type="Folder">
+			<Item Name="NI-VISA" Type="Folder">
 				<Item Name="Test NI-VISA API.vi" Type="VI" URL="../Libraries/NI-VISA/Test NI-VISA API.vi"/>
+			</Item>
+			<Item Name="NI-XNET" Type="Folder">
+				<Item Name="Test NI-XNET API.vi" Type="VI" URL="../Libraries/NI-XNET/Test NI-XNET API.vi"/>
 			</Item>
 			<Item Name="DAQ-AI" Type="Folder">
 				<Item Name="Test DAQ-AI API-RT.vi" Type="VI" URL="../Libraries/DAQ-AI/Test DAQ-AI API-RT.vi"/>
 				<Item Name="Test DAQ-AI API.vi" Type="VI" URL="../Libraries/DAQ-AI/Test DAQ-AI API.vi"/>
-			</Item>
-			<Item Name="NI-XNET" Type="Folder">
-				<Item Name="Test NI-XNET API.vi" Type="VI" URL="../Libraries/NI-XNET/Test NI-XNET API.vi"/>
 			</Item>
 			<Item Name="DAQ-DI" Type="Folder">
 				<Item Name="Test DAQ-DI API-RT.vi" Type="VI" URL="../Libraries/DAQ-DI/Test DAQ-DI API-RT.vi"/>
@@ -166,6 +166,9 @@ DirectoryIndex index.htm
 			<Item Name="CONSUMMERS" Type="Folder">
 				<Item Name="TCP" Type="Folder">
 					<Item Name="TCP.lvlib" Type="Library" URL="../Libraries/TCP/TCP.lvlib"/>
+				</Item>
+				<Item Name="SSD" Type="Folder">
+					<Item Name="SSD.lvlib" Type="Library" URL="../Libraries/SSD/SSD.lvlib"/>
 				</Item>
 			</Item>
 		</Item>
