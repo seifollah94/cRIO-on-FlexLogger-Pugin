@@ -49,9 +49,9 @@
 	</Item>
 	<Item Name="RT CompactRIO Target" Type="RT CompactRIO">
 		<Property Name="alias.name" Type="Str">RT CompactRIO Target</Property>
-		<Property Name="alias.value" Type="Str">10.94.38.36</Property>
-		<Property Name="CCSymbols" Type="Str">OS,Linux;CPU,x64;DeviceCode,79DE;TARGET_TYPE,RT;</Property>
-		<Property Name="crio.ControllerPID" Type="Str">79DE</Property>
+		<Property Name="alias.value" Type="Str">10.94.38.51</Property>
+		<Property Name="CCSymbols" Type="Str">OS,Linux;CPU,x64;DeviceCode,78EA;TARGET_TYPE,RT;</Property>
+		<Property Name="crio.ControllerPID" Type="Str">78EA</Property>
 		<Property Name="host.ResponsivenessCheckEnabled" Type="Bool">true</Property>
 		<Property Name="host.ResponsivenessCheckPingDelay" Type="UInt">5000</Property>
 		<Property Name="host.ResponsivenessCheckPingTimeout" Type="UInt">1000</Property>
@@ -197,8 +197,8 @@ DirectoryIndex index.htm
 					<Property Name="crio.SDcounterSlaveChannelMask" Type="Str">0</Property>
 					<Property Name="crio.SDCounterSlaveMasterSlot" Type="Str">0</Property>
 					<Property Name="crio.SDInputFilter" Type="Str">128</Property>
-					<Property Name="crio.SupportsDynamicRes" Type="Bool">false</Property>
-					<Property Name="crio.Type" Type="Str">NI 9215</Property>
+					<Property Name="crio.SupportsDynamicRes" Type="Bool">true</Property>
+					<Property Name="crio.Type" Type="Str">NI 9205</Property>
 					<Property Name="cRIOModule.DigitalIOMode" Type="Str">0</Property>
 					<Property Name="cRIOModule.EnableSpecialtyDigital" Type="Str">false</Property>
 				</Item>
@@ -206,112 +206,13 @@ DirectoryIndex index.htm
 					<Property Name="crio.Calibration" Type="Str">1</Property>
 					<Property Name="crio.Location" Type="Str">Slot 2</Property>
 					<Property Name="crio.RequiresValidation" Type="Bool">false</Property>
-					<Property Name="crio.SDCounterCountDir0" Type="Str">0</Property>
-					<Property Name="crio.SDCounterCountDir1" Type="Str">0</Property>
-					<Property Name="crio.SDCounterCountDir2" Type="Str">0</Property>
-					<Property Name="crio.SDCounterCountDir3" Type="Str">0</Property>
-					<Property Name="crio.SDCounterCountEvent0" Type="Str">0</Property>
-					<Property Name="crio.SDCounterCountEvent0INTMode0" Type="Str">0</Property>
-					<Property Name="crio.SDCounterCountEvent0INTMode1" Type="Str">0</Property>
-					<Property Name="crio.SDCounterCountEvent0INTMode2" Type="Str">3</Property>
-					<Property Name="crio.SDCounterCountEvent0INTMode3" Type="Str">0</Property>
-					<Property Name="crio.SDCounterCountEvent1" Type="Str">0</Property>
-					<Property Name="crio.SDCounterCountEvent1INTMode0" Type="Str">0</Property>
-					<Property Name="crio.SDCounterCountEvent1INTMode1" Type="Str">0</Property>
-					<Property Name="crio.SDCounterCountEvent1INTMode2" Type="Str">3</Property>
-					<Property Name="crio.SDCounterCountEvent1INTMode3" Type="Str">0</Property>
-					<Property Name="crio.SDCounterCountEvent2" Type="Str">0</Property>
-					<Property Name="crio.SDCounterCountEvent2INTMode0" Type="Str">0</Property>
-					<Property Name="crio.SDCounterCountEvent2INTMode1" Type="Str">0</Property>
-					<Property Name="crio.SDCounterCountEvent2INTMode2" Type="Str">3</Property>
-					<Property Name="crio.SDCounterCountEvent2INTMode3" Type="Str">0</Property>
-					<Property Name="crio.SDCounterCountEvent3" Type="Str">0</Property>
-					<Property Name="crio.SDCounterCountEvent3INTMode0" Type="Str">0</Property>
-					<Property Name="crio.SDCounterCountEvent3INTMode1" Type="Str">0</Property>
-					<Property Name="crio.SDCounterCountEvent3INTMode2" Type="Str">3</Property>
-					<Property Name="crio.SDCounterCountEvent3INTMode3" Type="Str">0</Property>
-					<Property Name="crio.SDCounterCountSource0" Type="Str">0</Property>
-					<Property Name="crio.SDCounterCountSource0INTMode0" Type="Str">0</Property>
-					<Property Name="crio.SDCounterCountSource0INTMode1" Type="Str">2</Property>
-					<Property Name="crio.SDCounterCountSource0INTMode2" Type="Str">2</Property>
-					<Property Name="crio.SDCounterCountSource0INTMode3" Type="Str">0</Property>
-					<Property Name="crio.SDCounterCountSource1" Type="Str">0</Property>
-					<Property Name="crio.SDCounterCountSource1INTMode0" Type="Str">0</Property>
-					<Property Name="crio.SDCounterCountSource1INTMode1" Type="Str">2</Property>
-					<Property Name="crio.SDCounterCountSource1INTMode2" Type="Str">2</Property>
-					<Property Name="crio.SDCounterCountSource1INTMode3" Type="Str">0</Property>
-					<Property Name="crio.SDCounterCountSource2" Type="Str">0</Property>
-					<Property Name="crio.SDCounterCountSource2INTMode0" Type="Str">0</Property>
-					<Property Name="crio.SDCounterCountSource2INTMode1" Type="Str">2</Property>
-					<Property Name="crio.SDCounterCountSource2INTMode2" Type="Str">2</Property>
-					<Property Name="crio.SDCounterCountSource2INTMode3" Type="Str">0</Property>
-					<Property Name="crio.SDCounterCountSource3" Type="Str">0</Property>
-					<Property Name="crio.SDCounterCountSource3INTMode0" Type="Str">0</Property>
-					<Property Name="crio.SDCounterCountSource3INTMode1" Type="Str">2</Property>
-					<Property Name="crio.SDCounterCountSource3INTMode2" Type="Str">2</Property>
-					<Property Name="crio.SDCounterCountSource3INTMode3" Type="Str">0</Property>
-					<Property Name="crio.SDCounterGateSource0" Type="Str">3</Property>
-					<Property Name="crio.SDCounterGateSource0INTMode0" Type="Str">3</Property>
-					<Property Name="crio.SDCounterGateSource0INTMode1" Type="Str">0</Property>
-					<Property Name="crio.SDCounterGateSource0INTMode2" Type="Str">0</Property>
-					<Property Name="crio.SDCounterGateSource0INTMode3" Type="Str">4</Property>
-					<Property Name="crio.SDCounterGateSource1" Type="Str">3</Property>
-					<Property Name="crio.SDCounterGateSource1INTMode0" Type="Str">3</Property>
-					<Property Name="crio.SDCounterGateSource1INTMode1" Type="Str">0</Property>
-					<Property Name="crio.SDCounterGateSource1INTMode2" Type="Str">0</Property>
-					<Property Name="crio.SDCounterGateSource1INTMode3" Type="Str">4</Property>
-					<Property Name="crio.SDCounterGateSource2" Type="Str">3</Property>
-					<Property Name="crio.SDCounterGateSource2INTMode0" Type="Str">3</Property>
-					<Property Name="crio.SDCounterGateSource2INTMode1" Type="Str">0</Property>
-					<Property Name="crio.SDCounterGateSource2INTMode2" Type="Str">0</Property>
-					<Property Name="crio.SDCounterGateSource2INTMode3" Type="Str">4</Property>
-					<Property Name="crio.SDCounterGateSource3" Type="Str">3</Property>
-					<Property Name="crio.SDCounterGateSource3INTMode0" Type="Str">3</Property>
-					<Property Name="crio.SDCounterGateSource3INTMode1" Type="Str">0</Property>
-					<Property Name="crio.SDCounterGateSource3INTMode2" Type="Str">0</Property>
-					<Property Name="crio.SDCounterGateSource3INTMode3" Type="Str">4</Property>
-					<Property Name="crio.SDCounterMeasurement0" Type="Str">0</Property>
-					<Property Name="crio.SDCounterMeasurement1" Type="Str">0</Property>
-					<Property Name="crio.SDCounterMeasurement2" Type="Str">0</Property>
-					<Property Name="crio.SDCounterMeasurement3" Type="Str">0</Property>
-					<Property Name="crio.SDCounterOutputMode0" Type="Str">0</Property>
-					<Property Name="crio.SDCounterOutputMode1" Type="Str">0</Property>
-					<Property Name="crio.SDCounterOutputMode2" Type="Str">0</Property>
-					<Property Name="crio.SDCounterOutputMode3" Type="Str">0</Property>
 					<Property Name="crio.SDcounterSlaveChannelMask" Type="Str">0</Property>
 					<Property Name="crio.SDCounterSlaveMasterSlot" Type="Str">0</Property>
-					<Property Name="crio.SDCounterTerminalCount0" Type="Str">0</Property>
-					<Property Name="crio.SDCounterTerminalCount1" Type="Str">0</Property>
-					<Property Name="crio.SDCounterTerminalCount2" Type="Str">0</Property>
-					<Property Name="crio.SDCounterTerminalCount3" Type="Str">0</Property>
-					<Property Name="crio.SDCounterTimebase0INTMod0" Type="Str">0</Property>
-					<Property Name="crio.SDCounterTimebase0INTMod1" Type="Str">0</Property>
-					<Property Name="crio.SDCounterTimebase0INTMod2" Type="Str">0</Property>
-					<Property Name="crio.SDCounterTimebase0INTMod3" Type="Str">0</Property>
-					<Property Name="crio.SDCounterTimebase1INTMod0" Type="Str">0</Property>
-					<Property Name="crio.SDCounterTimebase1INTMod1" Type="Str">0</Property>
-					<Property Name="crio.SDCounterTimebase1INTMod2" Type="Str">0</Property>
-					<Property Name="crio.SDCounterTimebase1INTMod3" Type="Str">0</Property>
-					<Property Name="crio.SDCounterTimebase2INTMod0" Type="Str">0</Property>
-					<Property Name="crio.SDCounterTimebase2INTMod1" Type="Str">0</Property>
-					<Property Name="crio.SDCounterTimebase2INTMod2" Type="Str">0</Property>
-					<Property Name="crio.SDCounterTimebase2INTMod3" Type="Str">0</Property>
-					<Property Name="crio.SDCounterTimebase3INTMod0" Type="Str">0</Property>
-					<Property Name="crio.SDCounterTimebase3INTMod1" Type="Str">0</Property>
-					<Property Name="crio.SDCounterTimebase3INTMod2" Type="Str">0</Property>
-					<Property Name="crio.SDCounterTimebase3INTMod3" Type="Str">0</Property>
 					<Property Name="crio.SDInputFilter" Type="Str">128</Property>
-					<Property Name="crio.SDPWMPeriod0" Type="Str">0</Property>
-					<Property Name="crio.SDPWMPeriod1" Type="Str">0</Property>
-					<Property Name="crio.SDPWMPeriod2" Type="Str">0</Property>
-					<Property Name="crio.SDPWMPeriod3" Type="Str">0</Property>
-					<Property Name="crio.SDQuadIndexMode0" Type="Str">0</Property>
-					<Property Name="crio.SDQuadTimebase0" Type="Str">0</Property>
 					<Property Name="crio.SupportsDynamicRes" Type="Bool">true</Property>
-					<Property Name="crio.Type" Type="Str">NI 9402</Property>
+					<Property Name="crio.Type" Type="Str">NI 9205</Property>
 					<Property Name="cRIOModule.DigitalIOMode" Type="Str">0</Property>
 					<Property Name="cRIOModule.EnableSpecialtyDigital" Type="Str">false</Property>
-					<Property Name="cRIOModule.kInitialLineDirection" Type="Str">"0000"</Property>
 				</Item>
 				<Item Name="Mod3" Type="RIO C Series Module">
 					<Property Name="crio.Calibration" Type="Str">1</Property>
@@ -320,8 +221,68 @@ DirectoryIndex index.htm
 					<Property Name="crio.SDcounterSlaveChannelMask" Type="Str">0</Property>
 					<Property Name="crio.SDCounterSlaveMasterSlot" Type="Str">0</Property>
 					<Property Name="crio.SDInputFilter" Type="Str">128</Property>
+					<Property Name="crio.SupportsDynamicRes" Type="Bool">true</Property>
+					<Property Name="crio.Type" Type="Str">NI 9205</Property>
+					<Property Name="cRIOModule.DigitalIOMode" Type="Str">0</Property>
+					<Property Name="cRIOModule.EnableSpecialtyDigital" Type="Str">false</Property>
+				</Item>
+				<Item Name="Mod4" Type="RIO C Series Module">
+					<Property Name="crio.Calibration" Type="Str">1</Property>
+					<Property Name="crio.Location" Type="Str">Slot 4</Property>
+					<Property Name="crio.RequiresValidation" Type="Bool">false</Property>
+					<Property Name="crio.SDcounterSlaveChannelMask" Type="Str">0</Property>
+					<Property Name="crio.SDCounterSlaveMasterSlot" Type="Str">0</Property>
+					<Property Name="crio.SDInputFilter" Type="Str">128</Property>
+					<Property Name="crio.SupportsDynamicRes" Type="Bool">true</Property>
+					<Property Name="crio.Type" Type="Str">NI 9205</Property>
+					<Property Name="cRIOModule.DigitalIOMode" Type="Str">0</Property>
+					<Property Name="cRIOModule.EnableSpecialtyDigital" Type="Str">false</Property>
+				</Item>
+				<Item Name="Mod5" Type="RIO C Series Module">
+					<Property Name="crio.Calibration" Type="Str">1</Property>
+					<Property Name="crio.Location" Type="Str">Slot 5</Property>
+					<Property Name="crio.RequiresValidation" Type="Bool">false</Property>
+					<Property Name="crio.SDcounterSlaveChannelMask" Type="Str">0</Property>
+					<Property Name="crio.SDCounterSlaveMasterSlot" Type="Str">0</Property>
+					<Property Name="crio.SDInputFilter" Type="Str">128</Property>
+					<Property Name="crio.SupportsDynamicRes" Type="Bool">true</Property>
+					<Property Name="crio.Type" Type="Str">NI 9205</Property>
+					<Property Name="cRIOModule.DigitalIOMode" Type="Str">0</Property>
+					<Property Name="cRIOModule.EnableSpecialtyDigital" Type="Str">false</Property>
+				</Item>
+				<Item Name="Mod6" Type="RIO C Series Module">
+					<Property Name="crio.Calibration" Type="Str">1</Property>
+					<Property Name="crio.Location" Type="Str">Slot 6</Property>
+					<Property Name="crio.RequiresValidation" Type="Bool">false</Property>
+					<Property Name="crio.SDcounterSlaveChannelMask" Type="Str">0</Property>
+					<Property Name="crio.SDCounterSlaveMasterSlot" Type="Str">0</Property>
+					<Property Name="crio.SDInputFilter" Type="Str">128</Property>
+					<Property Name="crio.SupportsDynamicRes" Type="Bool">true</Property>
+					<Property Name="crio.Type" Type="Str">NI 9205</Property>
+					<Property Name="cRIOModule.DigitalIOMode" Type="Str">0</Property>
+					<Property Name="cRIOModule.EnableSpecialtyDigital" Type="Str">false</Property>
+				</Item>
+				<Item Name="Mod7" Type="RIO C Series Module">
+					<Property Name="crio.Calibration" Type="Str">1</Property>
+					<Property Name="crio.Location" Type="Str">Slot 7</Property>
+					<Property Name="crio.RequiresValidation" Type="Bool">false</Property>
+					<Property Name="crio.SDcounterSlaveChannelMask" Type="Str">0</Property>
+					<Property Name="crio.SDCounterSlaveMasterSlot" Type="Str">0</Property>
+					<Property Name="crio.SDInputFilter" Type="Str">128</Property>
 					<Property Name="crio.SupportsDynamicRes" Type="Bool">false</Property>
-					<Property Name="crio.Type" Type="Str">NI 9862</Property>
+					<Property Name="crio.Type" Type="Str">NI 9220</Property>
+					<Property Name="cRIOModule.DigitalIOMode" Type="Str">0</Property>
+					<Property Name="cRIOModule.EnableSpecialtyDigital" Type="Str">false</Property>
+				</Item>
+				<Item Name="Mod8" Type="RIO C Series Module">
+					<Property Name="crio.Calibration" Type="Str">1</Property>
+					<Property Name="crio.Location" Type="Str">Slot 8</Property>
+					<Property Name="crio.RequiresValidation" Type="Bool">false</Property>
+					<Property Name="crio.SDcounterSlaveChannelMask" Type="Str">0</Property>
+					<Property Name="crio.SDCounterSlaveMasterSlot" Type="Str">0</Property>
+					<Property Name="crio.SDInputFilter" Type="Str">128</Property>
+					<Property Name="crio.SupportsDynamicRes" Type="Bool">false</Property>
+					<Property Name="crio.Type" Type="Str">NI 9220</Property>
 					<Property Name="cRIOModule.DigitalIOMode" Type="Str">0</Property>
 					<Property Name="cRIOModule.EnableSpecialtyDigital" Type="Str">false</Property>
 				</Item>
