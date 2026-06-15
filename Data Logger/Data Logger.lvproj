@@ -49,9 +49,9 @@
 	</Item>
 	<Item Name="RT CompactRIO Target" Type="RT CompactRIO">
 		<Property Name="alias.name" Type="Str">RT CompactRIO Target</Property>
-		<Property Name="alias.value" Type="Str">10.94.38.51</Property>
-		<Property Name="CCSymbols" Type="Str">OS,Linux;CPU,x64;DeviceCode,78EA;TARGET_TYPE,RT;</Property>
-		<Property Name="crio.ControllerPID" Type="Str">78EA</Property>
+		<Property Name="alias.value" Type="Str">10.94.38.36</Property>
+		<Property Name="CCSymbols" Type="Str">OS,Linux;CPU,x64;DeviceCode,79DE;TARGET_TYPE,RT;</Property>
+		<Property Name="crio.ControllerPID" Type="Str">79DE</Property>
 		<Property Name="host.ResponsivenessCheckEnabled" Type="Bool">true</Property>
 		<Property Name="host.ResponsivenessCheckPingDelay" Type="UInt">5000</Property>
 		<Property Name="host.ResponsivenessCheckPingTimeout" Type="UInt">1000</Property>
