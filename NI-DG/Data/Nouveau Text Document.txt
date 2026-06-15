@@ -1,0 +1,83 @@
+Détail des 18 colonnes (ce que tu peux décoder)
+1) Analogiques (4 × [-10..+10] V)
+Ces 4 tensions sont des “capteurs” analogiques réalistes (bruit faible inclus) :
+
+
+AN1_IAS_V : vitesse indiquée (IAS) encodée en tension
+
+Mapping : 0..80 kt → -10..+10 V
+Décodage : IAS_kt = (V + 10) / 20 * 80
+
+
+
+AN2_ALT_V : altitude AGL (ft) encodée en tension
+
+Mapping : 0..1200 ft → -10..+10 V
+Décodage : ALT_ft = (V + 10) / 20 * 1200
+
+
+
+AN3_RPM_V : régime moteur (RPM) encodé en tension
+
+Mapping : 0..2500 rpm → -10..+10 V
+Décodage : RPM = (V + 10) / 20 * 2500
+
+
+
+AN4_BANK_V : inclinaison (bank) encodée en tension
+
+Mapping : -25..+25° → -10..+10 V
+Décodage : BANK_deg = V / 10 * 25
+
+
+
+✅ Toutes ces tensions sont clippées pour rester dans [-10 ; +10].
+
+2) Digitales (4 × 0/1)
+
+
+D1_WOW : Weight-On-Wheels (1 = au sol, 0 = en l’air)
+
+Passe à 0 à t ≈ 70.0 s (liftoff)
+
+
+
+D2_FLAPS : volets sortis (1 = flaps takeoff, 0 = rentrés)
+
+1 pendant la phase décollage / montée initiale, puis 0
+
+
+
+D3_OIL_WARN : alarme pression d’huile basse
+
+1 au démarrage (pression pas encore montée), puis 0 ensuite
+
+
+
+D4_MASTER : Master caution (1 si une alarme critique est active)
+
+typiquement suit D3_OIL_WARN au début
+
+
+
+
+3) CAN (5 × double)
+Ici j’ai mis des valeurs “avionique/navigation/énergie” très plausibles :
+
+CAN1_time_s : temps en secondes (0.0 → 180.0)
+CAN2_heading_deg : cap/heading (≈90°, puis virage vers ≈115°)
+CAN3_lat_deg : latitude GPS
+CAN4_lon_deg : longitude GPS
+CAN5_fuelFlow_gph : débit carburant (gph) (idle ~2.x → pleine puissance ~9+)
+
+
+4) RS485 (5 × double)
+Paramètres moteur + performance, typiquement ce qu’on mettrait sur un bus “engine monitoring” :
+
+RS4851_CHT_C : température culasse (°C)
+RS4852_EGT_C : température échappement (°C)
+RS4853_oilPress_psi : pression d’huile (psi)
+RS4854_oilTemp_C : température d’huile (°C)
+RS4855_vertSpeed_fpm : vario / vitesse verticale (ft/min)
+
+≈0 au sol, puis ~500 fpm en montée, bruit léger inclus
