@@ -20,36 +20,12 @@
 			<Item Name="digital_debug.vi" Type="VI" URL="../Libraries/DEBUG/digital_debug.vi"/>
 			<Item Name="VIRTUAL TCP.vi" Type="VI" URL="../Libraries/DEBUG/VIRTUAL TCP.vi"/>
 		</Item>
-		<Item Name="TESTS" Type="Folder">
-			<Item Name="NI-VISA" Type="Folder">
-				<Item Name="Test NI-VISA API.vi" Type="VI" URL="../Libraries/NI-VISA/Test NI-VISA API.vi"/>
-			</Item>
-			<Item Name="NI-XNET" Type="Folder">
-				<Item Name="Test NI-XNET API.vi" Type="VI" URL="../Libraries/NI-XNET/Test NI-XNET API.vi"/>
-			</Item>
-			<Item Name="DAQ-AI" Type="Folder">
-				<Item Name="Test DAQ-AI API-RT.vi" Type="VI" URL="../Libraries/DAQ-AI/Test DAQ-AI API-RT.vi"/>
-				<Item Name="Test DAQ-AI API.vi" Type="VI" URL="../Libraries/DAQ-AI/Test DAQ-AI API.vi"/>
-			</Item>
-			<Item Name="DAQ-DI" Type="Folder">
-				<Item Name="Test DAQ-DI API-RT.vi" Type="VI" URL="../Libraries/DAQ-DI/Test DAQ-DI API-RT.vi"/>
-				<Item Name="Test DAQ-DI API.vi" Type="VI" URL="../Libraries/DAQ-DI/Test DAQ-DI API.vi"/>
-			</Item>
-			<Item Name="TCP" Type="Folder">
-				<Item Name="Test TCP API-RT.vi" Type="VI" URL="../Libraries/TCP/Test TCP API-RT.vi"/>
-				<Item Name="Test TCP API.vi" Type="VI" URL="../Libraries/TCP/Test TCP API.vi"/>
-			</Item>
-			<Item Name="CHEF" Type="Folder">
-				<Item Name="Test Master API.vi" Type="VI" URL="../Libraries/Master/Test Master API.vi"/>
-				<Item Name="Test Master API-RT.vi" Type="VI" URL="../Libraries/Master/Test Master API-RT.vi"/>
-			</Item>
-		</Item>
 		<Item Name="Dependencies" Type="Dependencies"/>
 		<Item Name="Build Specifications" Type="Build"/>
 	</Item>
 	<Item Name="RT CompactRIO Target" Type="RT CompactRIO">
 		<Property Name="alias.name" Type="Str">RT CompactRIO Target</Property>
-		<Property Name="alias.value" Type="Str">10.94.38.36</Property>
+		<Property Name="alias.value" Type="Str">10.94.38.51</Property>
 		<Property Name="CCSymbols" Type="Str">OS,Linux;CPU,x64;DeviceCode,79DE;TARGET_TYPE,RT;</Property>
 		<Property Name="crio.ControllerPID" Type="Str">79DE</Property>
 		<Property Name="host.ResponsivenessCheckEnabled" Type="Bool">true</Property>
@@ -171,6 +147,30 @@ DirectoryIndex index.htm
 				<Item Name="SSD" Type="Folder">
 					<Item Name="SSD.lvlib" Type="Library" URL="../Libraries/SSD/SSD.lvlib"/>
 				</Item>
+			</Item>
+		</Item>
+		<Item Name="TESTS" Type="Folder">
+			<Item Name="CHEF" Type="Folder">
+				<Item Name="Test Master API-RT.vi" Type="VI" URL="../Libraries/Master/Test Master API-RT.vi"/>
+				<Item Name="Test Master API.vi" Type="VI" URL="../Libraries/Master/Test Master API.vi"/>
+			</Item>
+			<Item Name="DAQ-AI" Type="Folder">
+				<Item Name="Test DAQ-AI API-RT.vi" Type="VI" URL="../Libraries/DAQ-AI/Test DAQ-AI API-RT.vi"/>
+				<Item Name="Test DAQ-AI API.vi" Type="VI" URL="../Libraries/DAQ-AI/Test DAQ-AI API.vi"/>
+			</Item>
+			<Item Name="DAQ-DI" Type="Folder">
+				<Item Name="Test DAQ-DI API-RT.vi" Type="VI" URL="../Libraries/DAQ-DI/Test DAQ-DI API-RT.vi"/>
+				<Item Name="Test DAQ-DI API.vi" Type="VI" URL="../Libraries/DAQ-DI/Test DAQ-DI API.vi"/>
+			</Item>
+			<Item Name="NI-VISA" Type="Folder">
+				<Item Name="Test NI-VISA API.vi" Type="VI" URL="../Libraries/NI-VISA/Test NI-VISA API.vi"/>
+			</Item>
+			<Item Name="NI-XNET" Type="Folder">
+				<Item Name="Test NI-XNET API.vi" Type="VI" URL="../Libraries/NI-XNET/Test NI-XNET API.vi"/>
+			</Item>
+			<Item Name="TCP" Type="Folder">
+				<Item Name="Test TCP API-RT.vi" Type="VI" URL="../Libraries/TCP/Test TCP API-RT.vi"/>
+				<Item Name="Test TCP API.vi" Type="VI" URL="../Libraries/TCP/Test TCP API.vi"/>
 			</Item>
 		</Item>
 		<Item Name="TOOLS" Type="Folder">
