@@ -23,6 +23,8 @@
 			<Item Name="Commande.ctl" Type="VI" URL="../VIs/Commande.ctl"/>
 			<Item Name="RT-FIFO-Orders-Format.vi" Type="VI" URL="../VIs/RT-FIFO-Orders-Format.vi"/>
 			<Item Name="Mycomputer-Cluster.ctl" Type="VI" URL="../VIs/Mycomputer-Cluster.ctl"/>
+			<Item Name="Data.ctl" Type="VI" URL="../VIs/Data.ctl"/>
+			<Item Name="Scenario.ctl" Type="VI" URL="../VIs/Scenario.ctl"/>
 		</Item>
 		<Item Name="MASTER" Type="Folder">
 			<Item Name="State-machine-MyComputer.vi" Type="VI" URL="../VIs/State-machine-MyComputer.vi"/>
@@ -234,7 +236,7 @@ DirectoryIndex index.htm
 	</Item>
 	<Item Name="NI-cRIO-9054-01F81506" Type="RT CompactRIO">
 		<Property Name="alias.name" Type="Str">NI-cRIO-9054-01F81506</Property>
-		<Property Name="alias.value" Type="Str">10.94.38.32</Property>
+		<Property Name="alias.value" Type="Str">10.94.38.37</Property>
 		<Property Name="CCSymbols" Type="Str">TARGET_TYPE,RT;OS,Linux;CPU,x64;DeviceCode,79DE;</Property>
 		<Property Name="crio.ControllerPID" Type="Str">79DE</Property>
 		<Property Name="host.ResponsivenessCheckEnabled" Type="Bool">true</Property>
