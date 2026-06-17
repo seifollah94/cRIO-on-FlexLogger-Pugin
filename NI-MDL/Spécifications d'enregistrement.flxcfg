@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SourceFile Checksum="712CEF0755543B578F96C48191CDD3D86B5E88BE726AFF49B886A8255D136F2BC3949A34EE4F0AB38C99819D3E5A25E3484242C7922EBD6BDE99E82EE39A3D3B" Timestamp="1DCFE53F1BE7CFC" xmlns="http://www.ni.com/PlatformFramework">
+	<SourceModelFeatureSet>
+		<ParsableNamespace AssemblyFileVersion="9.20.0.50042" FeatureSetName="Lumberjack Core" Name="http://www.ni.com/Lumberjack.Core" OldestCompatibleVersion="9.19.0.49152" Version="9.19.0.49152" />
+		<ParsableNamespace AssemblyFileVersion="9.20.0.50042" FeatureSetName="Éditeur" Name="http://www.ni.com/PlatformFramework" OldestCompatibleVersion="8.1.0.49152" Version="8.1.0.49152" />
+		<ApplicationVersionInfo Build="9.20.0.50042" Name="FlexLogger" Version="26.3.0.0" />
+	</SourceModelFeatureSet>
+	<LoggingSpecification xmlns="http://www.ni.com/Lumberjack.Core">
+		<LoggingConfigurationModel Id="2727872aba58432783f6f57fccf8dfed">
+			<ProcessingElementModelOwner Id="eb70eb75c9f24f5e808a3ab7018cd476">
+				<TriggeredLoggingProvider Id="87253a90aee74de997dd088224346caa" ModelTypeId="[string]CBA104E4-2D21-4AC7-915B-D7DCC1243DCE" StartTime="2026-06-17T13:10:25.9849713999999999999683530926830599128152243793010711669921875+02:00" />
+				<TdmsLoggingProvider DataReductionStrategy="Decimate" Id="fca637132b0942e19049a18cd6d94477" LogFileBackupPath="&quot;C:\\Users\\aallali\\OneDrive - Emerson\\Documents\\FlexLogger\\data\\backups&quot;" LogFileBasePath="&quot;C:\\Users\\aallali\\OneDrive - Emerson\\Documents\\FlexLogger\\data&quot;" ModelTypeId="[string]59163356-411F-436B-A6B6-82FB1EFB19E1">
+					<UserDefinedMetadata Id="f9ca87c11db1474ead5f378f17ace8bf">
+						<UserDefinedMetadataItem DataType="String" Id="62df24297dd44022a8966417afb0f628" Name="Operator">
+							<p.Value>aallali</p.Value>
+						</UserDefinedMetadataItem>
+						<UserDefinedMetadataItem DataType="String" Id="160bb333b3084c9fb73b9b6c76379d76" Name="DUT">
+							<p.Value>""</p.Value>
+						</UserDefinedMetadataItem>
+					</UserDefinedMetadata>
+				</TdmsLoggingProvider>
+			</ProcessingElementModelOwner>
+		</LoggingConfigurationModel>
+	</LoggingSpecification>
+</SourceFile>

@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SourceFile Checksum="03528C4E85503D4496ED3E4F2DE41F49D0189954F1F395F66D5F2874DF627E18B6FD31A025ADE611B9E5714EC282D8CB883369F2A068879D2FF3D80BA96CEC7E" Timestamp="1DCFE53F1BE955D" xmlns="http://www.ni.com/PlatformFramework">
+	<SourceModelFeatureSet>
+		<ParsableNamespace AssemblyFileVersion="9.20.0.50042" FeatureSetName="Lumberjack Core" Name="http://www.ni.com/Lumberjack.Core" OldestCompatibleVersion="9.19.0.49152" Version="9.19.0.49152" />
+		<ParsableNamespace AssemblyFileVersion="9.20.0.50042" FeatureSetName="Éditeur" Name="http://www.ni.com/PlatformFramework" OldestCompatibleVersion="8.1.0.49152" Version="8.1.0.49152" />
+		<ApplicationVersionInfo Build="9.20.0.50042" Name="FlexLogger" Version="26.3.0.0" />
+	</SourceModelFeatureSet>
+	<TestSpecification xmlns="http://www.ni.com/Lumberjack.Core">
+		<EventConfigurationModel Id="4bae2e200f8642e0bdb09309d823349b">
+			<ProcessingElementModelOwner Id="ec5cf8c8a92042c6ba5c66a35c586dc5" />
+		</EventConfigurationModel>
+	</TestSpecification>
+</SourceFile>
