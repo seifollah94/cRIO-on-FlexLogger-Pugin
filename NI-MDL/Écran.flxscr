@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<SourceFile Checksum="CE620F24392117069438365E277ED2B7FCE5E7B7071054A99864370C8A796E8B92BEED1F18BBF5E6784A9B717D126B285678EF1618DE30F11742CF49CDCE4545" Timestamp="1DCFE757DF6A3A9" xmlns="http://www.ni.com/PlatformFramework">
+<SourceFile Checksum="8B4F704E2DB40E6CE4AAF06AAC5F6A587A0771148EDFA45803F3F027AEC51A5DA1F2CFB46605930D8C97E1BD9B5B2F776D37551262842BA31E38C55D5061479F" Timestamp="1DD093C27FBC1E0" xmlns="http://www.ni.com/PlatformFramework">
 	<SourceModelFeatureSet>
 		<ParsableNamespace AssemblyFileVersion="9.20.0.50042" FeatureSetName="Configuration Based Software Core" Name="http://www.ni.com/ConfigurationBasedSoftware.Core" OldestCompatibleVersion="9.8.1.49152" Version="9.15.0.49152" />
 		<ParsableNamespace AssemblyFileVersion="9.20.0.50042" FeatureSetName="Commandes LabVIEW" Name="http://www.ni.com/Controls.LabVIEW.Design" OldestCompatibleVersion="8.1.0.49152" Version="8.1.0.49152" />
@@ -56,7 +56,7 @@
 				<Label Id="a0212291bd6a4c1189487e499c777e0e" LabelOwner="[UIModel]3c29f62dbd049938aace88367951f98" Left="[float]154" Text="[string]Map" Top="[float]-18" Visible="[bool]False" xmlns="http://www.ni.com/PanelCommon" />
 			</CompositeGraphTools>
 			<Label Height="[float]16" Id="3a454b55386a465da05b0efc271abf01" LabelOwner="[UIModel]270acd84a13b4e0a8f9fe506bf31ed0b" Left="[float]104" Text="[string]Fuel_Lv" Top="[float]124" Width="[float]38" xmlns="http://www.ni.com/PanelCommon" />
-			<LongHistoryGraph BaseName="[string]Graphe à long historique" Height="[float]251" Id="308398c0338e4a9aa9ba265c1a147e85" Label="[UIModel]b95128c863204facb6f73f506daa06cd" Left="[float]104" MinWidth="[float]230" PlotAreaMargin="[SMThickness]51,26,33,27" PreferIndexData="[bool]False" RenderMode="[RenderMode]Hardware" SuppressScaleLayout="[bool]False" Top="[float]422" Width="[float]406">
+			<LongHistoryGraph BaseName="[string]Graphe à long historique" Height="[float]251" Id="308398c0338e4a9aa9ba265c1a147e85" Label="[UIModel]b95128c863204facb6f73f506daa06cd" Left="[float]104" MinWidth="[float]230" PlotAreaMargin="[SMThickness]66,26,33,27" PreferIndexData="[bool]False" RenderMode="[RenderMode]Hardware" SuppressScaleLayout="[bool]False" Top="[float]422" Width="[float]406">
 				<LongHistoryLengthGraphAxis Adjuster="[RangeAdjuster]ContinuousChart" Id="d6e5be21a7d247f5bc6ee8ba04a519be" Label="[string]X" LabelVisibility="[SMVisibility]Collapsed" MajorDivisions="[UIModel]676561cb03c4266a9356f2b9c36deb2" MinorTickVisibility="[SMVisibility]Collapsed" Orientation="[SMOrientation]Horizontal" Range="[IRange]0, 180, System.Double" ValueType="[Type]Double">
 					<RangeLabeledDivisions Id="676561cb03c4266a9356f2b9c36deb2" Mode="[RangeDivisionsMode]Count: 2" xmlns="http://www.ni.com/Controls.LabVIEW.Design">
 						<p.LabelPresenter Kind="LVTime" Format="#T" />
@@ -147,7 +147,7 @@
 				<Label Id="eae2cde6168147689599276d4bd31b9c" LabelOwner="[UIModel]4033a0d358004fe1b961ac57e153f417" Left="[float]123" Text="[string]Reset_3" Top="[float]-18" Visible="[bool]False" xmlns="http://www.ni.com/PanelCommon" />
 				<Label Id="72aed949de474dcdac72a5e941778ea3" LabelOwner="[UIModel]37914685435f4fd7b154a4a60f8ab527" Left="[float]154" Text="[string]Map_3" Top="[float]-18" Visible="[bool]False" xmlns="http://www.ni.com/PanelCommon" />
 			</CompositeGraphTools>
-			<Label Height="[float]16" Id="eebca2e9c4e341c9be66c94f0dc0fc55" LabelOwner="[UIModel]b52ab5e4d36042e29f63c4432c960278" Left="[float]104" Text="[string]Power" Top="[float]685" Width="[float]33" xmlns="http://www.ni.com/PanelCommon" />
+			<Label Height="[float]16" Id="eebca2e9c4e341c9be66c94f0dc0fc55" LabelOwner="[UIModel]b52ab5e4d36042e29f63c4432c960278" Left="[float]104" Text="[string]Power" Top="[float]685" Width="[float]34" xmlns="http://www.ni.com/PanelCommon" />
 			<LongHistoryGraph BaseName="[string]Graphe à long historique" Height="[float]251" Id="d87cbd59f4b24666a428add7a38e5306" Label="[UIModel]69dae8b3a5bd48818faba2bb7582bc9d" Left="[float]597" MinWidth="[float]230" PlotAreaMargin="[SMThickness]64,26,33,27" PreferIndexData="[bool]False" RenderMode="[RenderMode]Hardware" SuppressScaleLayout="[bool]False" Top="[float]144" Width="[float]406">
 				<LongHistoryLengthGraphAxis Adjuster="[RangeAdjuster]ContinuousChart" Id="51682b58224a474fbf7a8fe958458911" Label="[string]X" LabelVisibility="[SMVisibility]Collapsed" MajorDivisions="[UIModel]74b101509fad4f81815d8ad03a10d148" MinorTickVisibility="[SMVisibility]Collapsed" Orientation="[SMOrientation]Horizontal" Range="[IRange]0, 180, System.Double" ValueType="[Type]Double">
 					<RangeLabeledDivisions Id="74b101509fad4f81815d8ad03a10d148" Mode="[RangeDivisionsMode]Count: 2" xmlns="http://www.ni.com/Controls.LabVIEW.Design">
@@ -223,7 +223,7 @@
 				<Label Id="49168125561d4ac187be0b08c371070d" LabelOwner="[UIModel]94d20b366378470a8365161985ef9bd9" Left="[float]123" Text="[string]Reset_4" Top="[float]-18" Visible="[bool]False" xmlns="http://www.ni.com/PanelCommon" />
 				<Label Id="1d97e028f40c4d428e710cccfaa366c7" LabelOwner="[UIModel]84b2e7f40bf14f609096a83ba49f4357" Left="[float]154" Text="[string]Map_4" Top="[float]-18" Visible="[bool]False" xmlns="http://www.ni.com/PanelCommon" />
 			</CompositeGraphTools>
-			<Label Height="[float]16" Id="69dae8b3a5bd48818faba2bb7582bc9d" LabelOwner="[UIModel]d87cbd59f4b24666a428add7a38e5306" Left="[float]597" Text="[string]Temp" Top="[float]124" Width="[float]29" xmlns="http://www.ni.com/PanelCommon" />
+			<Label Height="[float]16" Id="69dae8b3a5bd48818faba2bb7582bc9d" LabelOwner="[UIModel]d87cbd59f4b24666a428add7a38e5306" Left="[float]597" Text="[string]Temp" Top="[float]124" Width="[float]30" xmlns="http://www.ni.com/PanelCommon" />
 			<HmiChartPlotLegend Graph="[UIModel]1c60a3c315704120a454be27bd7e170a" Height="[float]28" Id="ec0c9043fcce439eb5f49fce16377afd" Left="[float]1010" Top="[float]422" />
 			<HmiChartCursorLegend Graph="[UIModel]1c60a3c315704120a454be27bd7e170a" Height="[float]80" Id="3ae9362fddb14be59ecb22c74e3cb3e9" Left="[float]602" MinHeight="[float]80" Top="[float]702" Visible="[bool]False" Width="[float]316" />
 			<HmiGraphStatisticsLegend Graph="[UIModel]1c60a3c315704120a454be27bd7e170a" Height="[float]40" Id="be5481a7a27649f58987040018aed6aa" Left="[float]748" MinHeight="[float]40" MinWidth="[float]100" Top="[float]702" Visible="[bool]False" />
@@ -292,6 +292,8 @@
 			<Label Height="[float]16" Id="f506d5a0d50447fba18a75f9137c73bc" LabelOwner="[UIModel]f8785fd01a564513aa4a3b4be79c2fb2" Left="[float]1248" Text="[string]Fire" Top="[float]134" Width="[float]20" xmlns="http://www.ni.com/PanelCommon" />
 			<ChannelLED BaseName="[string]LED circulaire" Channel="[string]Warn" ContentVisibility="[Visibility]Collapsed" FalseContent="[string]Off" Height="[float]30" Id="181f7bb0dd1b46c2a14a4011bddee605" IsReadOnly="[bool]True" Label="[UIModel]775e421b5bc2495dac8feabc4cc4f9c8" Left="[float]1425" MinHeight="[float]20" MinWidth="[float]20" Shape="[LEDShape]Round" Top="[float]154" TrueContent="[string]On" Width="[float]30" />
 			<Label Height="[float]16" Id="775e421b5bc2495dac8feabc4cc4f9c8" LabelOwner="[UIModel]181f7bb0dd1b46c2a14a4011bddee605" Left="[float]1425" Text="[string]Warn" Top="[float]134" Width="[float]28" xmlns="http://www.ni.com/PanelCommon" />
+			<ChannelLED BaseName="[string]LED circulaire" Channel="[string]Afterburn" ContentVisibility="[Visibility]Collapsed" FalseContent="[string]Off" Height="[float]30" Id="137bffa806bc49f999874efea4d04bae" IsReadOnly="[bool]True" Label="[UIModel]ac733dcab8146d59733511634bb1d97" Left="[float]1337" MinHeight="[float]20" MinWidth="[float]20" Shape="[LEDShape]Round" Top="[float]154" TrueContent="[string]On" Width="[float]30" />
+			<Label Height="[float]16" Id="ac733dcab8146d59733511634bb1d97" LabelOwner="[UIModel]137bffa806bc49f999874efea4d04bae" Left="[float]1337" Text="[string]Afterburn" Top="[float]134" Width="[float]51" xmlns="http://www.ni.com/PanelCommon" />
 		</ScreenSurface>
 	</Screen>
 </SourceFile>
