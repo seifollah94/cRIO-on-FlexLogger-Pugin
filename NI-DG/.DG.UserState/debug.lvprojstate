@@ -1,6 +1,19 @@
 <Configuration>
   <Target name="My Computer">
     <EnableDebuggingForAllVIs>0</EnableDebuggingForAllVIs>
+    <VI name="joy interpretation.vi">
+      <Breakpoints>
+        <NodeIndexes>
+        </NodeIndexes>
+        <SignalIndexes>
+        </SignalIndexes>
+      </Breakpoints>
+      <Probes>
+        <Generic>
+          <SignalUID value="1235"/>
+        </Generic>
+      </Probes>
+    </VI>
   </Target>
   <Target name="NI-cRIO-9033">
     <EnableDebuggingForAllVIs>0</EnableDebuggingForAllVIs>

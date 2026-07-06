@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<SourceFile Checksum="BEB0A5F854A102E763ABDBDAC38352F0ED344F14BCBE869F6352DE5E41A80C2D781946F3BA8C180175BCD1537B9C153A3C289CC78832AE12E5FE84D63FC4D491" Timestamp="1DD096D80B59797" xmlns="http://www.ni.com/PlatformFramework">
+<SourceFile Checksum="BEB0A5F854A102E763ABDBDAC38352F0ED344F14BCBE869F6352DE5E41A80C2D781946F3BA8C180175BCD1537B9C153A3C289CC78832AE12E5FE84D63FC4D491" Timestamp="1DD0D5B4CB89EE2" xmlns="http://www.ni.com/PlatformFramework">
 	<SourceModelFeatureSet>
 		<ParsableNamespace AssemblyFileVersion="9.20.0.50042" FeatureSetName="FlexLogger DAQmx" Name="http://www.ni.com/FlexLogger/DAQmx" OldestCompatibleVersion="9.9.0.49152" Version="9.9.0.49152" />
 		<ParsableNamespace AssemblyFileVersion="9.20.0.50042" FeatureSetName="Lumberjack Core" Name="http://www.ni.com/Lumberjack.Core" OldestCompatibleVersion="9.19.0.49152" Version="9.19.0.49152" />
