@@ -34,6 +34,7 @@
 		<Property Name="host.TargetCPUID" Type="UInt">9</Property>
 		<Property Name="host.TargetOSID" Type="UInt">19</Property>
 		<Property Name="host.TargetUIEnabled" Type="Bool">false</Property>
+		<Property Name="NI.SortType" Type="Int">3</Property>
 		<Property Name="target.cleanupVisa" Type="Bool">false</Property>
 		<Property Name="target.Deployment_DownloadInstallerPath" Type="Path"></Property>
 		<Property Name="target.Deployment_SilentInstallation" Type="Bool">false</Property>
@@ -149,37 +150,13 @@ DirectoryIndex index.htm
 				</Item>
 			</Item>
 		</Item>
-		<Item Name="TESTS" Type="Folder">
-			<Item Name="CHEF" Type="Folder">
-				<Item Name="Test Master API-RT.vi" Type="VI" URL="../Libraries/Master/Test Master API-RT.vi"/>
-				<Item Name="Test Master API.vi" Type="VI" URL="../Libraries/Master/Test Master API.vi"/>
-			</Item>
-			<Item Name="DAQ-AI" Type="Folder">
-				<Item Name="Test DAQ-AI API-RT.vi" Type="VI" URL="../Libraries/DAQ-AI/Test DAQ-AI API-RT.vi"/>
-				<Item Name="Test DAQ-AI API.vi" Type="VI" URL="../Libraries/DAQ-AI/Test DAQ-AI API.vi"/>
-			</Item>
-			<Item Name="DAQ-DI" Type="Folder">
-				<Item Name="Test DAQ-DI API-RT.vi" Type="VI" URL="../Libraries/DAQ-DI/Test DAQ-DI API-RT.vi"/>
-				<Item Name="Test DAQ-DI API.vi" Type="VI" URL="../Libraries/DAQ-DI/Test DAQ-DI API.vi"/>
-			</Item>
-			<Item Name="NI-VISA" Type="Folder">
-				<Item Name="Test NI-VISA API.vi" Type="VI" URL="../Libraries/NI-VISA/Test NI-VISA API.vi"/>
-			</Item>
-			<Item Name="NI-XNET" Type="Folder">
-				<Item Name="Test NI-XNET API.vi" Type="VI" URL="../Libraries/NI-XNET/Test NI-XNET API.vi"/>
-			</Item>
-			<Item Name="TCP" Type="Folder">
-				<Item Name="Test TCP API-RT.vi" Type="VI" URL="../Libraries/TCP/Test TCP API-RT.vi"/>
-				<Item Name="Test TCP API.vi" Type="VI" URL="../Libraries/TCP/Test TCP API.vi"/>
-			</Item>
-		</Item>
 		<Item Name="TOOLS" Type="Folder">
 			<Item Name="Array builder for channels configuration.vi" Type="VI" URL="../Libraries/Array builder for channels configuration.vi"/>
 			<Item Name="Array string builder.vi" Type="VI" URL="../Libraries/Array string builder.vi"/>
-			<Item Name="Launcher.vi" Type="VI" URL="../Libraries/Launcher.vi"/>
 			<Item Name="Should the module stop.vi" Type="VI" URL="../Libraries/Should the module stop.vi"/>
 			<Item Name="UDP sender for debuging.vi" Type="VI" URL="../Libraries/UDP sender for debuging.vi"/>
 		</Item>
+		<Item Name="Launcher.vi" Type="VI" URL="../Libraries/Launcher.vi"/>
 		<Item Name="Chassis" Type="cRIO Chassis">
 			<Property Name="crio.ProgrammingMode" Type="Str">express</Property>
 			<Property Name="crio.ResourceID" Type="Str">RIO0</Property>
@@ -321,7 +298,7 @@ DirectoryIndex index.htm
 				<Property Name="Source[0].itemID" Type="Str">{68695BF1-7A34-4B46-AD1C-9642244E79E5}</Property>
 				<Property Name="Source[0].type" Type="Str">Container</Property>
 				<Property Name="Source[1].destinationIndex" Type="Int">0</Property>
-				<Property Name="Source[1].itemID" Type="Ref">/RT CompactRIO Target/TOOLS/Launcher.vi</Property>
+				<Property Name="Source[1].itemID" Type="Ref">/RT CompactRIO Target/Launcher.vi</Property>
 				<Property Name="Source[1].sourceInclusion" Type="Str">TopLevel</Property>
 				<Property Name="Source[1].type" Type="Str">VI</Property>
 				<Property Name="SourceCount" Type="Int">2</Property>
