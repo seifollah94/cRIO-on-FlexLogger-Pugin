@@ -95,6 +95,7 @@
 		</Item>
 		<Item Name="Remote" Type="Folder">
 			<Item Name="Remote connection.vi" Type="VI" URL="../SFTP/Remote connection.vi"/>
+			<Item Name="Stop cRIO.vi" Type="VI" URL="../SFTP/Stop cRIO.vi"/>
 		</Item>
 		<Item Name="F-MDL Main.vi" Type="VI" URL="../F-MDL Main.vi"/>
 		<Item Name="Dependencies" Type="Dependencies"/>
