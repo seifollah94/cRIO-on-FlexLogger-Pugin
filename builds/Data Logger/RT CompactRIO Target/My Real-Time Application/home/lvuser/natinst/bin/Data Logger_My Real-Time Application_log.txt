@@ -1,4 +1,4 @@
-31/07/2026 17:44:05
+19/08/2026 17:34:05
 [General]
 Project: C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Data Logger.lvproj
 Target: RT CompactRIO Target
@@ -10,7 +10,7 @@ C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\Launcher.vi	30/07/202
 C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\Array builder for channels configuration.vi	10/06/2026 11:51:01
 C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\Array string builder.vi	10/06/2026 11:51:01
 C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\Should the module stop.vi	10/06/2026 11:51:01
-C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\UDP sender for debuging.vi	30/07/2026 17:58:51
+C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\UDP sender for debuging.vi	19/08/2026 17:17:13
 C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\Master\Main.vi	31/07/2026 15:01:22
 C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\Master\Start Module.vi	05/05/2026 11:28:58
 C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\Master\Synchronize Module Events.vi	05/05/2026 11:28:58
@@ -31,12 +31,12 @@ C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\Master\Get Sync Refnu
 C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\Master\Synchronize Caller Events.vi	05/05/2026 11:28:58
 C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\Master\Wait on Event Sync.vi	05/05/2026 11:28:58
 C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\Master\Wait on Module Sync.vi	05/05/2026 11:28:58
-C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\DAQ-AI\Main.vi	10/06/2026 11:51:01
+C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\DAQ-AI\Main.vi	19/08/2026 17:33:56
 C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\DAQ-DI\Main.vi	10/06/2026 11:51:01
 C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\NI-VISA\Main.vi	10/06/2026 11:51:01
 C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\NI-XNET\Main.vi	17/06/2026 12:42:48
-C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\TCP\Main.vi	31/07/2026 15:57:11
-C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\SSD\Main.vi	30/07/2026 17:58:51
+C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\TCP\Main.vi	19/08/2026 17:17:26
+C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\SSD\Main.vi	19/08/2026 17:33:29
 C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\Master\Show Panel.vi	05/05/2026 11:28:58
 C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\Master\Hide Panel.vi	05/05/2026 11:28:58
 C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\Master\Stop Module.vi	05/05/2026 11:28:58
@@ -2488,10 +2488,6 @@ C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\Type_def_data_formati
 C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\Type_def_data_formating\Broadcast Data Formating.ctl	10/06/2026 11:51:01	5
 C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\TCP\Module Name--constant.vi	05/05/2026 11:28:58	29
 C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\TCP\Module Not Running--error.vi	05/05/2026 11:28:58	16
-C:\Program Files\National Instruments\LabVIEW 2026\Targets\NI\RT\vi.lib\Utility\RT CPU Load.ctl	18/01/2026 01:27:34	4
-C:\Program Files\National Instruments\LabVIEW 2026\Targets\NI\RT\vi.lib\Utility\RT Get Number of CPUs.vi	18/01/2026 01:27:34	63
-C:\Program Files\National Instruments\LabVIEW 2026\Targets\NI\RT\vi.lib\Utility\RT Get CPU Loads.vi	18/01/2026 01:27:34	122
-C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\MemoryControl\Get Memory Status.vi	01/07/2026 17:02:52	15
 C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\sysdir.llb\System Directory Type.ctl	01/07/2026 16:40:56	4
 C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\Array builder for channels configuration.vi	10/06/2026 11:51:01	4
 C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\Array string builder.vi	10/06/2026 11:51:01	17
@@ -2664,6 +2660,10 @@ C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\NI-XNET\Destroy Broad
 C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\NI-XNET\Module Not Synced--error.vi	05/05/2026 10:39:45	20
 C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\DAQ-AI\Module Name--constant.vi	05/05/2026 11:28:58	29
 C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\DAQ-AI\Module Not Running--error.vi	05/05/2026 11:28:58	16
+C:\Program Files\National Instruments\LabVIEW 2026\Targets\NI\RT\vi.lib\Utility\RT CPU Load.ctl	18/01/2026 01:27:34	4
+C:\Program Files\National Instruments\LabVIEW 2026\Targets\NI\RT\vi.lib\Utility\RT Get Number of CPUs.vi	18/01/2026 01:27:34	63
+C:\Program Files\National Instruments\LabVIEW 2026\Targets\NI\RT\vi.lib\Utility\RT Get CPU Loads.vi	18/01/2026 01:27:34	122
+C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\MemoryControl\Get Memory Status.vi	01/07/2026 17:02:52	15
 C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\config.llb\Common Path to Specific Path.vi	01/07/2026 16:34:44	26
 C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\config.llb\Remove Quotes.vi	01/07/2026 16:34:42	19
 C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\config.llb\Section.ctl	01/07/2026 16:34:44	10
@@ -3014,12 +3014,13 @@ C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\DAQ-AI\Modules config
 C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\Should the module stop.vi	10/06/2026 11:51:01	8
 C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\DAQ-AI\Module Did Init.vi	05/05/2026 11:28:58	64
 C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\DAQ-AI\Synchronize Caller Events.vi	05/05/2026 11:28:58	22
+C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\UDP sender for debuging.vi	19/08/2026 17:17:13	41
 C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\DAQ-AI\Open VI Panel.vi	05/05/2026 11:28:58	10
 C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\DAQ-AI\Status Updated.vi	05/05/2026 11:28:58	60
 C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\DAQ-AI\Init Module.vi	05/05/2026 11:28:57	25
 C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\miscctls.llb\LVPointTypeDef.ctl	01/07/2026 16:24:36	1
 C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\DAQ-AI\Module Data--cluster.ctl	10/06/2026 11:51:01	61
-C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\DAQ-AI\Main.vi	10/06/2026 11:51:01	155
+C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\DAQ-AI\Main.vi	19/08/2026 17:33:56	159
 C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\DAQ-AI\Start Module.vi	05/05/2026 11:28:58	76
 C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\NI-XNET\Synchronize Module Events.vi	05/05/2026 10:39:44	30
 C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\NI-XNET\Start Module.vi	05/05/2026 11:28:58	79
@@ -3077,13 +3078,12 @@ C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\tcp.llb\TCP Li
 C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\TCP\cRIO configuration from file.vi	10/06/2026 11:51:01	24
 C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\TCP\Module Did Init.vi	05/05/2026 11:28:58	64
 C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\TCP\Synchronize Caller Events.vi	05/05/2026 11:28:58	22
-C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\UDP sender for debuging.vi	30/07/2026 17:58:51	39
 C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\TCP\Open VI Panel.vi	05/05/2026 11:28:58	10
 C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\TCP\Status Updated.vi	05/05/2026 11:28:58	60
 C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\Master\Obtain Broadcast Events for Registration.vi	05/05/2026 11:28:58	16
 C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\TCP\Init Module.vi	05/05/2026 11:28:58	25
 C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\TCP\Module Data--cluster.ctl	10/06/2026 11:51:01	77
-C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\TCP\Main.vi	31/07/2026 15:57:11	311
+C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\TCP\Main.vi	19/08/2026 17:17:26	313
 C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\SSD\Synchronize Module Events.vi	15/06/2026 18:09:12	29
 C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\SSD\Start Module.vi	15/06/2026 18:09:12	74
 C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\SSD\Close Module.vi	15/06/2026 18:09:12	44
@@ -3097,7 +3097,7 @@ C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\SSD\Open VI Panel.vi	
 C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\SSD\Status Updated.vi	15/06/2026 18:09:12	63
 C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\SSD\Init Module.vi	15/06/2026 18:09:12	28
 C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\SSD\Module Data--cluster.ctl	15/06/2026 18:09:12	88
-C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\SSD\Main.vi	30/07/2026 17:58:51	318
+C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\SSD\Main.vi	19/08/2026 17:33:29	321
 C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\Master\Open VI Panel.vi	05/05/2026 11:28:58	8
 C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\Master\Status Updated.vi	05/05/2026 11:28:58	57
 C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\TCP\Obtain Broadcast Events for Registration.vi	05/05/2026 11:28:58	19
@@ -3150,12 +3150,12 @@ C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\SSD\Show Diagram.vi	1
 C:\Dev\Projet data logger\Dev\NI-MDL\Data Logger\Libraries\SSD\Request and Wait for Reply Timeout--error.vi	15/06/2026 18:09:12	37
 
 [Output File Version]
-RT-MDL-LAUNCHER.rtexe	1.0.0.1
+RT-MDL-LAUNCHER.rtexe	1.0.0.3
 
 [Output Files]
-C:\Dev\Projet data logger\Dev\NI-MDL\builds\Data Logger\RT CompactRIO Target\My Real-Time Application\home\lvuser\natinst\bin\RT-MDL-LAUNCHER.rtexe	31/07/2026 17:48:59
-C:\Dev\Projet data logger\Dev\NI-MDL\builds\Data Logger\RT CompactRIO Target\My Real-Time Application\home\lvuser\natinst\bin\RT-MDL-LAUNCHER.aliases	31/07/2026 17:48:53
+C:\Dev\Projet data logger\Dev\NI-MDL\builds\Data Logger\RT CompactRIO Target\My Real-Time Application\home\lvuser\natinst\bin\RT-MDL-LAUNCHER.rtexe	19/08/2026 17:39:30
+C:\Dev\Projet data logger\Dev\NI-MDL\builds\Data Logger\RT CompactRIO Target\My Real-Time Application\home\lvuser\natinst\bin\RT-MDL-LAUNCHER.aliases	19/08/2026 17:39:24
 C:\Dev\Projet data logger\Dev\NI-MDL\builds\Data Logger\RT CompactRIO Target\My Real-Time Application\home\lvuser\natinst\bin\data\lvtimeseriestk.chm	03/10/2025 18:23:16
-C:\Dev\Projet data logger\Dev\NI-MDL\builds\Data Logger\RT CompactRIO Target\My Real-Time Application\depinstr.bin	31/07/2026 17:48:59
+C:\Dev\Projet data logger\Dev\NI-MDL\builds\Data Logger\RT CompactRIO Target\My Real-Time Application\depinstr.bin	19/08/2026 17:39:30
 
-31/07/2026 17:48:59
+19/08/2026 17:39:30
