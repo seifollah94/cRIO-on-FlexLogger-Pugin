@@ -113,12 +113,13 @@ DirectoryIndex index.htm
 			<Item Name="Broadcast Data Formating.ctl" Type="VI" URL="../Libraries/Type_def_data_formating/Broadcast Data Formating.ctl"/>
 			<Item Name="Configuration cRIO.ctl" Type="VI" URL="../Libraries/Type_def_data_formating/Configuration cRIO.ctl"/>
 			<Item Name="Data.ctl" Type="VI" URL="../Libraries/DEBUG/Data.ctl"/>
-			<Item Name="Launch typedef.ctl" Type="VI" URL="../Libraries/Type_def_data_formating/Launch typedef.ctl"/>
+			<Item Name="typedef prod for launch.ctl" Type="VI" URL="../Libraries/Type_def_data_formating/typedef prod for launch.ctl"/>
 			<Item Name="Module configuration for DI-AI.ctl" Type="VI" URL="../Libraries/Type_def_data_formating/Module configuration for DI-AI.ctl"/>
 			<Item Name="module configuration for SSD.ctl" Type="VI" URL="../Libraries/Type_def_data_formating/module configuration for SSD.ctl"/>
 			<Item Name="Module configuration for VISA.ctl" Type="VI" URL="../Libraries/Type_def_data_formating/Module configuration for VISA.ctl"/>
 			<Item Name="Module configuration for XNET.ctl" Type="VI" URL="../Libraries/Type_def_data_formating/Module configuration for XNET.ctl"/>
 			<Item Name="Serial characters.ctl" Type="VI" URL="../Libraries/Type_def_data_formating/Serial characters.ctl"/>
+			<Item Name="typedef con for launch.ctl" Type="VI" URL="../Libraries/Type_def_data_formating/typedef con for launch.ctl"/>
 			<Item Name="Serial setting.ctl" Type="VI" URL="../Libraries/Type_def_data_formating/Serial setting.ctl"/>
 			<Item Name="Trame.ctl" Type="VI" URL="../Libraries/Type_def_data_formating/Trame.ctl"/>
 		</Item>
