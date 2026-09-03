@@ -148,6 +148,9 @@ DirectoryIndex index.htm
 				<Item Name="NI-XNET" Type="Folder">
 					<Item Name="NI-XNET.lvlib" Type="Library" URL="../Libraries/NI-XNET/NI-XNET.lvlib"/>
 				</Item>
+				<Item Name="NI-SEA" Type="Folder">
+					<Item Name="NI-SEA.lvlib" Type="Library" URL="../Libraries/NI-SEA/NI-SEA.lvlib"/>
+				</Item>
 			</Item>
 			<Item Name="CONSUMMERS" Type="Folder">
 				<Item Name="TCP" Type="Folder">
