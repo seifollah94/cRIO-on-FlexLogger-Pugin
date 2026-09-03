@@ -1,4 +1,4 @@
-9/2/2026 12:12:47 PM
+9/2/2026 2:16:28 PM
 [General]
 Project: C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Multidomain data logger.lvproj
 Target: RT CompactRIO Target
@@ -6,12 +6,12 @@ Build Specification: My Real-Time Application
 OS: Windows x64 10.0
 
 [Open Top Level VIs]
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Launcher.vi	9/1/2026 6:42:45 PM
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Launcher.vi	9/2/2026 2:16:10 PM
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Builder of cRIO array structure by using string.vi	9/2/2026 11:33:12 AM
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Builder of cRIO array structure to string from .ini file info..vi	9/2/2026 11:35:19 AM
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Stop the module when it should not run.vi	9/2/2026 11:37:17 AM
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Sender of UDP frame for debugging tools.vi	9/2/2026 11:37:49 AM
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Main.vi	9/1/2026 5:45:22 PM
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Sender of UDP frame for debugging tools.vi	9/2/2026 1:49:32 PM
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Main.vi	9/2/2026 1:36:51 PM
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Start Module.vi	9/1/2026 5:45:22 PM
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Synchronize Module Events.vi	9/1/2026 5:45:22 PM
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Obtain Broadcast Events for Registration.vi	9/1/2026 5:45:22 PM
@@ -31,12 +31,12 @@ C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Synchronize Caller Events.vi	9/1/2026 5:45:22 PM
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Wait on Event Sync.vi	9/1/2026 5:45:22 PM
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Wait on Module Sync.vi	9/1/2026 5:45:22 PM
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\Main.vi	9/2/2026 11:37:51 AM
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Main.vi	9/2/2026 11:37:51 AM
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-VISA\Main.vi	9/2/2026 11:37:51 AM
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-XNET\Main.vi	9/2/2026 11:37:51 AM
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Main.vi	9/2/2026 11:37:51 AM
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\SSD\Main.vi	9/2/2026 11:37:51 AM
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\Main.vi	9/2/2026 1:30:46 PM
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Main.vi	9/2/2026 1:30:00 PM
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-VISA\Main.vi	9/2/2026 1:29:17 PM
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-XNET\Main.vi	9/2/2026 1:28:11 PM
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Main.vi	9/2/2026 1:26:18 PM
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\SSD\Main.vi	9/2/2026 1:24:00 PM
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Show Panel.vi	9/1/2026 5:45:22 PM
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Hide Panel.vi	9/1/2026 5:45:22 PM
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Stop Module.vi	9/1/2026 5:45:22 PM
@@ -386,6 +386,13 @@ C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Delacor\Delacor QMH\Li
 C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Delacor\Delacor QMH\Libraries\Message Queue_class\Delacor_lib_QMH_Get Error Debug.vi	9/1/2026 6:15:42 PM	52
 C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Delacor\Delacor QMH\Libraries\Message Queue_class\Delacor_lib_QMH_Enqueue Message (Array).vi	9/1/2026 6:15:42 PM	34
 C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Delacor\Delacor QMH\Libraries\Message Queue_class\Delacor_lib_QMH_Enqueue Message (poly).vi	9/1/2026 6:15:42 PM	12
+C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Delacor\Delacor QMH\Libraries\Module Admin_class\Delacor_lib_QMH_Get External Launch.vi	9/1/2026 6:15:41 PM	58
+C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Delacor\Delacor QMH\Libraries\Module Admin_class\Delacor_lib_QMH_Get Show Diagram on Init.vi	9/1/2026 6:15:41 PM	52
+C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Delacor\Delacor QMH\Libraries\Module Admin_class\Delacor_lib_QMH_Set Show Diagram on Init.vi	9/1/2026 6:15:41 PM	48
+C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Delacor\Delacor QMH\Libraries\Module Admin_class\Delacor_lib_QMH_Admin Class--constant.vi	9/1/2026 6:15:41 PM	6
+C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Delacor\Delacor QMH\Libraries\Module Admin_class\Delacor_lib_QMH_Admin Class--control.vi	9/1/2026 6:15:41 PM	7
+C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Delacor\Delacor QMH\Libraries\Module Admin_class\Delacor_lib_QMH_Set External Launch.vi	9/1/2026 6:15:41 PM	54
+C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Delacor\Delacor QMH\Libraries\Module Admin_class\Delacor_lib_QMH_Reset.vi	9/1/2026 6:15:41 PM	18
 C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Delacor\Delacor QMH\Libraries\Message Queue_class\Delacor_lib_QMH_Check Loop Error.vi	9/1/2026 6:15:41 PM	39
 C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Delacor\Delacor QMH\Libraries\Message Queue_class\Delacor_lib_QMH_Error Handler - Event Handling Loop.vi	9/1/2026 6:15:42 PM	59
 C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Delacor\Delacor QMH\Libraries\Message Queue_class\Delacor_lib_QMH_Error Handler - Message Handling Loop.vi	9/1/2026 6:15:42 PM	56
@@ -396,83 +403,93 @@ C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Delacor\Delacor QMH\Li
 C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Delacor\Delacor QMH\Libraries\Message Queue_class\Delacor_lib_QMH_Dequeue Message.vi	9/1/2026 6:15:42 PM	66
 C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Delacor\Delacor QMH\Libraries\Message Queue_class\Delacor_lib_QMH_Flush Messages.vi	9/1/2026 6:15:42 PM	15
 C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Delacor\Delacor QMH\Libraries\Message Queue_class\Delacor_lib_QMH_Release Message Queue.vi	9/1/2026 6:15:42 PM	13
-C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Delacor\Delacor QMH\Libraries\Module Admin_class\Delacor_lib_QMH_Get External Launch.vi	9/1/2026 6:15:41 PM	58
-C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Delacor\Delacor QMH\Libraries\Module Admin_class\Delacor_lib_QMH_Get Show Diagram on Init.vi	9/1/2026 6:15:41 PM	52
-C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Delacor\Delacor QMH\Libraries\Module Admin_class\Delacor_lib_QMH_Set Show Diagram on Init.vi	9/1/2026 6:15:41 PM	48
-C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Delacor\Delacor QMH\Libraries\Module Admin_class\Delacor_lib_QMH_Admin Class--constant.vi	9/1/2026 6:15:41 PM	6
-C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Delacor\Delacor QMH\Libraries\Module Admin_class\Delacor_lib_QMH_Admin Class--control.vi	9/1/2026 6:15:41 PM	7
-C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Delacor\Delacor QMH\Libraries\Module Admin_class\Delacor_lib_QMH_Set External Launch.vi	9/1/2026 6:15:41 PM	54
-C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Delacor\Delacor QMH\Libraries\Module Admin_class\Delacor_lib_QMH_Reset.vi	9/1/2026 6:15:41 PM	18
 C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\error.llb\Trim Whitespace One-Sided.vi	8/8/2026 8:44:44 AM	227
 C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\error.llb\Trim Whitespace (string).vi	8/8/2026 8:44:46 AM	42
 C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\error.llb\Trim Whitespace.vi	8/8/2026 8:44:46 AM	10
 C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\miscctls.llb\LVPointTypeDef.ctl	8/8/2026 8:42:58 AM	1
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Sender of UDP frame for debugging tools.vi	9/2/2026 1:49:32 PM	53
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Get Module Main VI Information.vi	9/1/2026 5:45:22 PM	17
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\SSD\Get Module Main VI Information.vi	9/1/2026 5:45:22 PM	22
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Get Module Main VI Information.vi	9/1/2026 5:45:22 PM	19
+C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\sysdir.llb\System Directory Type.ctl	8/8/2026 8:59:06 AM	4
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-VISA\Get Module Main VI Information.vi	9/1/2026 5:45:22 PM	25
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Get Module Main VI Information.vi	9/1/2026 5:45:22 PM	21
+C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Waveform\DTblOps.llb\DTbl Digital Size.vi	8/8/2026 8:54:42 AM	56
+C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\error.llb\DialogType.ctl	8/8/2026 8:52:58 AM	8
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-XNET\Get Module Main VI Information.vi	9/1/2026 5:45:22 PM	22
+C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\sysdir.llb\Get System Directory.vi	8/8/2026 8:59:06 AM	8
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\Get Module Main VI Information.vi	9/1/2026 5:45:22 PM	19
 C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\lvfile.llb\FT_FileTypes.ctl	8/8/2026 8:42:58 AM	10
 C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\lvfile.llb\LVFileType.ctl	8/8/2026 8:43:00 AM	18
 C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\lvfile.llb\Get File Type.vi	8/8/2026 8:42:58 AM	102
 C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\LVLibp\Get Exported File List.vi	8/8/2026 8:43:00 AM	31
-C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\error.llb\DialogType.ctl	8/8/2026 8:52:58 AM	8
 C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\error.llb\DialogTypeEnum.ctl	8/8/2026 8:52:58 AM	4
 C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\error.llb\TagReturnType.ctl	8/8/2026 8:52:56 AM	4
 C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\error.llb\Search and Replace Pattern (string).vi	8/8/2026 8:52:58 AM	40
-C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\semaphor.llb\Semaphore RefNum	8/8/2026 8:57:28 AM	17
+C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\rendezvs.llb\RendezvousDataCluster.ctl	8/8/2026 8:57:28 AM	13
+C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\rendezvs.llb\Rendezvous RefNum	8/8/2026 8:57:28 AM	12
+C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\rendezvs.llb\Not A Rendezvous.vi	8/8/2026 8:57:28 AM	39
+C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\rendezvs.llb\Rendezvous Name & Ref DB Action.ctl	8/8/2026 9:28:16 AM	4
+C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\rendezvs.llb\Rendezvous Name & Ref DB.vi	8/8/2026 9:28:16 AM	40
+C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\rendezvs.llb\GetNamedRendezvousPrefix.vi	8/8/2026 8:57:28 AM	4
+C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\rendezvs.llb\RemoveNamedRendezvousPrefix.vi	8/8/2026 8:57:28 AM	3
+C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\rendezvs.llb\Destroy A Rendezvous.vi	8/8/2026 9:28:16 AM	100
+C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\rendezvs.llb\Destroy Rendezvous.vi	8/8/2026 9:28:16 AM	86
+C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\rendezvs.llb\AddNamedRendezvousPrefix.vi	8/8/2026 9:28:16 AM	4
+C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\rendezvs.llb\Create New Rendezvous.vi	8/8/2026 9:28:16 AM	91
+C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\rendezvs.llb\Create Rendezvous.vi	8/8/2026 9:28:16 AM	74
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Module Name--constant.vi	9/1/2026 5:45:22 PM	27
-C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\semaphor.llb\Validate Semaphore Size.vi	8/8/2026 9:10:52 AM	7
-C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\semaphor.llb\GetNamedSemaphorePrefix.vi	8/8/2026 8:57:28 AM	4
-C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\semaphor.llb\AddNamedSemaphorePrefix.vi	8/8/2026 9:10:52 AM	5
-C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\semaphor.llb\Semaphore Refnum Core.ctl	8/8/2026 8:57:28 AM	18
-C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\semaphor.llb\Obtain Semaphore Reference.vi	8/8/2026 9:10:52 AM	82
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Obtain Module Semaphore.vi	9/1/2026 5:45:22 PM	12
-C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\semaphor.llb\RemoveNamedSemaphorePrefix.vi	8/8/2026 8:57:28 AM	2
-C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\semaphor.llb\Release Semaphore Reference.vi	8/8/2026 9:10:50 AM	24
-C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\semaphor.llb\Not A Semaphore.vi	8/8/2026 8:57:28 AM	33
-C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\semaphor.llb\Release Semaphore.vi	8/8/2026 9:10:50 AM	43
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Release Module Semaphore.vi	9/1/2026 5:45:22 PM	17
-C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\semaphor.llb\Acquire Semaphore.vi	8/8/2026 9:10:50 AM	125
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Acquire Module Semaphore.vi	9/1/2026 5:45:22 PM	16
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Module Not Stopped--error.vi	9/1/2026 5:45:22 PM	21
-C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\express\express execution control\ElapsedTimeBlock.llb\FormatTime String.vi	8/8/2026 9:09:20 AM	2
-C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\express\express execution control\ElapsedTimeBlock.llb\subElapsedTime.vi	8/8/2026 9:09:20 AM	3
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Get Sync Refnums.vi	9/1/2026 5:45:22 PM	30
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Destroy Sync Refnums.vi	9/1/2026 5:45:22 PM	30
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Module Not Synced--error.vi	9/1/2026 5:45:22 PM	14
+C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\error.llb\Clear Errors.vi	8/8/2026 8:41:06 AM	26
+C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\rendezvs.llb\Release Waiting Procs.vi	8/8/2026 9:28:16 AM	15
+C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\rendezvs.llb\Wait at Rendezvous.vi	8/8/2026 9:28:16 AM	168
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Module Timeout--constant.vi	9/1/2026 5:45:22 PM	21
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Wait on Event Sync.vi	9/1/2026 5:45:22 PM	34
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Synchronize Module Events.vi	9/1/2026 5:45:22 PM	25
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Data updating Argument--cluster.ctl	9/1/2026 5:45:22 PM	2
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Error Reported Argument--cluster.ctl	9/1/2026 5:45:22 PM	17
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Get Module Execution Status Argument--cluster.ctl	9/1/2026 5:45:22 PM	9
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Stop Argument--cluster.ctl	9/1/2026 5:45:22 PM	21
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Error Reported Argument--cluster.ctl	9/1/2026 5:45:22 PM	17
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Status Updated Argument--cluster.ctl	9/1/2026 5:45:22 PM	20
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Did Init Argument--cluster.ctl	9/1/2026 5:45:22 PM	19
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Broadcast Events--cluster.ctl	9/1/2026 5:45:22 PM	41
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Obtain Broadcast Events.vi	9/1/2026 5:45:22 PM	89
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Update Module Execution Status.vi	9/1/2026 5:45:22 PM	17
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Module Did Stop.vi	9/1/2026 5:45:22 PM	71
-C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\rendezvs.llb\Rendezvous RefNum	8/8/2026 8:57:28 AM	12
-C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\rendezvs.llb\GetNamedRendezvousPrefix.vi	8/8/2026 8:57:28 AM	4
-C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\rendezvs.llb\AddNamedRendezvousPrefix.vi	8/8/2026 9:28:16 AM	4
-C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\rendezvs.llb\RendezvousDataCluster.ctl	8/8/2026 8:57:28 AM	13
-C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\rendezvs.llb\Create New Rendezvous.vi	8/8/2026 9:28:16 AM	91
-C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\rendezvs.llb\Not A Rendezvous.vi	8/8/2026 8:57:28 AM	39
-C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\rendezvs.llb\Rendezvous Name & Ref DB Action.ctl	8/8/2026 9:28:16 AM	4
-C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\rendezvs.llb\Rendezvous Name & Ref DB.vi	8/8/2026 9:28:16 AM	40
-C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\rendezvs.llb\Create Rendezvous.vi	8/8/2026 9:28:16 AM	74
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Get Sync Refnums.vi	9/1/2026 5:45:22 PM	30
-C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\rendezvs.llb\RemoveNamedRendezvousPrefix.vi	8/8/2026 8:57:28 AM	3
-C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\rendezvs.llb\Destroy A Rendezvous.vi	8/8/2026 9:28:16 AM	100
-C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\rendezvs.llb\Destroy Rendezvous.vi	8/8/2026 9:28:16 AM	86
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Destroy Sync Refnums.vi	9/1/2026 5:45:22 PM	30
-C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\error.llb\Clear Errors.vi	8/8/2026 8:41:06 AM	26
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Wait on Module Sync.vi	9/1/2026 5:45:22 PM	32
+C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\semaphor.llb\GetNamedSemaphorePrefix.vi	8/8/2026 8:57:28 AM	4
+C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\semaphor.llb\RemoveNamedSemaphorePrefix.vi	8/8/2026 8:57:28 AM	2
+C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\semaphor.llb\Semaphore Refnum Core.ctl	8/8/2026 8:57:28 AM	18
+C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\semaphor.llb\Semaphore RefNum	8/8/2026 8:57:28 AM	17
+C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\semaphor.llb\Release Semaphore Reference.vi	8/8/2026 9:10:50 AM	24
+C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\semaphor.llb\Not A Semaphore.vi	8/8/2026 8:57:28 AM	33
+C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\semaphor.llb\Release Semaphore.vi	8/8/2026 9:10:50 AM	43
+C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\semaphor.llb\Validate Semaphore Size.vi	8/8/2026 9:10:52 AM	7
+C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\semaphor.llb\AddNamedSemaphorePrefix.vi	8/8/2026 9:10:52 AM	5
+C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\semaphor.llb\Obtain Semaphore Reference.vi	8/8/2026 9:10:52 AM	82
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Obtain Module Semaphore.vi	9/1/2026 5:45:22 PM	12
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Release Module Semaphore.vi	9/1/2026 5:45:22 PM	17
+C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\semaphor.llb\Acquire Semaphore.vi	8/8/2026 9:10:50 AM	125
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Acquire Module Semaphore.vi	9/1/2026 5:45:22 PM	16
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Module Not Running--error.vi	9/1/2026 5:45:22 PM	13
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Show Diagram Argument--cluster.ctl	9/1/2026 5:45:22 PM	10
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Hide Panel Argument--cluster.ctl	9/1/2026 5:45:22 PM	9
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Show Panel Argument--cluster.ctl	9/1/2026 5:45:22 PM	8
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Show Diagram Argument--cluster.ctl	9/1/2026 5:45:22 PM	10
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Request Events--cluster.ctl	9/1/2026 5:45:22 PM	41
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Obtain Request Events.vi	9/1/2026 5:45:22 PM	87
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Get Module Execution Status.vi	9/1/2026 5:45:22 PM	16
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Destroy Request Events.vi	9/1/2026 5:45:22 PM	66
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Destroy Broadcast Events.vi	9/1/2026 5:45:22 PM	58
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Update Module Execution Status.vi	9/1/2026 5:45:22 PM	17
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Module Did Stop.vi	9/1/2026 5:45:22 PM	71
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Close Module.vi	9/1/2026 5:45:22 PM	38
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Module Not Stopped--error.vi	9/1/2026 5:45:22 PM	21
+C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\express\express execution control\ElapsedTimeBlock.llb\FormatTime String.vi	8/8/2026 9:09:20 AM	2
+C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\express\express execution control\ElapsedTimeBlock.llb\subElapsedTime.vi	8/8/2026 9:09:20 AM	3
+C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\event_ctls.llb\usereventprio.ctl	8/8/2026 8:53:56 AM	4
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Stop Module.vi	9/1/2026 5:45:22 PM	82
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Hide VI Panel.vi	9/1/2026 5:45:22 PM	9
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Handle Exit.vi	9/1/2026 5:45:22 PM	11
 C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\error.llb\Find Tag.vi	8/8/2026 8:52:56 AM	22
 C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\error.llb\Format Message String.vi	8/8/2026 8:52:58 AM	199
 C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\error.llb\Error Code Database.vi	8/8/2026 8:53:00 AM	38
@@ -483,12 +500,6 @@ C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\error.llb\Gene
 C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\error.llb\Simple Error Handler.vi	8/8/2026 8:52:58 AM	47
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Error Reported.vi	9/1/2026 5:45:22 PM	61
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Module Did Init.vi	9/1/2026 5:45:22 PM	61
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Module Not Synced--error.vi	9/1/2026 5:45:22 PM	14
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Module Timeout--constant.vi	9/1/2026 5:45:22 PM	21
-C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\rendezvs.llb\Release Waiting Procs.vi	8/8/2026 9:28:16 AM	15
-C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\rendezvs.llb\Wait at Rendezvous.vi	8/8/2026 9:28:16 AM	168
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Wait on Event Sync.vi	9/1/2026 5:45:22 PM	34
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Wait on Module Sync.vi	9/1/2026 5:45:22 PM	32
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Synchronize Caller Events.vi	9/1/2026 5:45:22 PM	20
 C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\config.llb\8.6CompatibleGlobalVar.vi	8/8/2026 8:52:58 AM	2
 C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\config.llb\Section.ctl	8/8/2026 8:52:58 AM	10
@@ -504,8 +515,6 @@ C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\config.llb\Par
 C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\libraryn.llb\Check if File or Folder Exists.vi	8/8/2026 8:43:00 AM	20
 C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\config.llb\Load.vi	8/8/2026 8:52:58 AM	144
 C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\config.llb\Open Config Data.vi	8/8/2026 8:53:00 AM	66
-C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\sysdir.llb\System Directory Type.ctl	8/8/2026 8:59:06 AM	4
-C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\sysdir.llb\Get System Directory.vi	8/8/2026 8:59:06 AM	8
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\Module Name--constant.vi	9/1/2026 5:45:22 PM	29
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\Get Sync Refnums.vi	9/1/2026 5:45:22 PM	33
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\Destroy Sync Refnums.vi	9/1/2026 5:45:22 PM	32
@@ -513,9 +522,9 @@ C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\Module Timeout--constant.vi	9/1/2026 5:45:22 PM	23
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\Wait on Event Sync.vi	9/1/2026 5:45:22 PM	37
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\Synchronize Module Events.vi	9/1/2026 5:45:22 PM	27
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\Error Reported Argument--cluster.ctl	9/1/2026 5:45:22 PM	19
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\Get Module Execution Status Argument--cluster.ctl	9/1/2026 5:45:22 PM	11
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\Stop Argument--cluster.ctl	9/1/2026 5:45:22 PM	23
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\Error Reported Argument--cluster.ctl	9/1/2026 5:45:22 PM	19
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\Status Updated Argument--cluster.ctl	9/1/2026 5:45:22 PM	22
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\Did Init Argument--cluster.ctl	9/1/2026 5:45:22 PM	21
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\Broadcast Events--cluster.ctl	9/1/2026 5:45:22 PM	44
@@ -525,33 +534,30 @@ C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\Release Module Semaphore.vi	9/1/2026 5:45:22 PM	20
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\Acquire Module Semaphore.vi	9/1/2026 5:45:22 PM	19
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\Module Not Running--error.vi	9/1/2026 5:45:22 PM	16
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\Show Diagram Argument--cluster.ctl	9/1/2026 5:45:22 PM	12
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\Hide Panel Argument--cluster.ctl	9/1/2026 5:45:22 PM	11
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\Show Panel Argument--cluster.ctl	9/1/2026 5:45:22 PM	10
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\Show Diagram Argument--cluster.ctl	9/1/2026 5:45:22 PM	12
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\Request Events--cluster.ctl	9/1/2026 5:45:22 PM	44
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\Obtain Request Events.vi	9/1/2026 5:45:22 PM	90
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\Get Module Execution Status.vi	9/1/2026 5:45:22 PM	19
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Sender of UDP frame for debugging tools.vi	9/2/2026 11:37:49 AM	51
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\Update Module Execution Status.vi	9/1/2026 5:45:22 PM	20
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\Module Did Stop.vi	9/1/2026 5:45:22 PM	74
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\Destroy Request Events.vi	9/1/2026 5:45:22 PM	69
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\Destroy Broadcast Events.vi	9/1/2026 5:45:22 PM	62
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\Update Module Execution Status.vi	9/1/2026 5:45:22 PM	20
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\Module Did Stop.vi	9/1/2026 5:45:22 PM	74
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\Close Module.vi	9/1/2026 5:45:22 PM	41
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\Init Module.vi	9/1/2026 5:45:22 PM	25
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\Hide VI Panel.vi	9/1/2026 5:45:22 PM	11
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\Status Updated.vi	9/1/2026 5:45:22 PM	60
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\Open VI Panel.vi	9/1/2026 5:45:22 PM	10
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\Module Not Stopped--error.vi	9/1/2026 5:45:22 PM	24
-C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\event_ctls.llb\usereventprio.ctl	8/8/2026 8:53:56 AM	4
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\Stop Module.vi	9/1/2026 5:45:22 PM	85
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\Hide VI Panel.vi	9/1/2026 5:45:22 PM	11
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\Handle Exit.vi	9/1/2026 5:45:22 PM	14
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\Error Reported.vi	9/1/2026 5:45:22 PM	63
 C:\Program Files\NI\LVAddons\nidaqmx\1\vi.lib\DAQmx\miscellaneous.llb\DAQmx Fill In Error Info.vi	7/5/2026 6:21:23 PM	28
-C:\Program Files\NI\LVAddons\nidaqmx\1\vi.lib\DAQmx\configure\task.llb\DAQmx Clear Task.vi	7/5/2026 6:21:49 PM	53
+C:\Program Files\NI\LVAddons\nidaqmx\1\vi.lib\DAQmx\read.llb\DAQmx Read (Digital 1D Wfm NChan NSamp).vi	7/5/2026 6:21:25 PM	72
 C:\Program Files\NI\LVAddons\nidaqmx\1\vi.lib\DAQmx\configure\task.llb\DAQmx Stop Task.vi	7/5/2026 6:21:50 PM	42
+C:\Program Files\NI\LVAddons\nidaqmx\1\vi.lib\DAQmx\configure\task.llb\DAQmx Clear Task.vi	7/5/2026 6:21:49 PM	53
+C:\Program Files\NI\LVAddons\nidaqmx\1\vi.lib\DAQmx\read.llb\DAQmx Read (Digital Wfm 1Chan NSamp).vi	7/5/2026 6:21:26 PM	79
+C:\Program Files\NI\LVAddons\nidaqmx\1\vi.lib\DAQmx\read.llb\DAQmx Read (Analog 1D Wfm NChan NSamp).vi	7/5/2026 6:21:24 PM	74
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Type_def_data_formating\Module configuration for DI-AI.ctl	9/1/2026 5:45:22 PM	4
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\Clean task.vi	9/1/2026 5:45:22 PM	6
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\Error Reported.vi	9/1/2026 5:45:22 PM	63
-C:\Program Files\NI\LVAddons\nidaqmx\1\vi.lib\DAQmx\read.llb\DAQmx Read (Analog 1D Wfm NChan NSamp).vi	7/5/2026 6:21:24 PM	74
 C:\Program Files\NI\LVAddons\nidaqmx\1\vi.lib\DAQmx\read.llb\DAQmx Read (Power 1D Wfm NChan NSamp).vi	7/5/2026 6:21:26 PM	77
 C:\Program Files\NI\LVAddons\nidaqmx\1\vi.lib\DAQmx\read.llb\DAQmx Read (Power 1D Wfm NChan 1Samp).vi	7/5/2026 6:21:26 PM	72
 C:\Program Files\NI\LVAddons\nidaqmx\1\vi.lib\DAQmx\read.llb\DAQmx Read (Power Wfm 1Chan NSamp).vi	7/5/2026 6:21:26 PM	87
@@ -594,14 +600,12 @@ C:\Program Files\NI\LVAddons\nidaqmx\1\vi.lib\DAQmx\read.llb\DAQmx Read (Counter
 C:\Program Files\NI\LVAddons\nidaqmx\1\vi.lib\DAQmx\read.llb\DAQmx Read (Counter DBL 1Chan 1Samp).vi	7/5/2026 6:21:24 PM	65
 C:\Program Files\NI\LVAddons\nidaqmx\1\vi.lib\DAQmx\read.llb\DAQmx Read (Counter 1D DBL 1Chan NSamp).vi	7/5/2026 6:21:24 PM	82
 C:\Program Files\NI\LVAddons\nidaqmx\1\vi.lib\DAQmx\read.llb\DAQmx Read (Digital Wfm 1Chan 1Samp).vi	7/5/2026 6:21:25 PM	78
-C:\Program Files\NI\LVAddons\nidaqmx\1\vi.lib\DAQmx\read.llb\DAQmx Read (Digital 1D Wfm NChan NSamp).vi	7/5/2026 6:21:25 PM	72
 C:\Program Files\NI\LVAddons\nidaqmx\1\vi.lib\DAQmx\read.llb\DAQmx Read (Raw 1D U8).vi	7/5/2026 6:21:26 PM	70
 C:\Program Files\NI\LVAddons\nidaqmx\1\vi.lib\DAQmx\read.llb\DAQmx Read (Raw 1D U32).vi	7/5/2026 6:21:26 PM	74
 C:\Program Files\NI\LVAddons\nidaqmx\1\vi.lib\DAQmx\read.llb\DAQmx Read (Raw 1D U16).vi	7/5/2026 6:21:26 PM	74
 C:\Program Files\NI\LVAddons\nidaqmx\1\vi.lib\DAQmx\read.llb\DAQmx Read (Raw 1D I8).vi	7/5/2026 6:21:26 PM	74
 C:\Program Files\NI\LVAddons\nidaqmx\1\vi.lib\DAQmx\read.llb\DAQmx Read (Raw 1D I32).vi	7/5/2026 6:21:26 PM	71
 C:\Program Files\NI\LVAddons\nidaqmx\1\vi.lib\DAQmx\read.llb\DAQmx Read (Raw 1D I16).vi	7/5/2026 6:21:26 PM	72
-C:\Program Files\NI\LVAddons\nidaqmx\1\vi.lib\DAQmx\read.llb\DAQmx Read (Digital Wfm 1Chan NSamp).vi	7/5/2026 6:21:26 PM	79
 C:\Program Files\NI\LVAddons\nidaqmx\1\vi.lib\DAQmx\read.llb\DAQmx Read (Digital Bool 1Line 1Point).vi	7/5/2026 6:21:25 PM	79
 C:\Program Files\NI\LVAddons\nidaqmx\1\vi.lib\DAQmx\read.llb\DAQmx Read (Digital 2D U8 NChan NSamp).vi	7/5/2026 6:21:25 PM	74
 C:\Program Files\NI\LVAddons\nidaqmx\1\vi.lib\DAQmx\read.llb\DAQmx Read (Digital 2D U32 NChan NSamp).vi	7/5/2026 6:21:25 PM	79
@@ -726,10 +730,13 @@ C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\config.llb\Rea
 C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\config.llb\Read Key.vi	8/8/2026 8:52:58 AM	21
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\Modules configuration.vi	9/2/2026 11:35:21 AM	41
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Stop the module when it should not run.vi	9/2/2026 11:37:17 AM	8
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\Synchronize Caller Events.vi	9/1/2026 5:45:22 PM	22
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\Module Did Init.vi	9/1/2026 5:45:22 PM	64
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\Synchronize Caller Events.vi	9/1/2026 5:45:22 PM	22
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\Open VI Panel.vi	9/1/2026 5:45:22 PM	10
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\Status Updated.vi	9/1/2026 5:45:22 PM	60
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\Init Module.vi	9/1/2026 5:45:22 PM	25
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\Module Data--cluster.ctl	9/1/2026 5:45:22 PM	61
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\Main.vi	9/2/2026 11:37:51 AM	166
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\Main.vi	9/2/2026 1:30:46 PM	167
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Type_def_data_formating\typedef prod for launch.ctl	9/1/2026 5:45:22 PM	7
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-AI\Start Module.vi	9/1/2026 5:45:22 PM	78
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-XNET\Module Name--constant.vi	9/1/2026 5:45:22 PM	32
@@ -757,8 +764,22 @@ C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-XNET
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-XNET\Request Events--cluster.ctl	9/1/2026 5:45:22 PM	46
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-XNET\Obtain Request Events.vi	9/1/2026 5:45:22 PM	93
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-XNET\Get Module Execution Status.vi	9/1/2026 5:45:22 PM	22
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-XNET\Destroy Request Events.vi	9/1/2026 5:45:22 PM	72
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-XNET\Destroy Broadcast Events.vi	9/1/2026 5:45:22 PM	65
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-XNET\Update Module Execution Status.vi	9/1/2026 5:45:22 PM	23
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-XNET\Module Did Stop.vi	9/1/2026 5:45:22 PM	77
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-XNET\Close Module.vi	9/1/2026 5:45:22 PM	44
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-XNET\Module Not Stopped--error.vi	9/1/2026 5:45:22 PM	27
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-XNET\Stop Module.vi	9/1/2026 5:45:22 PM	88
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-XNET\Hide VI Panel.vi	9/1/2026 5:45:22 PM	14
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-XNET\Handle Exit.vi	9/1/2026 5:45:22 PM	17
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-XNET\Error Reported.vi	9/1/2026 5:45:22 PM	66
 C:\Program Files\NI\LVAddons\nixnet\1\vi.lib\xnet\xnet.llb\XNET Fill In Error Info.vi	7/5/2026 3:43:08 PM	40
 C:\Program Files\NI\LVAddons\nixnet\1\vi.lib\xnet\xnet.llb\XNET Read (Signal Waveform) .vi	7/5/2026 3:43:08 PM	136
+C:\Program Files\NI\LVAddons\nixnet\1\vi.lib\xnet\xnet.llb\XNET Clear.vi	7/5/2026 3:43:08 PM	91
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Type_def_data_formating\Array of channels.ctl	9/1/2026 5:45:22 PM	1
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Type_def_data_formating\Module configuration for XNET.ctl	9/1/2026 5:45:22 PM	3
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-XNET\Clear tasks.vi	9/1/2026 5:45:22 PM	6
 C:\Program Files\NI\LVAddons\nixnet\1\vi.lib\xnet\xnet.llb\XNET Read (State Time Trigger).vi	7/5/2026 3:43:08 PM	146
 C:\Program Files\NI\LVAddons\nixnet\1\vi.lib\xnet\xnet.llb\XNET Frame Type Ethernet.ctl	7/5/2026 3:43:08 PM	28
 C:\Program Files\NI\LVAddons\nixnet\1\vi.lib\xnet\xnet.llb\XNET Frame Ethernet.ctl	7/5/2026 3:43:08 PM	65
@@ -797,12 +818,8 @@ C:\Program Files\NI\LVAddons\nixnet\1\vi.lib\xnet\xnet.llb\XNET Read (Frame CAN)
 C:\Program Files\NI\LVAddons\nixnet\1\vi.lib\xnet\xnet.llb\XNET Read (Signal XY).vi	7/5/2026 3:43:08 PM	136
 C:\Program Files\NI\LVAddons\nixnet\1\vi.lib\xnet\xnet.llb\XNET Read (Signal Single-point).vi	7/5/2026 3:43:08 PM	101
 C:\Program Files\NI\LVAddons\nixnet\1\vi.lib\xnet\xnet.llb\XNET Read.vi	7/5/2026 3:43:08 PM	36
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Type_def_data_formating\Array of channels.ctl	9/1/2026 5:45:22 PM	1
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Type_def_data_formating\Module configuration for XNET.ctl	9/1/2026 5:45:22 PM	3
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-XNET\Task processing.vi	9/1/2026 5:45:22 PM	33
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-XNET\Get data for broadcast.vi	9/1/2026 5:45:22 PM	7
-C:\Program Files\NI\LVAddons\nixnet\1\vi.lib\xnet\xnet.llb\XNET Clear.vi	7/5/2026 3:43:08 PM	91
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-XNET\Clear tasks.vi	9/1/2026 5:45:22 PM	6
 C:\Program Files\NI\LVAddons\nixnet\1\vi.lib\xnet\xnet.llb\XNET Control Scope.ctl	7/5/2026 3:43:08 PM	23
 C:\Program Files\NI\LVAddons\nixnet\1\vi.lib\xnet\xnet.llb\XNET Start.vi	7/5/2026 3:43:08 PM	94
 C:\Program Files\NI\LVAddons\nixnet\1\vi.lib\xnet\xnet.llb\_XNET Split Database Cluster.vi	7/5/2026 3:43:08 PM	121
@@ -830,23 +847,13 @@ C:\Program Files\NI\LVAddons\nixnet\1\vi.lib\xnet\xnet.llb\XNET Create Session (
 C:\Program Files\NI\LVAddons\nixnet\1\vi.lib\xnet\xnet.llb\XNET Create Session.vi	7/5/2026 3:43:08 PM	37
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-XNET\Signal creation.vi	9/1/2026 5:45:22 PM	118
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-XNET\Module configuration.vi	9/2/2026 11:35:21 AM	14
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-XNET\Destroy Request Events.vi	9/1/2026 5:45:22 PM	72
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-XNET\Destroy Broadcast Events.vi	9/1/2026 5:45:22 PM	65
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-XNET\Update Module Execution Status.vi	9/1/2026 5:45:22 PM	23
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-XNET\Module Did Stop.vi	9/1/2026 5:45:22 PM	77
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-XNET\Close Module.vi	9/1/2026 5:45:22 PM	44
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-XNET\Init Module.vi	9/1/2026 5:45:22 PM	28
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-XNET\Hide VI Panel.vi	9/1/2026 5:45:22 PM	14
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-XNET\Open VI Panel.vi	9/1/2026 5:45:22 PM	13
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-XNET\Module Not Stopped--error.vi	9/1/2026 5:45:22 PM	27
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-XNET\Stop Module.vi	9/1/2026 5:45:22 PM	88
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-XNET\Handle Exit.vi	9/1/2026 5:45:22 PM	17
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-XNET\Error Reported.vi	9/1/2026 5:45:22 PM	66
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-XNET\Status Updated.vi	9/1/2026 5:45:22 PM	63
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-XNET\Module Did Init.vi	9/1/2026 5:45:22 PM	67
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-XNET\Synchronize Caller Events.vi	9/1/2026 5:45:22 PM	25
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-XNET\Open VI Panel.vi	9/1/2026 5:45:22 PM	13
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-XNET\Status Updated.vi	9/1/2026 5:45:22 PM	63
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-XNET\Init Module.vi	9/1/2026 5:45:22 PM	28
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-XNET\Module Data--cluster.ctl	9/1/2026 5:45:22 PM	60
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-XNET\Main.vi	9/2/2026 11:37:51 AM	177
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-XNET\Main.vi	9/2/2026 1:28:11 PM	180
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-XNET\Start Module.vi	9/1/2026 5:45:22 PM	81
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Module Name--constant.vi	9/1/2026 5:45:22 PM	31
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Get Sync Refnums.vi	9/1/2026 5:45:22 PM	35
@@ -855,9 +862,9 @@ C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Module Timeout--constant.vi	9/1/2026 5:45:22 PM	25
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Wait on Event Sync.vi	9/1/2026 5:45:22 PM	39
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Synchronize Module Events.vi	9/1/2026 5:45:22 PM	29
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Error Reported Argument--cluster.ctl	9/1/2026 5:45:22 PM	19
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Get Module Execution Status Argument--cluster.ctl	9/1/2026 5:45:22 PM	11
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Stop Argument--cluster.ctl	9/1/2026 5:45:22 PM	23
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Error Reported Argument--cluster.ctl	9/1/2026 5:45:22 PM	19
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Status Updated Argument--cluster.ctl	9/1/2026 5:45:22 PM	22
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Did Init Argument--cluster.ctl	9/1/2026 5:45:22 PM	21
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Broadcast Events--cluster.ctl	9/1/2026 5:45:22 PM	45
@@ -867,19 +874,28 @@ C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Release Module Semaphore.vi	9/1/2026 5:45:22 PM	22
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Acquire Module Semaphore.vi	9/1/2026 5:45:22 PM	21
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Module Not Running--error.vi	9/1/2026 5:45:22 PM	18
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Show Diagram Argument--cluster.ctl	9/1/2026 5:45:22 PM	12
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Hide Panel Argument--cluster.ctl	9/1/2026 5:45:22 PM	11
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Show Panel Argument--cluster.ctl	9/1/2026 5:45:22 PM	10
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Show Diagram Argument--cluster.ctl	9/1/2026 5:45:22 PM	12
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Request Events--cluster.ctl	9/1/2026 5:45:22 PM	45
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Obtain Request Events.vi	9/1/2026 5:45:22 PM	92
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Get Module Execution Status.vi	9/1/2026 5:45:22 PM	20
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Destroy Request Events.vi	9/1/2026 5:45:22 PM	71
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Destroy Broadcast Events.vi	9/1/2026 5:45:22 PM	64
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Update Module Execution Status.vi	9/1/2026 5:45:22 PM	22
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Module Did Stop.vi	9/1/2026 5:45:22 PM	76
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Close Module.vi	9/1/2026 5:45:22 PM	43
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Module Not Stopped--error.vi	9/1/2026 5:45:22 PM	26
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Stop Module.vi	9/1/2026 5:45:22 PM	87
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Hide VI Panel.vi	9/1/2026 5:45:22 PM	13
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Handle Exit.vi	9/1/2026 5:45:22 PM	16
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Error Reported.vi	9/1/2026 5:45:22 PM	65
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Clean task.vi	9/1/2026 5:45:22 PM	5
 C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Waveform\DWDTOps.llb\DWDT Error Code.vi	8/8/2026 8:54:40 AM	8
 C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Waveform\DTblOps.llb\DTbl Invert Digital.vi	8/8/2026 9:29:44 AM	62
 C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Waveform\DWDTOps.llb\DWDT Empty Digital.vi	8/8/2026 9:10:32 AM	19
 C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Waveform\DWDTOps.llb\DWDT Invert Digital.vi	8/8/2026 9:29:44 AM	68
 C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Waveform\DWDT.llb\Invert Digital.vi	8/8/2026 9:29:44 AM	14
-C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Waveform\DTblOps.llb\DTbl Digital Size.vi	8/8/2026 8:54:42 AM	56
 C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Waveform\DWDTOps.llb\DWDT Digital Size.vi	8/8/2026 8:54:42 AM	59
 C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Waveform\DWDT.llb\Digital Size.vi	8/8/2026 9:29:44 AM	15
 C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Waveform\DTblOps.llb\Generate Value.vi	8/8/2026 9:29:44 AM	12
@@ -898,23 +914,13 @@ C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Get data for broadcast.vi	9/1/2026 5:45:22 PM	7
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Signal creation.vi	9/1/2026 5:45:22 PM	113
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Modules configuration.vi	9/2/2026 11:35:21 AM	10
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Hide VI Panel.vi	9/1/2026 5:45:22 PM	13
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Module Not Stopped--error.vi	9/1/2026 5:45:22 PM	26
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Stop Module.vi	9/1/2026 5:45:22 PM	87
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Handle Exit.vi	9/1/2026 5:45:22 PM	16
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Module Did Init.vi	9/1/2026 5:45:22 PM	66
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Update Module Execution Status.vi	9/1/2026 5:45:22 PM	22
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Module Did Stop.vi	9/1/2026 5:45:22 PM	76
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Destroy Request Events.vi	9/1/2026 5:45:22 PM	71
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Destroy Broadcast Events.vi	9/1/2026 5:45:22 PM	64
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Close Module.vi	9/1/2026 5:45:22 PM	43
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Init Module.vi	9/1/2026 5:45:22 PM	27
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Open VI Panel.vi	9/1/2026 5:45:22 PM	12
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Error Reported.vi	9/1/2026 5:45:22 PM	65
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Status Updated.vi	9/1/2026 5:45:22 PM	62
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Synchronize Caller Events.vi	9/1/2026 5:45:22 PM	24
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Open VI Panel.vi	9/1/2026 5:45:22 PM	12
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Status Updated.vi	9/1/2026 5:45:22 PM	62
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Init Module.vi	9/1/2026 5:45:22 PM	27
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Module Data--cluster.ctl	9/1/2026 5:45:22 PM	54
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Main.vi	9/2/2026 11:37:51 AM	148
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Main.vi	9/2/2026 1:30:00 PM	150
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\DAQ-DI\Start Module.vi	9/1/2026 5:45:22 PM	80
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-VISA\Module Name--constant.vi	9/1/2026 5:45:22 PM	35
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-VISA\Get Sync Refnums.vi	9/1/2026 5:45:22 PM	39
@@ -941,6 +947,16 @@ C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-VISA
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-VISA\Request Events--cluster.ctl	9/1/2026 5:45:22 PM	48
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-VISA\Obtain Request Events.vi	9/1/2026 5:45:22 PM	96
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-VISA\Get Module Execution Status.vi	9/1/2026 5:45:22 PM	24
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-VISA\Destroy Request Events.vi	9/1/2026 5:45:22 PM	75
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-VISA\Destroy Broadcast Events.vi	9/1/2026 5:45:22 PM	68
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-VISA\Update Module Execution Status.vi	9/1/2026 5:45:22 PM	26
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-VISA\Module Did Stop.vi	9/1/2026 5:45:22 PM	80
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-VISA\Close Module.vi	9/1/2026 5:45:22 PM	47
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-VISA\Module Not Stopped--error.vi	9/1/2026 5:45:22 PM	30
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-VISA\Stop Module.vi	9/1/2026 5:45:22 PM	90
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-VISA\Hide VI Panel.vi	9/1/2026 5:45:22 PM	17
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-VISA\Handle Exit.vi	9/1/2026 5:45:22 PM	20
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-VISA\Error Reported.vi	9/1/2026 5:45:22 PM	69
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Type_def_data_formating\Module configuration for VISA.ctl	9/1/2026 5:45:22 PM	4
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-VISA\Clean tasks.vi	9/1/2026 5:45:22 PM	6
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-VISA\Task processing.vi	9/2/2026 11:35:21 AM	53
@@ -952,23 +968,13 @@ C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Type_de
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-VISA\Signal creation.vi	9/1/2026 5:45:22 PM	133
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-VISA\Serial parameter.vi	9/1/2026 6:38:44 PM	16
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-VISA\Module configuration.vi	9/2/2026 11:35:21 AM	25
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-VISA\Module Not Stopped--error.vi	9/1/2026 5:45:22 PM	30
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-VISA\Stop Module.vi	9/1/2026 5:45:22 PM	90
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-VISA\Hide VI Panel.vi	9/1/2026 5:45:22 PM	17
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-VISA\Handle Exit.vi	9/1/2026 5:45:22 PM	20
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-VISA\Module Did Init.vi	9/1/2026 5:45:22 PM	70
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-VISA\Destroy Request Events.vi	9/1/2026 5:45:22 PM	75
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-VISA\Destroy Broadcast Events.vi	9/1/2026 5:45:22 PM	68
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-VISA\Update Module Execution Status.vi	9/1/2026 5:45:22 PM	26
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-VISA\Module Did Stop.vi	9/1/2026 5:45:22 PM	80
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-VISA\Close Module.vi	9/1/2026 5:45:22 PM	47
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-VISA\Init Module.vi	9/1/2026 5:45:22 PM	31
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-VISA\Open VI Panel.vi	9/1/2026 5:45:22 PM	16
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-VISA\Error Reported.vi	9/1/2026 5:45:22 PM	69
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-VISA\Status Updated.vi	9/1/2026 5:45:22 PM	66
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-VISA\Synchronize Caller Events.vi	9/1/2026 5:45:22 PM	28
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-VISA\Open VI Panel.vi	9/1/2026 5:45:22 PM	16
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-VISA\Status Updated.vi	9/1/2026 5:45:22 PM	66
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-VISA\Init Module.vi	9/1/2026 5:45:22 PM	31
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-VISA\Module Data--cluster.ctl	9/1/2026 5:45:22 PM	62
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-VISA\Main.vi	9/2/2026 11:37:51 AM	221
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-VISA\Main.vi	9/2/2026 1:29:17 PM	223
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-VISA\Start Module.vi	9/1/2026 5:45:22 PM	83
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Module Name--constant.vi	9/1/2026 5:45:22 PM	29
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Get Sync Refnums.vi	9/1/2026 5:45:22 PM	33
@@ -978,9 +984,9 @@ C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Mod
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Wait on Event Sync.vi	9/1/2026 5:45:22 PM	37
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Synchronize Module Events.vi	9/1/2026 5:45:22 PM	26
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Connection established Argument--cluster.ctl	9/1/2026 5:45:22 PM	4
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Error Reported Argument--cluster.ctl	9/1/2026 5:45:22 PM	19
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Get Module Execution Status Argument--cluster.ctl	9/1/2026 5:45:22 PM	11
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Stop Argument--cluster.ctl	9/1/2026 5:45:22 PM	23
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Error Reported Argument--cluster.ctl	9/1/2026 5:45:22 PM	19
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Status Updated Argument--cluster.ctl	9/1/2026 5:45:22 PM	22
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Did Init Argument--cluster.ctl	9/1/2026 5:45:22 PM	21
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Broadcast Events--cluster.ctl	9/1/2026 5:45:22 PM	44
@@ -990,42 +996,40 @@ C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Obt
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Release Module Semaphore.vi	9/1/2026 5:45:22 PM	20
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Acquire Module Semaphore.vi	9/1/2026 5:45:22 PM	19
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Module Not Running--error.vi	9/1/2026 5:45:22 PM	16
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Show Diagram Argument--cluster.ctl	9/1/2026 5:45:22 PM	12
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Hide Panel Argument--cluster.ctl	9/1/2026 5:45:22 PM	11
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Show Panel Argument--cluster.ctl	9/1/2026 5:45:22 PM	10
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Show Diagram Argument--cluster.ctl	9/1/2026 5:45:22 PM	12
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Request Events--cluster.ctl	9/1/2026 5:45:22 PM	44
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Obtain Request Events.vi	9/1/2026 5:45:22 PM	90
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Get Module Execution Status.vi	9/1/2026 5:45:22 PM	19
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Type_def_data_formating\Configuration cRIO.ctl	9/1/2026 5:45:22 PM	9
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Builder of cRIO array structure by using string.vi	9/2/2026 11:33:12 AM	4
-C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\config.llb\Get Section Names.vi	8/8/2026 9:27:28 AM	40
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Builder of cRIO structure from configuration file.vi	9/2/2026 11:35:21 AM	27
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Hide VI Panel.vi	9/1/2026 5:45:22 PM	11
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Destroy Request Events.vi	9/1/2026 5:45:22 PM	69
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Destroy Broadcast Events.vi	9/1/2026 5:45:22 PM	61
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Update Module Execution Status.vi	9/1/2026 5:45:22 PM	20
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Module Did Stop.vi	9/1/2026 5:45:22 PM	74
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Close Module.vi	9/1/2026 5:45:22 PM	41
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Module Not Stopped--error.vi	9/1/2026 5:45:22 PM	24
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Stop Module.vi	9/1/2026 5:45:22 PM	84
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Hide VI Panel.vi	9/1/2026 5:45:22 PM	11
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Handle Exit.vi	9/1/2026 5:45:22 PM	14
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Error Reported.vi	9/1/2026 5:45:22 PM	63
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Sender of formated frame to TCP target.vi	9/2/2026 11:31:03 AM	75
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Type_def_data_formating\Configuration cRIO.ctl	9/1/2026 5:45:22 PM	9
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Sender of cRIO configuration for first TCP connection.vi	9/2/2026 11:29:03 AM	29
 C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\tcp.llb\TCP Listen List Operations.ctl	8/8/2026 9:28:28 AM	3
 C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\tcp.llb\TCP Listen Internal List.vi	8/8/2026 9:28:28 AM	92
 C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\tcp.llb\Internecine Avoider.vi	8/8/2026 9:28:28 AM	115
 C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\tcp.llb\TCP Listen.vi	8/8/2026 9:28:28 AM	114
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Builder of cRIO array structure by using string.vi	9/2/2026 11:33:12 AM	4
+C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\Utility\config.llb\Get Section Names.vi	8/8/2026 9:27:28 AM	40
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Builder of cRIO structure from configuration file.vi	9/2/2026 11:35:21 AM	27
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Module Did Init.vi	9/1/2026 5:45:22 PM	64
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Module Not Running--error.vi	9/1/2026 5:45:22 PM	13
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Get Module Execution Status.vi	9/1/2026 5:45:22 PM	16
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Obtain Broadcast Events for Registration.vi	9/1/2026 5:45:22 PM	16
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Update Module Execution Status.vi	9/1/2026 5:45:22 PM	20
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Module Did Stop.vi	9/1/2026 5:45:22 PM	74
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Destroy Request Events.vi	9/1/2026 5:45:22 PM	69
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Destroy Broadcast Events.vi	9/1/2026 5:45:22 PM	61
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Close Module.vi	9/1/2026 5:45:22 PM	41
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Init Module.vi	9/1/2026 5:45:22 PM	25
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Open VI Panel.vi	9/1/2026 5:45:22 PM	10
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Error Reported.vi	9/1/2026 5:45:22 PM	63
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Status Updated.vi	9/1/2026 5:45:22 PM	60
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Synchronize Caller Events.vi	9/1/2026 5:45:22 PM	22
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Open VI Panel.vi	9/1/2026 5:45:22 PM	10
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Status Updated.vi	9/1/2026 5:45:22 PM	60
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Obtain Broadcast Events for Registration.vi	9/1/2026 5:45:22 PM	16
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Init Module.vi	9/1/2026 5:45:22 PM	25
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Module Data--cluster.ctl	9/1/2026 5:45:22 PM	77
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Main.vi	9/2/2026 11:37:51 AM	329
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Main.vi	9/2/2026 1:26:18 PM	331
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Type_def_data_formating\typedef con for launch.ctl	9/1/2026 5:45:22 PM	2
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\TCP\Start Module.vi	9/1/2026 5:45:22 PM	73
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\SSD\Module Name--constant.vi	9/1/2026 5:45:22 PM	32
@@ -1054,26 +1058,26 @@ C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\SSD\Sho
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\SSD\Request Events--cluster.ctl	9/1/2026 5:45:22 PM	46
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\SSD\Obtain Request Events.vi	9/1/2026 5:45:22 PM	93
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\SSD\Get Module Execution Status.vi	9/1/2026 5:45:22 PM	21
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Type_def_data_formating\module configuration for SSD.ctl	9/1/2026 5:45:22 PM	3
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\SSD\Builder of cRIO structure from configuration file.vi	9/2/2026 11:32:05 AM	40
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\SSD\Module Not Stopped--error.vi	9/1/2026 5:45:22 PM	27
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\SSD\Stop Module.vi	9/1/2026 5:45:22 PM	86
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\SSD\Hide VI Panel.vi	9/1/2026 5:45:22 PM	14
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\SSD\Handle Exit.vi	9/1/2026 5:45:22 PM	17
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\SSD\Sender of formated data to SSD by TDMS.vi	9/2/2026 11:31:36 AM	95
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\SSD\Module Did Init.vi	9/1/2026 5:45:22 PM	67
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\SSD\Destroy Request Events.vi	9/1/2026 5:45:22 PM	72
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\SSD\Destroy Broadcast Events.vi	9/1/2026 5:45:22 PM	64
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\SSD\Update Module Execution Status.vi	9/1/2026 5:45:22 PM	23
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\SSD\Module Did Stop.vi	9/1/2026 5:45:22 PM	77
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\SSD\Close Module.vi	9/1/2026 5:45:22 PM	44
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\SSD\Init Module.vi	9/1/2026 5:45:22 PM	28
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\SSD\Open VI Panel.vi	9/1/2026 5:45:22 PM	13
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\SSD\Module Not Stopped--error.vi	9/1/2026 5:45:22 PM	27
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\SSD\Stop Module.vi	9/1/2026 5:45:22 PM	86
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\SSD\Hide VI Panel.vi	9/1/2026 5:45:22 PM	14
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\SSD\Handle Exit.vi	9/1/2026 5:45:22 PM	17
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\SSD\Error Reported.vi	9/1/2026 5:45:22 PM	66
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\SSD\Status Updated.vi	9/1/2026 5:45:22 PM	63
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Type_def_data_formating\module configuration for SSD.ctl	9/1/2026 5:45:22 PM	3
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\SSD\Sender of formated data to SSD by TDMS.vi	9/2/2026 11:31:36 AM	95
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\SSD\Builder of cRIO structure from configuration file.vi	9/2/2026 11:32:05 AM	40
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\SSD\Module Did Init.vi	9/1/2026 5:45:22 PM	67
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\SSD\Synchronize Caller Events.vi	9/1/2026 5:45:22 PM	25
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\SSD\Open VI Panel.vi	9/1/2026 5:45:22 PM	13
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\SSD\Status Updated.vi	9/1/2026 5:45:22 PM	63
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\SSD\Init Module.vi	9/1/2026 5:45:22 PM	28
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\SSD\Module Data--cluster.ctl	9/1/2026 5:45:22 PM	88
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\SSD\Main.vi	9/2/2026 11:37:51 AM	333
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\SSD\Main.vi	9/2/2026 1:24:00 PM	335
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\SSD\Start Module.vi	9/1/2026 5:45:22 PM	77
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Open VI Panel.vi	9/1/2026 5:45:22 PM	8
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Status Updated.vi	9/1/2026 5:45:22 PM	57
@@ -1085,13 +1089,9 @@ C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\NI-VISA
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\SSD\Obtain Broadcast Events for Registration.vi	9/1/2026 5:45:22 PM	22
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Init Module.vi	9/1/2026 5:45:22 PM	25
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Module Data--cluster.ctl	9/1/2026 5:45:22 PM	43
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Get Module Main VI Information.vi	9/1/2026 5:45:22 PM	17
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Stop Module.vi	9/1/2026 5:45:22 PM	82
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Handle Exit.vi	9/1/2026 5:45:22 PM	11
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Main.vi	9/1/2026 5:45:22 PM	129
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Synchronize Module Events.vi	9/1/2026 5:45:22 PM	25
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Main.vi	9/2/2026 1:36:51 PM	131
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Start Module.vi	9/1/2026 5:45:22 PM	64
-C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Launcher.vi	9/1/2026 6:42:45 PM	41
+C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Launcher.vi	9/2/2026 2:16:10 PM	45
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Null Broadcast Events--constant.vi	9/1/2026 5:45:22 PM	19
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Data updating.vi	9/1/2026 5:45:22 PM	3
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\Master\Show Panel.vi	9/1/2026 5:45:22 PM	59
@@ -1132,11 +1132,11 @@ C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\SSD\Sho
 C:\DEV\MDL_PROG\FlexLogger-Pugin\Multidomain data logger (MDL)\Libraries\SSD\Request and Wait for Reply Timeout--error.vi	9/1/2026 5:45:22 PM	37
 
 [Output File Version]
-RT-MDL-LAUNCHER.rtexe	1.0.0.5
+RT-MDL-LAUNCHER.rtexe	1.0.0.8
 
 [Output Files]
-C:\DEV\MDL_PROG\FlexLogger-Pugin\builds\Multidomain data logger\RT CompactRIO Target\My Real-Time Application\home\lvuser\natinst\bin\RT-MDL-LAUNCHER.rtexe	9/2/2026 12:14:03 PM
-C:\DEV\MDL_PROG\FlexLogger-Pugin\builds\Multidomain data logger\RT CompactRIO Target\My Real-Time Application\home\lvuser\natinst\bin\RT-MDL-LAUNCHER.aliases	9/2/2026 12:14:01 PM
-C:\DEV\MDL_PROG\FlexLogger-Pugin\builds\Multidomain data logger\RT CompactRIO Target\My Real-Time Application\depinstr.bin	9/2/2026 12:14:03 PM
+C:\DEV\MDL_PROG\FlexLogger-Pugin\builds\Multidomain data logger\RT CompactRIO Target\My Real-Time Application\home\lvuser\natinst\bin\RT-MDL-LAUNCHER.rtexe	9/2/2026 2:17:56 PM
+C:\DEV\MDL_PROG\FlexLogger-Pugin\builds\Multidomain data logger\RT CompactRIO Target\My Real-Time Application\home\lvuser\natinst\bin\RT-MDL-LAUNCHER.aliases	9/2/2026 2:17:53 PM
+C:\DEV\MDL_PROG\FlexLogger-Pugin\builds\Multidomain data logger\RT CompactRIO Target\My Real-Time Application\depinstr.bin	9/2/2026 2:17:56 PM
 
-9/2/2026 12:14:03 PM
+9/2/2026 2:17:56 PM
