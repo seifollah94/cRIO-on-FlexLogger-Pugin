@@ -98,6 +98,19 @@
 		<Item Name="Wait on Module Sync.vi" Type="VI" URL="../Wait on Module Sync.vi"/>
 	</Item>
 	<Item Name="SEA" Type="Folder">
+		<Item Name="VIs for test" Type="Folder">
+			<Item Name="SEA Initialization.vi" Type="VI" URL="../Seperation des etapes/SEA Initialization.vi"/>
+			<Item Name="SEA Processing.vi" Type="VI" URL="../Seperation des etapes/SEA Processing.vi"/>
+			<Item Name="SEA Shutdown.vi" Type="VI" URL="../Seperation des etapes/SEA Shutdown.vi"/>
+			<Item Name="SEA tester.vi" Type="VI" URL="../Seperation des etapes/SEA tester.vi"/>
+			<Item Name="SEA main.vi" Type="VI" URL="../Seperation des etapes/SEA main.vi"/>
+		</Item>
+		<Item Name="SubVIs" Type="Folder">
+			<Item Name="SEA-9811_ReceiverAndTransmitter_RCR.ctl" Type="VI" URL="../SubVIs/SEA-9811_ReceiverAndTransmitter_RCR.ctl"/>
+			<Item Name="SEA-9811_ReceiverAndTransmitter_RSR.ctl" Type="VI" URL="../SubVIs/SEA-9811_ReceiverAndTransmitter_RSR.ctl"/>
+			<Item Name="SEA-9811_ReceiverAndTransmitter_TCR.ctl" Type="VI" URL="../SubVIs/SEA-9811_ReceiverAndTransmitter_TCR.ctl"/>
+			<Item Name="SEA-9811_ReceiverAndTransmitter_TSR.ctl" Type="VI" URL="../SubVIs/SEA-9811_ReceiverAndTransmitter_TSR.ctl"/>
+		</Item>
 		<Item Name="Signal creation.vi" Type="VI" URL="../Signal creation.vi"/>
 		<Item Name="Task processing.vi" Type="VI" URL="../Task processing.vi"/>
 		<Item Name="Clear tasks.vi" Type="VI" URL="../Clear tasks.vi"/>
