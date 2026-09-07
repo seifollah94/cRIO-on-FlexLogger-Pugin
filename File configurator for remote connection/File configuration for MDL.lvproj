@@ -45,6 +45,11 @@
 					</Item>
 					<Item Name="VISA.lvclass" Type="LVClass" URL="../VISA/VISA.lvclass"/>
 				</Item>
+				<Item Name="SEA" Type="Folder">
+					<Item Name="ARINC" Type="Folder">
+						<Item Name="SEA-ARINC.lvclass" Type="LVClass" URL="../SEA-ARINC/SEA-ARINC.lvclass"/>
+					</Item>
+				</Item>
 			</Item>
 			<Item Name="Driver.lvclass" Type="LVClass" URL="../Driver/Driver.lvclass"/>
 		</Item>
