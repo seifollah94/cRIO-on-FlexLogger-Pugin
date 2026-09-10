@@ -4,5 +4,17 @@
   </Target>
   <Target name="RT CompactRIO Target">
     <EnableDebuggingForAllVIs>0</EnableDebuggingForAllVIs>
+    <VI name="NI-SEA.lvlib:Task processing.vi">
+      <Breakpoints>
+        <NodeIndexes>
+        </NodeIndexes>
+        <SignalIndexes>
+        </SignalIndexes>
+      </Breakpoints>
+      <Probes>
+        <Generic>
+        </Generic>
+      </Probes>
+    </VI>
   </Target>
 </Configuration>

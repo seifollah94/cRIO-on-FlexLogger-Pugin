@@ -129,7 +129,7 @@ DirectoryIndex index.htm
 			<Item Name="Test cRIO DEMO API.vi" Type="VI" URL="../Libraries/cRIO DEMO/Test cRIO DEMO API.vi"/>
 		</Item>
 		<Item Name="Chassis" Type="cRIO Chassis">
-			<Property Name="crio.ProgrammingMode" Type="Str">express</Property>
+			<Property Name="crio.ProgrammingMode" Type="Str">fpga</Property>
 			<Property Name="crio.ResourceID" Type="Str">RIO0</Property>
 			<Property Name="crio.Type" Type="Str">cRIO-9054</Property>
 			<Property Name="NI.SortType" Type="Int">3</Property>
@@ -178,10 +178,19 @@ DirectoryIndex index.htm
 					<Property Name="cRIOModule.kXcvrMode2" Type="Str">"00"</Property>
 					<Property Name="cRIOModule.kXcvrMode3" Type="Str">"00"</Property>
 					<Property Name="cRIOModule.kXcvrMode4" Type="Str">"00"</Property>
-					<Item Name="Port1" Type="RIO Subresource"/>
-					<Item Name="Port2" Type="RIO Subresource"/>
-					<Item Name="Port3" Type="RIO Subresource"/>
-					<Item Name="Port4" Type="RIO Subresource"/>
+					<Property Name="FPGA.PersistentID" Type="Str">{FA0E4740-E220-4092-9DC6-F1AEC98CC287}</Property>
+					<Item Name="Port1" Type="RIO Subresource">
+						<Property Name="FPGA.PersistentID" Type="Str">{D06ECEB5-35AC-426C-AE08-589D0FE3921B}</Property>
+					</Item>
+					<Item Name="Port2" Type="RIO Subresource">
+						<Property Name="FPGA.PersistentID" Type="Str">{678EEE00-B103-41D7-AF45-1946E6902A63}</Property>
+					</Item>
+					<Item Name="Port3" Type="RIO Subresource">
+						<Property Name="FPGA.PersistentID" Type="Str">{9EE86C50-3B3D-48C0-8FF1-DE4E1C48EFB0}</Property>
+					</Item>
+					<Item Name="Port4" Type="RIO Subresource">
+						<Property Name="FPGA.PersistentID" Type="Str">{ADA64257-DA3E-45AF-98FE-A0A2E0C28A16}</Property>
+					</Item>
 				</Item>
 			</Item>
 			<Item Name="Real-Time Resources" Type="Module Container">
@@ -198,6 +207,7 @@ DirectoryIndex index.htm
 					<Property Name="cRIOModule.DigitalIOMode" Type="Str">0</Property>
 					<Property Name="cRIOModule.EnableSpecialtyDigital" Type="Str">false</Property>
 					<Property Name="cRIOModule.HotSwapMode" Type="Str">0</Property>
+					<Property Name="FPGA.PersistentID" Type="Str">{0D1D9095-C057-461E-BC5D-3C1193086026}</Property>
 				</Item>
 				<Item Name="Mod2" Type="RIO C Series Module">
 					<Property Name="crio.Calibration" Type="Str">1</Property>
@@ -309,6 +319,7 @@ DirectoryIndex index.htm
 					<Property Name="cRIOModule.DigitalIOMode" Type="Str">0</Property>
 					<Property Name="cRIOModule.EnableSpecialtyDigital" Type="Str">false</Property>
 					<Property Name="cRIOModule.kInitialLineDirection" Type="Str">"0000"</Property>
+					<Property Name="FPGA.PersistentID" Type="Str">{077B8733-E358-440B-BCC9-A190F786B70F}</Property>
 				</Item>
 				<Item Name="Mod3" Type="RIO C Series Module">
 					<Property Name="crio.Calibration" Type="Str">1</Property>
@@ -326,6 +337,69 @@ DirectoryIndex index.htm
 		</Item>
 		<Item Name="Launcher.vi" Type="VI" URL="../VIs/Launcher.vi"/>
 		<Item Name="Dependencies" Type="Dependencies"/>
-		<Item Name="Build Specifications" Type="Build"/>
+		<Item Name="Build Specifications" Type="Build">
+			<Item Name="My Real-Time Application" Type="{69A947D5-514E-4E75-818E-69657C0547D8}">
+				<Property Name="App_copyErrors" Type="Bool">true</Property>
+				<Property Name="App_INI_aliasGUID" Type="Str">{6F32A46F-70BA-4CA1-87C2-8C34D6D6852C}</Property>
+				<Property Name="App_INI_GUID" Type="Str">{7B131CE5-8231-48EF-A284-7312479A1CFB}</Property>
+				<Property Name="App_serverConfig.httpPort" Type="Int">8002</Property>
+				<Property Name="App_serverType" Type="Int">0</Property>
+				<Property Name="Bld_autoIncrement" Type="Bool">true</Property>
+				<Property Name="Bld_buildCacheID" Type="Str">{F3ADB4D2-DC62-41E2-9E10-0986EB65E84C}</Property>
+				<Property Name="Bld_buildSpecName" Type="Str">My Real-Time Application</Property>
+				<Property Name="Bld_excludeLibraryItems" Type="Bool">true</Property>
+				<Property Name="Bld_excludePolymorphicVIs" Type="Bool">true</Property>
+				<Property Name="Bld_excludeTypedefs" Type="Bool">true</Property>
+				<Property Name="Bld_localDestDir" Type="Path">../builds/NI_AB_PROJECTNAME/NI_AB_TARGETNAME/My Real-Time Application</Property>
+				<Property Name="Bld_localDestDirType" Type="Str">relativeToCommon</Property>
+				<Property Name="Bld_modifyLibraryFile" Type="Bool">true</Property>
+				<Property Name="Bld_previewCacheID" Type="Str">{409A0579-C736-4FD6-B85B-807525F8F577}</Property>
+				<Property Name="Bld_targetDestDir" Type="Path">/home/lvuser/natinst/bin</Property>
+				<Property Name="Bld_version.build" Type="Int">1</Property>
+				<Property Name="Bld_version.major" Type="Int">1</Property>
+				<Property Name="Destination[0].destName" Type="Str">startup.rtexe</Property>
+				<Property Name="Destination[0].path" Type="Path">/home/lvuser/natinst/bin/startup.rtexe</Property>
+				<Property Name="Destination[0].path.type" Type="Str">&lt;none&gt;</Property>
+				<Property Name="Destination[0].preserveHierarchy" Type="Bool">true</Property>
+				<Property Name="Destination[0].type" Type="Str">App</Property>
+				<Property Name="Destination[1].destName" Type="Str">Support Directory</Property>
+				<Property Name="Destination[1].path" Type="Path">/home/lvuser/natinst/bin/data</Property>
+				<Property Name="Destination[1].path.type" Type="Str">&lt;none&gt;</Property>
+				<Property Name="DestinationCount" Type="Int">2</Property>
+				<Property Name="Source[0].itemID" Type="Str">{7EDE1ACB-FFA8-4ACE-A705-D789F8B268FE}</Property>
+				<Property Name="Source[0].type" Type="Str">Container</Property>
+				<Property Name="Source[1].destinationIndex" Type="Int">0</Property>
+				<Property Name="Source[1].itemID" Type="Ref">/RT CompactRIO Target/Launcher.vi</Property>
+				<Property Name="Source[1].sourceInclusion" Type="Str">TopLevel</Property>
+				<Property Name="Source[1].type" Type="Str">VI</Property>
+				<Property Name="Source[2].Container.applyInclusion" Type="Bool">true</Property>
+				<Property Name="Source[2].Container.depDestIndex" Type="Int">0</Property>
+				<Property Name="Source[2].destinationIndex" Type="Int">0</Property>
+				<Property Name="Source[2].itemID" Type="Ref">/RT CompactRIO Target/Drivers</Property>
+				<Property Name="Source[2].sourceInclusion" Type="Str">Include</Property>
+				<Property Name="Source[2].type" Type="Str">Container</Property>
+				<Property Name="Source[3].Container.applyInclusion" Type="Bool">true</Property>
+				<Property Name="Source[3].Container.depDestIndex" Type="Int">0</Property>
+				<Property Name="Source[3].destinationIndex" Type="Int">0</Property>
+				<Property Name="Source[3].itemID" Type="Ref">/RT CompactRIO Target/Modules</Property>
+				<Property Name="Source[3].sourceInclusion" Type="Str">Include</Property>
+				<Property Name="Source[3].type" Type="Str">Container</Property>
+				<Property Name="Source[4].Container.applyInclusion" Type="Bool">true</Property>
+				<Property Name="Source[4].Container.depDestIndex" Type="Int">0</Property>
+				<Property Name="Source[4].destinationIndex" Type="Int">0</Property>
+				<Property Name="Source[4].itemID" Type="Ref">/RT CompactRIO Target/Testers</Property>
+				<Property Name="Source[4].sourceInclusion" Type="Str">Include</Property>
+				<Property Name="Source[4].type" Type="Str">Container</Property>
+				<Property Name="SourceCount" Type="Int">5</Property>
+				<Property Name="TgtF_companyName" Type="Str">National Instruments France SAS</Property>
+				<Property Name="TgtF_fileDescription" Type="Str">My Real-Time Application</Property>
+				<Property Name="TgtF_internalName" Type="Str">My Real-Time Application</Property>
+				<Property Name="TgtF_legalCopyright" Type="Str">Copyright © 2026 National Instruments France SAS</Property>
+				<Property Name="TgtF_productName" Type="Str">My Real-Time Application</Property>
+				<Property Name="TgtF_targetfileGUID" Type="Str">{A715A172-C7B4-4E52-8023-D1CA7A68584D}</Property>
+				<Property Name="TgtF_targetfileName" Type="Str">startup.rtexe</Property>
+				<Property Name="TgtF_versionIndependent" Type="Bool">true</Property>
+			</Item>
+		</Item>
 	</Item>
 </Project>
