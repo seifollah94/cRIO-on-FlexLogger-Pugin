@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SourceFile Checksum="878622E6A3059760D8B899B220C918DF157F98BE7A1637490198F1057D40DFAF1B956FAA01667143E01D2AB4799A110F11E12F26A1C03F669F5A1A868C349351" Timestamp="1DD41260C8D4555" xmlns="http://www.ni.com/PlatformFramework">
+	<SourceModelFeatureSet>
+		<ParsableNamespace AssemblyFileVersion="9.21.0.50035" FeatureSetName="Lumberjack Core" Name="http://www.ni.com/Lumberjack.Core" OldestCompatibleVersion="9.19.0.49152" Version="9.19.0.49152" />
+		<ParsableNamespace AssemblyFileVersion="9.21.0.50035" FeatureSetName="Editor" Name="http://www.ni.com/PlatformFramework" OldestCompatibleVersion="8.1.0.49152" Version="8.1.0.49152" />
+		<ApplicationVersionInfo Build="9.21.0.50035" Name="FlexLogger" Version="26.5.0.0" />
+	</SourceModelFeatureSet>
+	<LoggingSpecification xmlns="http://www.ni.com/Lumberjack.Core">
+		<LoggingConfigurationModel Id="1e7ab06c2ce64f2aadb1f609c89dd5d7">
+			<ProcessingElementModelOwner Id="4ba8ebeaf9654c95905254ef545042a3">
+				<TriggeredLoggingProvider Id="169e8c484bcf44c5a6d1ed1f4e692588" ModelTypeId="[string]CBA104E4-2D21-4AC7-915B-D7DCC1243DCE" StartTime="2026-09-10T15:03:41.06213049999999999996325161788490731851197779178619384765625+02:00" />
+				<TdmsLoggingProvider DataReductionStrategy="Decimate" Id="e78d1943173047ef9459874ac82d82d4" LogFileBackupPath="&quot;C:\\Users\\admin\\Documents\\FlexLogger\\data\\backups&quot;" LogFileBasePath="&quot;C:\\Users\\admin\\Documents\\FlexLogger\\data&quot;" ModelTypeId="[string]59163356-411F-436B-A6B6-82FB1EFB19E1">
+					<UserDefinedMetadata Id="93879490f6f04ca2b6d0e3f57599d35c">
+						<UserDefinedMetadataItem DataType="String" Id="12c316662b424435b5059e6230e893dc" Name="Operator">
+							<p.Value>admin</p.Value>
+						</UserDefinedMetadataItem>
+						<UserDefinedMetadataItem DataType="String" Id="db503a1cf27943c8b45ada17fda532c9" Name="DUT">
+							<p.Value>""</p.Value>
+						</UserDefinedMetadataItem>
+					</UserDefinedMetadata>
+				</TdmsLoggingProvider>
+			</ProcessingElementModelOwner>
+		</LoggingConfigurationModel>
+	</LoggingSpecification>
+</SourceFile>
