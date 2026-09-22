@@ -4,7 +4,23 @@
   </Target>
   <Target name="RT CompactRIO Target">
     <EnableDebuggingForAllVIs>0</EnableDebuggingForAllVIs>
-    <VI name="NI-SEA.lvlib:Task processing.vi">
+    <VI name="DAQ-AI.lvlib:Main.vi">
+      <Breakpoints>
+        <NodeIndexes>
+        </NodeIndexes>
+        <SignalIndexes>
+        </SignalIndexes>
+      </Breakpoints>
+      <Probes>
+        <Generic>
+          <SignalUID value="142"/>
+        </Generic>
+        <Smart>
+          <Probe signalUID="5873" menuID="-1" itemID="-1" path="C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\_probes\default\ConditionalErrorProbe.vi"/>
+        </Smart>
+      </Probes>
+    </VI>
+    <VI name="DAQ-AI.lvlib:Signal creation.vi">
       <Breakpoints>
         <NodeIndexes>
         </NodeIndexes>
@@ -14,6 +30,9 @@
       <Probes>
         <Generic>
         </Generic>
+        <Smart>
+          <Probe signalUID="2376" menuID="-1" itemID="-1" path="C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\_probes\default\ConditionalErrorProbe.vi"/>
+        </Smart>
       </Probes>
     </VI>
   </Target>
