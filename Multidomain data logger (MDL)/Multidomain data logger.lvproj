@@ -2,6 +2,7 @@
 <Project Type="Project" LVVersion="26008000">
 	<Property Name="NI.LV.All.SaveVersion" Type="Str">26.0</Property>
 	<Property Name="NI.LV.All.SourceOnly" Type="Bool">true</Property>
+	<Property Name="varPersistentID:{A7CA297A-803B-4279-B454-A78D22EB43D7}" Type="Ref">/RT CompactRIO Target/UDP_Lib.lvlib/UDP_IP_ADRESS</Property>
 	<Item Name="My Computer" Type="My Computer">
 		<Property Name="NI.SortType" Type="Int">3</Property>
 		<Property Name="server.app.propertiesEnabled" Type="Bool">true</Property>
@@ -32,7 +33,7 @@
 	</Item>
 	<Item Name="RT CompactRIO Target" Type="RT CompactRIO">
 		<Property Name="alias.name" Type="Str">RT CompactRIO Target</Property>
-		<Property Name="alias.value" Type="Str">10.94.38.51</Property>
+		<Property Name="alias.value" Type="Str">192.168.0.100</Property>
 		<Property Name="CCSymbols" Type="Str">OS,Linux;CPU,x64;DeviceCode,78EA;DEBUG,TRUE;TARGET_TYPE,RT;</Property>
 		<Property Name="crio.ControllerPID" Type="Str">78EA</Property>
 		<Property Name="host.ResponsivenessCheckEnabled" Type="Bool">true</Property>
@@ -1069,6 +1070,7 @@ AddOutputFilter chunkFilter
 			</Item>
 		</Item>
 		<Item Name="Launcher.vi" Type="VI" URL="../Libraries/Launcher.vi"/>
+		<Item Name="UDP_Lib.lvlib" Type="Library" URL="../Libraries/Type_def_data_formating/UDP_Lib.lvlib"/>
 		<Item Name="Dependencies" Type="Dependencies"/>
 		<Item Name="Build Specifications" Type="Build">
 			<Item Name="RT-MDL-LAUNCHER" Type="{69A947D5-514E-4E75-818E-69657C0547D8}">
@@ -1091,7 +1093,7 @@ AddOutputFilter chunkFilter
 				<Property Name="Bld_targetDestDir" Type="Path">/home/lvuser/natinst/bin</Property>
 				<Property Name="Bld_userLogFile" Type="Path">../builds/Multidomain data logger/RT CompactRIO Target/RT-MDL-LAUNCHER/home/lvuser/natinst/bin/Multidomain data logger_RT-MDL-LAUNCHER_log.txt</Property>
 				<Property Name="Bld_userLogFile.pathType" Type="Str">relativeToCommon</Property>
-				<Property Name="Bld_version.build" Type="Int">7</Property>
+				<Property Name="Bld_version.build" Type="Int">11</Property>
 				<Property Name="Bld_version.major" Type="Int">1</Property>
 				<Property Name="Destination[0].destName" Type="Str">RT-MDL-LAUNCHER.rtexe</Property>
 				<Property Name="Destination[0].path" Type="Path">/home/lvuser/natinst/bin/RT-MDL-LAUNCHER.rtexe</Property>
