@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SourceFile Checksum="F4FEA749B600336AED3A0FA9FE80179C1259188ABA6915E6F486AF02FE5C16C84F4B1BE0FA3BF1DA7F706A4C88C7E31940DB300421E4C5D65AB9DD25A647844C" Timestamp="1DD4B7A75C7756D" xmlns="http://www.ni.com/PlatformFramework">
+	<SourceModelFeatureSet>
+		<ParsableNamespace AssemblyFileVersion="9.21.0.50035" FeatureSetName="FlexLogger DAQmx" Name="http://www.ni.com/FlexLogger/DAQmx" OldestCompatibleVersion="9.9.0.49152" Version="9.9.0.49152" />
+		<ParsableNamespace AssemblyFileVersion="9.21.0.50035" FeatureSetName="Lumberjack Core" Name="http://www.ni.com/Lumberjack.Core" OldestCompatibleVersion="9.19.0.49152" Version="9.19.0.49152" />
+		<ParsableNamespace AssemblyFileVersion="9.21.0.50035" FeatureSetName="Editor" Name="http://www.ni.com/PlatformFramework" OldestCompatibleVersion="8.1.0.49152" Version="8.1.0.49152" />
+		<ApplicationVersionInfo Build="9.21.0.50035" Name="FlexLogger" Version="26.5.0.0" />
+	</SourceModelFeatureSet>
+	<ChannelSpecification xmlns="http://www.ni.com/Lumberjack.Core">
+		<ChannelConfigurationModel Id="997197201e484ffdb0321a33d019526f">
+			<ProcessingElementModelOwner Id="5e7f052d2a884c97a9a8350b0032ef73">
+				<DAQmxProcessingElement Id="58aebecc72946349c0868cf09c7611d" xmlns="http://www.ni.com/FlexLogger/DAQmx">
+					<TopLevelTimingOwner FallbackMediumSampleRateLevel="[SampleRateLevel]Fast" Id="2bd7aab34d6344fdbf311532d064fe23">
+						<SampleTiming Id="1dcff1120a134c34a4972e362f27023a" Level="[SampleRateLevel]Slow" Units="[Unit]Hertz" Value="[double]1" />
+						<SampleTiming Id="234533d880c34460a717de25601d7946" Level="[SampleRateLevel]Medium" Units="[Unit]Hertz" Value="[double]100" />
+						<SampleTiming Id="8fbd749d0de442c08f39eb869b991fdb" Level="[SampleRateLevel]Fast" Units="[Unit]Hertz" Value="[double]1000" />
+						<SampleTiming Id="3c4344cc7549426f8d84de2b11038f35" Level="[SampleRateLevel]Counter" Units="[Unit]Hertz" Value="[double]100" />
+						<SampleTiming Id="7e726075a1c843f986670791044b206f" Level="[SampleRateLevel]LegacyCounter" Units="[Unit]Hertz" Value="[double]100" />
+						<SampleTiming Id="c55ae23fa2f34bac9e31bd9ecc312fa2" Level="[SampleRateLevel]Digital" Units="[Unit]Hertz" Value="[double]10" />
+						<OnDemandTiming Id="d24d0281f9ed4158832d0447f34d087b" Level="[SampleRateLevel]OnDemand" />
+						<SampleTiming Id="6ef88c764a1b4ffbac4b483c3f43b750" Level="[SampleRateLevel]AnalogOutput" Units="[Unit]Hertz" Value="[double]10" />
+					</TopLevelTimingOwner>
+				</DAQmxProcessingElement>
+			</ProcessingElementModelOwner>
+		</ChannelConfigurationModel>
+		<ChassisModelOwner Id="4ee6c34d6df24b80b8ef0d0ef3b93c4b" />
+	</ChannelSpecification>
+</SourceFile>
