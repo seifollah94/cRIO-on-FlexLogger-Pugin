@@ -1,0 +1,129 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SourceFile Checksum="B84C733AC7EBD0E9E6782C325F254C751CA3586FA6275528D4CBF73457876D5E0A6BA28A658E6A25CC88AE4254741C974A8428E24CC758F971A4C8F614131E32" Timestamp="1DD4F473CFC0D07" xmlns="http://www.ni.com/PlatformFramework">
+	<SourceModelFeatureSet>
+		<ParsableNamespace AssemblyFileVersion="9.21.0.50035" FeatureSetName="FlexLogger DAQmx" Name="http://www.ni.com/FlexLogger/DAQmx" OldestCompatibleVersion="9.9.0.49152" Version="9.9.0.49152" />
+		<ParsableNamespace AssemblyFileVersion="9.21.0.50035" FeatureSetName="Lumberjack Core" Name="http://www.ni.com/Lumberjack.Core" OldestCompatibleVersion="9.19.0.49152" Version="9.19.0.49152" />
+		<ParsableNamespace AssemblyFileVersion="9.21.0.50035" FeatureSetName="Editor" Name="http://www.ni.com/PlatformFramework" OldestCompatibleVersion="8.1.0.49152" Version="8.1.0.49152" />
+		<ApplicationVersionInfo Build="9.21.0.50035" Name="FlexLogger" Version="26.5.0.0" />
+	</SourceModelFeatureSet>
+	<ChannelSpecification xmlns="http://www.ni.com/Lumberjack.Core">
+		<ChannelConfigurationModel Id="997197201e484ffdb0321a33d019526f">
+			<ProcessingElementModelOwner Id="5e7f052d2a884c97a9a8350b0032ef73">
+				<DAQmxProcessingElement Id="58aebecc72946349c0868cf09c7611d" xmlns="http://www.ni.com/FlexLogger/DAQmx">
+					<TopLevelTimingOwner FallbackMediumSampleRateLevel="[SampleRateLevel]Fast" Id="2bd7aab34d6344fdbf311532d064fe23">
+						<SampleTiming Id="1dcff1120a134c34a4972e362f27023a" Level="[SampleRateLevel]Slow" Units="[Unit]Hertz" Value="[double]1" />
+						<SampleTiming Id="234533d880c34460a717de25601d7946" Level="[SampleRateLevel]Medium" Units="[Unit]Hertz" Value="[double]100" />
+						<SampleTiming Id="8fbd749d0de442c08f39eb869b991fdb" Level="[SampleRateLevel]Fast" Units="[Unit]Hertz" Value="[double]1000" />
+						<SampleTiming Id="3c4344cc7549426f8d84de2b11038f35" Level="[SampleRateLevel]Counter" Units="[Unit]Hertz" Value="[double]100" />
+						<SampleTiming Id="7e726075a1c843f986670791044b206f" Level="[SampleRateLevel]LegacyCounter" Units="[Unit]Hertz" Value="[double]100" />
+						<SampleTiming Id="c55ae23fa2f34bac9e31bd9ecc312fa2" Level="[SampleRateLevel]Digital" Units="[Unit]Hertz" Value="[double]10" />
+						<OnDemandTiming Id="d24d0281f9ed4158832d0447f34d087b" Level="[SampleRateLevel]OnDemand" />
+						<SampleTiming Id="6ef88c764a1b4ffbac4b483c3f43b750" Level="[SampleRateLevel]AnalogOutput" Units="[Unit]Hertz" Value="[double]10" />
+					</TopLevelTimingOwner>
+				</DAQmxProcessingElement>
+				<AddonModel AddonCustomIconPath="[string]" AddonIcon="[AddonIconType]Input" AddonInstanceName="[string]MDL Plug-in" AddonType="[string]0890906D-DBAB-4BB5-9F5E-450DEBA2283B" DevelopmentKitVersion="26.0" DisplayName="[string]MDL Plug-in" Id="b288bb5ac734713995a573f7bc9466f" UserDisplayName="[string]MDL Plug-in">
+					<PeAddonOutputInfo CriticalAlarm="9fd9e7e36f274288ba1d671411575cc2" DataType="[Type]@3be1ebe050d6418da45c2011b84ec876" FullName="70a67c03-f47f-4911-8498-9584c9125516" HasLiveData="[bool]False" Id="22c4acf463f34492a3dd5f74bc92ebab" SampleRate="[double]1" Source="LogEvents" Units="[string]" WarningAlarm="e7164f45e5034bf086c894d1b8e89c5d">
+						<AlarmModel Id="e7164f45e5034bf086c894d1b8e89c5d" Severity="[AlarmSeverity]Warning" TriggerModel="92edb03ad71240f1a8efa85c20af3667">
+							<ChannelMonitorTriggerModel Alias="[string]10f08482-aaf7-4f65-8d4f-9727c43a4116" AliasToMonitor="[string]70a67c03-f47f-4911-8498-9584c9125516" Id="92edb03ad71240f1a8efa85c20af3667">
+								<AboveValueTriggerModel Id="d8f2f402b5464200a03cc3e90af76b5f" />
+							</ChannelMonitorTriggerModel>
+						</AlarmModel>
+						<AlarmModel Id="9fd9e7e36f274288ba1d671411575cc2" Severity="[AlarmSeverity]Critical" TriggerModel="3969f42c16374653963896227ac353cd">
+							<ChannelMonitorTriggerModel Alias="[string]5b363afa-fd66-4990-a674-d43da70da1cd" AliasToMonitor="[string]70a67c03-f47f-4911-8498-9584c9125516" Id="3969f42c16374653963896227ac353cd">
+								<AboveValueTriggerModel Id="5911574e129e425394faace92bd8722a" />
+							</ChannelMonitorTriggerModel>
+						</AlarmModel>
+						<Keyword Id="c6580bc0ec10495a8ea23041d8c26534" Name="DoNotTriggerChannel" />
+					</PeAddonOutputInfo>
+					<ProviderParameter Id="5bd80303238b42a0bae965a5a6e736c5" ParameterName="[string]Device Name" Type="[Type]String" Value="[string]cRIO" />
+					<PeAddonOutputInfo CanDisable="[bool]True" CriticalAlarm="64ae9b6e150a4cad941329125e41bfdb" DataType="[Type]Wfm(Double)" FullName="SPEED" GroupName="[string]" Id="2dd6bd107b834596bbb31afbf7f17c31" InheritsTiming="[bool]False" SampleRate="[double]100" Source="SPEED" Units="[string]V" WarningAlarm="13266da18b5a474dadd99e7702b4cb10">
+						<AlarmModel Id="13266da18b5a474dadd99e7702b4cb10" Severity="[AlarmSeverity]Warning" TriggerModel="a6dcb3f78d3243f4923a0b6343b060ad">
+							<ChannelMonitorTriggerModel Alias="[string]b9a723db-c6b5-40b4-909e-277a28511aed" AliasToMonitor="[string]SPEED" Id="a6dcb3f78d3243f4923a0b6343b060ad">
+								<AboveValueTriggerModel Id="c8e1de6cb0cd4dcb80c74688a4dcf003" />
+							</ChannelMonitorTriggerModel>
+						</AlarmModel>
+						<AlarmModel Id="64ae9b6e150a4cad941329125e41bfdb" Severity="[AlarmSeverity]Critical" TriggerModel="2fab6bdaffaa422cb112da24972406ca">
+							<ChannelMonitorTriggerModel Alias="[string]2489a002-c1d2-4480-a0d1-6e41f067ea1d" AliasToMonitor="[string]SPEED" Id="2fab6bdaffaa422cb112da24972406ca">
+								<AboveValueTriggerModel Id="74fa9a6023454906b52818828ac833b6" />
+							</ChannelMonitorTriggerModel>
+						</AlarmModel>
+					</PeAddonOutputInfo>
+					<PeAddonOutputInfo CanDisable="[bool]True" CriticalAlarm="22a5b83b3ce348e68226132bc97aa985" DataType="[Type]Wfm(Double)" FullName="Accel_1" GroupName="[string]" Id="69399d7dc4f0449e9d47bf1b3b501a0a" InheritsTiming="[bool]False" SampleRate="[double]100" Source="Accel_1" Units="[string]V" WarningAlarm="bb201001ff6b44809c3fee4851e2b1c4">
+						<AlarmModel Id="bb201001ff6b44809c3fee4851e2b1c4" Severity="[AlarmSeverity]Warning" TriggerModel="6f935c83ed4f4f758f64440b5561ec88">
+							<ChannelMonitorTriggerModel Alias="[string]2cc9e746-8e69-421e-bae0-47f23848cfdb" AliasToMonitor="[string]Accel_1" Id="6f935c83ed4f4f758f64440b5561ec88">
+								<AboveValueTriggerModel Id="808791780ae44002a9c7b1acee03c045" />
+							</ChannelMonitorTriggerModel>
+						</AlarmModel>
+						<AlarmModel Id="22a5b83b3ce348e68226132bc97aa985" Severity="[AlarmSeverity]Critical" TriggerModel="aabdcbe3f8d24401806ab536707a9551">
+							<ChannelMonitorTriggerModel Alias="[string]bf98e7a1-94a8-4a41-9f56-a0c2acf4d306" AliasToMonitor="[string]Accel_1" Id="aabdcbe3f8d24401806ab536707a9551">
+								<AboveValueTriggerModel Id="9a3199862c59443e833a0ca942112508" />
+							</ChannelMonitorTriggerModel>
+						</AlarmModel>
+					</PeAddonOutputInfo>
+					<PeAddonOutputInfo CanDisable="[bool]True" CriticalAlarm="57fc630bc54249e3b3489e48c869a497" DataType="[Type]Wfm(Double)" FullName="Accel_2" GroupName="[string]" Id="e2496ee8aa8948da9dc0dcc5c789187d" InheritsTiming="[bool]False" SampleRate="[double]100" Source="Accel_2" Units="[string]V" WarningAlarm="686efb65ca624bd2b0d2f5271f5b0c5e">
+						<AlarmModel Id="686efb65ca624bd2b0d2f5271f5b0c5e" Severity="[AlarmSeverity]Warning" TriggerModel="186b02a163e3482eb5de8bcd940f348a">
+							<ChannelMonitorTriggerModel Alias="[string]5cdb6b1c-7720-4478-a9c9-9aca85f432c4" AliasToMonitor="[string]Accel_2" Id="186b02a163e3482eb5de8bcd940f348a">
+								<AboveValueTriggerModel Id="50cdb13fbeee4f9c95e711806a241a9e" />
+							</ChannelMonitorTriggerModel>
+						</AlarmModel>
+						<AlarmModel Id="57fc630bc54249e3b3489e48c869a497" Severity="[AlarmSeverity]Critical" TriggerModel="af2839c35f9842f09a52260957b7b311">
+							<ChannelMonitorTriggerModel Alias="[string]3056f88d-8582-4038-9eab-68d38b2daad1" AliasToMonitor="[string]Accel_2" Id="af2839c35f9842f09a52260957b7b311">
+								<AboveValueTriggerModel Id="506b1b48de704b5e8194d5aa0468708a" />
+							</ChannelMonitorTriggerModel>
+						</AlarmModel>
+					</PeAddonOutputInfo>
+					<PeAddonOutputInfo CanDisable="[bool]True" CriticalAlarm="2793aae014cc48cfa2f3a37ff328718c" DataType="[Type]Wfm(Double)" FullName="ARINC_cRIO_9049_Used_Memory_100" GroupName="[string]" Id="b53e7e1eed404f36aa6d2a106b55656e" InheritsTiming="[bool]False" SampleRate="[double]100" Source="ARINC_cRIO_9049_Used_Memory_100" Units="[string] " WarningAlarm="5feb302214fc4951808df26434e111e0">
+						<AlarmModel Id="5feb302214fc4951808df26434e111e0" Severity="[AlarmSeverity]Warning" TriggerModel="1d28b334844c4b5cb69657addce66728">
+							<ChannelMonitorTriggerModel Alias="[string]314e5767-c379-4a9b-a565-e2a44b172701" AliasToMonitor="[string]ARINC_cRIO_9049_Used_Memory_100" Id="1d28b334844c4b5cb69657addce66728">
+								<AboveValueTriggerModel Id="7ad46811a1184d4f921ef399cbf1dd81" />
+							</ChannelMonitorTriggerModel>
+						</AlarmModel>
+						<AlarmModel Id="2793aae014cc48cfa2f3a37ff328718c" Severity="[AlarmSeverity]Critical" TriggerModel="96104b28d26a40f9a8dd10f33a8def41">
+							<ChannelMonitorTriggerModel Alias="[string]e18ae112-4362-4749-ba8a-93acd510367a" AliasToMonitor="[string]ARINC_cRIO_9049_Used_Memory_100" Id="96104b28d26a40f9a8dd10f33a8def41">
+								<AboveValueTriggerModel Id="3a81df103c034d5ba4c832de08020529" />
+							</ChannelMonitorTriggerModel>
+						</AlarmModel>
+					</PeAddonOutputInfo>
+					<PeAddonOutputInfo CanDisable="[bool]True" CriticalAlarm="71aff30599d4162a8174ec313fa558d" DataType="[Type]Wfm(Double)" FullName="ARINC_cRIO_9049_CPU_Load_101" GroupName="[string]" Id="a67d6b4f273048ba830806e02c98ab16" InheritsTiming="[bool]False" SampleRate="[double]100" Source="ARINC_cRIO_9049_CPU_Load_101" Units="[string] " WarningAlarm="416dcf9fc46e4996b4a32f5699e3b01a">
+						<AlarmModel Id="416dcf9fc46e4996b4a32f5699e3b01a" Severity="[AlarmSeverity]Warning" TriggerModel="64c2e95f13644134b018f22fb49b28c5">
+							<ChannelMonitorTriggerModel Alias="[string]fe891ca1-9f79-4fa9-8384-5e0fb429c92e" AliasToMonitor="[string]ARINC_cRIO_9049_CPU_Load_101" Id="64c2e95f13644134b018f22fb49b28c5">
+								<AboveValueTriggerModel Id="183f73f6004843e18b42e0eb6ce427f3" />
+							</ChannelMonitorTriggerModel>
+						</AlarmModel>
+						<AlarmModel Id="71aff30599d4162a8174ec313fa558d" Severity="[AlarmSeverity]Critical" TriggerModel="32aeb0532046415bb1b028a68f4d4d7a">
+							<ChannelMonitorTriggerModel Alias="[string]fa9edb08-4ae4-4a5e-ba4d-e8dce61efc74" AliasToMonitor="[string]ARINC_cRIO_9049_CPU_Load_101" Id="32aeb0532046415bb1b028a68f4d4d7a">
+								<AboveValueTriggerModel Id="bee8392b42c74580871186104f8725cb" />
+							</ChannelMonitorTriggerModel>
+						</AlarmModel>
+					</PeAddonOutputInfo>
+					<PeAddonOutputInfo CanDisable="[bool]True" CriticalAlarm="865b6067c681435381cf8e0b525d6d95" DataType="[Type]Wfm(Double)" FullName="ARINC_Random_102" GroupName="[string]" Id="20f35a39eac04c7596467e417f8a7761" InheritsTiming="[bool]False" SampleRate="[double]100" Source="ARINC_Random_102" Units="[string] " WarningAlarm="8133f39fdde1464f9763ea155e497ba3">
+						<AlarmModel Id="8133f39fdde1464f9763ea155e497ba3" Severity="[AlarmSeverity]Warning" TriggerModel="506f918058dd4e9f87c6c0f93164a143">
+							<ChannelMonitorTriggerModel Alias="[string]cb090113-9931-45ef-8fa4-78a8fe9b760a" AliasToMonitor="[string]ARINC_Random_102" Id="506f918058dd4e9f87c6c0f93164a143">
+								<AboveValueTriggerModel Id="56ed837b0947423b8be0099b4325f051" />
+							</ChannelMonitorTriggerModel>
+						</AlarmModel>
+						<AlarmModel Id="865b6067c681435381cf8e0b525d6d95" Severity="[AlarmSeverity]Critical" TriggerModel="a442f09fdbd14898ac963c0c7c5e9401">
+							<ChannelMonitorTriggerModel Alias="[string]a59d29f9-35c5-4aa5-8c86-96e9271f4865" AliasToMonitor="[string]ARINC_Random_102" Id="a442f09fdbd14898ac963c0c7c5e9401">
+								<AboveValueTriggerModel Id="8f174af22f9b4fa7ab0a9d40e28080f2" />
+							</ChannelMonitorTriggerModel>
+						</AlarmModel>
+					</PeAddonOutputInfo>
+				</AddonModel>
+			</ProcessingElementModelOwner>
+		</ChannelConfigurationModel>
+		<ChassisModelOwner Id="4ee6c34d6df24b80b8ef0d0ef3b93c4b" />
+	</ChannelSpecification>
+	<DataTypeReferenceTable xmlns="http://www.ni.com/PlatformFramework">
+		<p.TypeReference TypeId="3be1ebe050d6418da45c2011b84ec876">
+			<Composite Id="1" Name="" Cluster="" GenericTypeDefinition="Void" BaseType="Void">
+				<Members>
+					<Field FieldAccessPolicy="ReadWrite" Name="Name" DataType="String" />
+					<Field FieldAccessPolicy="ReadWrite" Name="Value" DataType="@70a9afb07c85467fb26b5e8eef4b22ca" />
+				</Members>
+			</Composite>
+		</p.TypeReference>
+		<p.TypeReference TypeId="70a9afb07c85467fb26b5e8eef4b22ca">
+			<Composite Id="1" Name="Variant" Sealed="" GenericTypeDefinition="Void" BaseType="Void" />
+		</p.TypeReference>
+	</DataTypeReferenceTable>
+</SourceFile>
