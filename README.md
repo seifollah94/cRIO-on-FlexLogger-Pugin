@@ -63,6 +63,47 @@ This approach allows a complete acquisition system to be reconfigured without re
 - **TDMS** data logging format
 - **TCP/IP communication**
 
+## Requirements
+
+The following software versions, toolkits, and drivers are required to run the MDL application, FlexLogger integrations, and CompactRIO demonstrations.
+
+### Software & Development Environment
+
+- **FlexLogger 2026 Q3**
+  - Full FlexLogger license required
+  - Build number: `9.21.0.50035`
+  - FlexLogger Development Kit: `2026 Q3`
+
+- **LabVIEW 2026 Q3 (64-bit)**
+  - Version: `26.3.1f1`
+  - LabVIEW Real-Time Module: `26.1.1`
+  - LabVIEW FPGA Module: `2026 Q1`
+
+- **XNET Database Editor**
+  - Version: `26.5.0 (26.5.0f0)`
+
+- **DQMH (Delacor Queued Message Handler)**
+  - Version: `7.1.2.1547`
+
+### CompactRIO Real-Time Environment
+
+- **Linux RT System Image 2026 Q2**
+  - Version: `26.3.0`
+
+  Required drivers:
+  - NI-DAQmx: `26.3.2`
+  - NI-XNET: `26.3.0`
+  - NI-VISA: `26.3.1`
+  - NI-Serial 9870 and 9871 Scan Engine Support: `26.3.0`
+
+### Additional Dependencies
+
+- **SEA 9811 Driver**
+  - Version: `2.1.0.487`
+  - Installed using VIPM (VI Package Manager)
+
+> **Note:** The versions listed above correspond to the development environment used for this project. Other versions have not been validated for compatibility.
+
 ## Architecture Overview
 
 ![Architecture](docs/architecture.png)
